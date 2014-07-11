@@ -28,7 +28,7 @@ In order to make your objects visible, you have to add some lights. You can find
     self.renderPipeline.addLight(sampleLight)
 
 
-You can find more information about enabling shadows here (todo: link lights page).
+You can find more information about lights and enabling shadows here (todo: link lights page).
 
 
 
