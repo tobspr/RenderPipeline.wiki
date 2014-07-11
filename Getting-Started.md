@@ -21,7 +21,7 @@ The pipeline already provides a bunch of functions which simplify the material h
 
 In order to make your objects visible, you have to add some lights. You can find a list of supported lights here (todo: link lights page). For the beginning, a simple PointLight will do:
 
-    sampleLight= PointLight() 
+    sampleLight = PointLight() 
     sampleLight.setRadius(40.0)
     sampleLight.setColor(Vec3(1))
     sampleLight.setPos(Vec3(10,10,10))
