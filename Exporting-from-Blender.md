@@ -38,12 +38,26 @@ The base color is also known as diffuse or albedo. When the material is not meta
 
 ![Diffuse modifier](http://s7.directupload.net/images/140717/6zpcimuy.png)
 
+**Specular Factor**
 
+This factor controls the specular intensity. Your specular texture get's multiplied with this factor to determine the final specular factor. The specular factor is stored in the R component of the Specular Color in Blender: 
 
+![Specular factor ](http://s7.directupload.net/images/140717/768rikyq.png)
 
+**You have to set specular intensity to 1.0 in order to get proper results! Otherwise all your factors will get multiplied by the specular intensity, what do you don't want! This also applies for all other scalars which are stored in the specular component.**
 
+![Specular intensity](http://s7.directupload.net/images/140717/jnma2gg9.png)
 
+** Metallic **
 
+This determines wheter your material is metallic or not. It should be either 0.0 or 1.0, but very rarely something between. It is stored in the G component of the specular.
+
+** Roughness **
+
+This stores how rough your material is. (Todo: Link wiki page to scalars). It should be between 0 and 1, but 
+mostly will be something inbetween, like 0.2. It is stored in the B component of the specular. Again, your roughness texture gets multiplied with this to compute the final roughness value.
+
+** Bump-Map Strength **
 
 
 
