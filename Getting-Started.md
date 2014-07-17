@@ -2,11 +2,12 @@ Using the Render Pipeline only requires a few steps to setup:
 
 ### Initializing the Pipeline
 
-**After** creating the ShowBase, you have to insert the following lines to initialize the Pipeline:
+**After** creating the ShowBase, you have to insert the following lines to initialize the Pipeline in your ShowBase instance:
 
-    self.renderPipeline = RenderingPipeline()
+    self.renderPipeline = RenderingPipeline(self)
     self.renderPipeline.loadSettings("pipeline.ini")
     self.renderPipeline.create()
+
 
 You can find a sample pipeline.ini in the repository, right [here](https://github.com/tobspr/RenderPipeline/blob/master/pipeline.ini). This file contains all relevant
 settings for the pipeline.
