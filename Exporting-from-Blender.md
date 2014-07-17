@@ -81,9 +81,18 @@ Now, as you have setup your materials and textures, you already mastered the big
 
 ![Exporting from blender](http://s14.directupload.net/images/140717/ax25w6bu.png)
 
+(Shortcut: Press space and type 'egg', then press arrow-down)
+
 This will now open a dialog, asking to save your egg file. You should use the following settings for export:
 
 ![YABEE Export options](http://s14.directupload.net/images/140717/utfwub8b.png)
 
+When you hit "Export to Panda3D EGG", it should generate an .egg file at the specified location. When you have many vertices, this could take a while (I once waited a hour to export a model with 2kk vertices).
+
+Now, as you have your .egg file, I highly recommend converting it to a .bam file. This will make loading much faster. You can convert it with the following command:
+
+`egg2bam -noabs -o myModel.bam myModel.egg `
+
+Whereas `myModel.egg` is the path to your model, and `myModel.bam` is the path where the converted file will be saved.
 
 
