@@ -20,6 +20,13 @@ Your diffuse texture should be 8bit RGBA, storing the alpha mask in the alpha ch
 
 ![Sample diffuse texture](http://s14.directupload.net/images/140717/9ywhkjnj.png)
 
+Your normal texture should be 8bit RGB, and store values from 0 to 1. **It is important** that you don't use the normal texture to modify the intensity of the bump mapping, but instead the bump-map-strength parameter (see below), and store the full intensity in the normal map. The values in the normal map should be normalized from -1 .. 1 to 0 .. 1 (most exporters like crazyBump, shaderMap already do that). Again, a sample normal texture:
+
+![Sample normal texture](http://s14.directupload.net/images/140717/omdepiec.png)
+
+The specular texture should be 8bit RGB, although only the R channel is used. When packing the pipeline (todo: link to manual page), it will be merged with the other textures. The values should range from 0 .. 1, again, don't use this texture to adjust the specular intensity! Modify the specular-factor instead (see below). Sample specular texture:
+
+![Sample specular texture](http://s7.directupload.net/images/140717/xymlucim.png)
 
 
 
