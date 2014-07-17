@@ -1,6 +1,6 @@
 This pipeline uses Physically Based Shading. In order to create your materials properly in Blender, there are a few important things:
 
-First, **every** material has 4 or 5 textures, in the following order:
+First, **every** material has 4 or 5 textures, in the following order (explanation below, keep reading!):
 
 0. Diffuse
 1. Normal
