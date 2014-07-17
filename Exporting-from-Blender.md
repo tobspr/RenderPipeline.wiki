@@ -48,16 +48,28 @@ This factor controls the specular intensity. Your specular texture get's multipl
 
 ![Specular intensity](http://s7.directupload.net/images/140717/jnma2gg9.png)
 
-** Metallic **
+**Metallic**
 
 This determines wheter your material is metallic or not. It should be either 0.0 or 1.0, but very rarely something between. It is stored in the G component of the specular.
 
-** Roughness **
+**Roughness**
 
 This stores how rough your material is. (Todo: Link wiki page to scalars). It should be between 0 and 1, but 
 mostly will be something inbetween, like 0.2. It is stored in the B component of the specular. Again, your roughness texture gets multiplied with this to compute the final roughness value.
 
-** Bump-Map Strength **
+**Bump-Map Strength**
+
+This scalar gets multiplied with your normal map. It controls the intensity of the normal map, and should be stored in the alpha component. To make the alpha component available, first enable transparency:
+
+![enabling transparency](http://s1.directupload.net/images/140717/qime66yx.png)
+
+Then, set the transparency mode to mask and store the bump map strength in the alpha field:
+
+![setting alpha](http://s7.directupload.net/images/140717/pcd24b5i.png)
+
+Done!
+
+**Notice:** Your objects might now look strange in blender. This is okay, as we misused blenders material properties to store our own properties. If you followed this guide correctly, they should look okay in the pipeline.
 
 
 
