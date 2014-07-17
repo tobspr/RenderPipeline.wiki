@@ -1,3 +1,7 @@
+This article is divided into two sections. The first section covers how to create your materials properly for the pipeline. The second section describes how to export them to Panda3D. 
+
+## Preparing your materials
+
 This pipeline uses Physically Based Shading. In order to create your materials properly in Blender, there are a few important things:
 
 First, **every** material has 4 or 5 textures, in the following order (explanation below, keep reading!):
@@ -69,9 +73,17 @@ Then, set the transparency mode to mask and store the bump map strength in the a
 
 (Todo: Add information about the displacement texture.)
 
-Done!
-
 **Notice:** Your objects might now look strange in blender. This is okay, as we misused blenders material properties to store our own properties. If you followed this guide correctly, they should look okay in the pipeline.
+
+## Exporting your models
+
+Now, as you have setup your materials and textures, you already mastered the biggest part of work. To export the geometry to Panda3D, you should use [YABEE](http://www.panda3d.org/forums/viewtopic.php?t=11441). When you have installed it into blender, just select all models you want to export and select File>Export>Panda3D (.egg):
+
+![Exporting from blender](http://s14.directupload.net/images/140717/ax25w6bu.png)
+
+This will now open a dialog, asking to save your egg file. You should use the following settings for export:
+
+![YABEE Export options](http://s14.directupload.net/images/140717/utfwub8b.png)
 
 
 
