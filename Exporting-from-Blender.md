@@ -67,6 +67,8 @@ Then, set the transparency mode to mask and store the bump map strength in the a
 
 ![setting alpha](http://s7.directupload.net/images/140717/pcd24b5i.png)
 
+(Todo: Add information about the displacement texture.)
+
 Done!
 
 **Notice:** Your objects might now look strange in blender. This is okay, as we misused blenders material properties to store our own properties. If you followed this guide correctly, they should look okay in the pipeline.
