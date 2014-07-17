@@ -10,7 +10,7 @@ Using the Render Pipeline only requires a few steps to setup:
 
 
 You can find a sample pipeline.ini in the repository, right [here](https://github.com/tobspr/RenderPipeline/blob/master/pipeline.ini). This file contains all relevant
-settings for the pipeline.
+settings for the pipeline, and is explained here: [Configuring the Pipeline](Configuring-the-Pipeline)
 
 ### Modifying your shaders
 
