@@ -5,4 +5,4 @@ You might want to start at [Getting Started](Getting-Started).
 
 For creating your objects, refer to [Model Guidelines](Model Guidelines)
 
-You can find guidlines how to export your models from blender here: [Exporting from Blender](Exporting-from-Blender)
+You can find instructions how to export your models from blender here: [Exporting from Blender](Exporting-from-Blender)
