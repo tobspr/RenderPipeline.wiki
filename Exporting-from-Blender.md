@@ -91,8 +91,15 @@ When you hit "Export to Panda3D EGG", it should generate an .egg file at the spe
 
 Now, as you have your .egg file, I highly recommend converting it to a .bam file. This will make loading much faster. You can convert it with the following command:
 
-`egg2bam -noabs -o myModel.bam myModel.egg `
+    egg2bam -noabs -o myModel.bam myModel.egg
 
 Whereas `myModel.egg` is the path to your model, and `myModel.bam` is the path where the converted file will be saved.
 
+When it finished converting, you can simply load the model in the pipeline with `loader.loadModel("PathToMyModel")`. I recommend calling `flattenLight()` on the model then, as that gives a small performance improvement. Finally, you have to apply the material shader to your object:
+
+    model.setShader(renderPipeline.getDefaultObjectShader(useTesselation))
+
+The method getDefaultObject shader returns the default shader for all normal scene objects. If you want to have your object tesselated (then you need a displacement map), set useTesselation to True. (Notice: Experimental!). Otherwise set it to False.
+
+Now, if you did everything correct, you should see your model in the pipeline.
 
