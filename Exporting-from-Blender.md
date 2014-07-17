@@ -28,6 +28,20 @@ The specular texture should be 8bit RGB, although only the R channel is used. Wh
 
 ![Sample specular texture](http://s7.directupload.net/images/140717/xymlucim.png)
 
+The roughness texture will be empty the most time, but you can use it to add scratches or rust to the surface. The same rules as for the specular texture apply.
+
+Now, that you have setup the textures, you want to adjust the material scalars. There are multiple of them, each should be tweaked carefully:
+
+**Base Color**
+
+The base color is also known as diffuse or albedo. When the material is not metallic, this is the diffuse color. When the material is metallic, this represents the specular color. Your diffuse texture will get multiplied with that. The diffuse texture is stored in the Diffuse section of the material properties:
+
+![Diffuse modifier](http://s7.directupload.net/images/140717/6zpcimuy.png)
+
+
+
+
+
 
 
 
