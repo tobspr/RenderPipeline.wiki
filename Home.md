@@ -1,4 +1,5 @@
-This pipeline provides full deferred rendering for Panda3D. 
+This pipeline provides full deferred rendering for Panda3D. Forum-Thread with screenshots:
+[Panda3D Forums](http://www.panda3d.org/forums/viewtopic.php?f=6&t=17050)
 
 You might want to start at [Getting Started](Getting-Started).
 You can find guidlines how to export your models from blender here: [Exporting from Blender](Exporting-from-Blender)
