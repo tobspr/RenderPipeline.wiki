@@ -99,7 +99,7 @@ When it finished converting, you can simply load the model in the pipeline with 
 
     model.setShader(renderPipeline.getDefaultObjectShader(useTesselation))
 
-The method getDefaultObject shader returns the default shader for all normal scene objects. If you want to have your object tesselated (then you need a displacement map), set useTesselation to True. (Notice: Experimental!). Otherwise set it to False.
+The method `getDefaultObjectShader` returns the default shader for all normal scene objects. If you want to have your object tesselated (then you need a displacement map), set `useTesselation` to `True`. (**Notice:** Highly Experimental!). Otherwise set it to `False`.
 
 Now, if you did everything correct, you should see your model in the pipeline.
 
