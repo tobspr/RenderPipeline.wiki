@@ -86,7 +86,7 @@ Now, as you have setup your materials and textures, you already mastered the big
 
 This will now open a dialog, asking to save your egg file. You should use the following settings for export:
 
-![YABEE Export options](http://s14.directupload.net/images/140717/utfwub8b.png)
+![YABEE Export options](http://s1.directupload.net/images/140719/4ajfanui.png)
 
 When you hit "Export to Panda3D EGG", it should generate an .egg file at the specified location. When you have many vertices, this could take a while (I once waited a hour to export a model with 2kk vertices).
 
