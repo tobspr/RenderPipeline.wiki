@@ -21,14 +21,17 @@ You should use the empty textures provided by the pipeline, as they contain some
 
 All textures sizes should be a power-of two. I recommend a size of 1024x1024 or less, but for highly detailed materials you can use higher resolutions. Notice that not all textures have to have the same size. You can for example use a 512x512 for the diffuse, but a 2048x2048 texture for the specular to increase detail.
 
+### Diffuse Texture
 Your diffuse texture should be 8bit sRGBA (notice the sRGB color space! otherwise it will look greyish), storing the alpha mask in the alpha channel. If your texture is RGB only, no alpha mask will be used. A sample diffuse texture could look like this:
 
 ![Sample diffuse texture](http://s14.directupload.net/images/140717/9ywhkjnj.png)
 
-Your normal texture should be 8bit RGB, and store values from 0 to 1. **It is important** that you don't use the normal texture to modify the intensity of the bump mapping, but instead the bump-map-strength parameter (see below), and store the full intensity in the normal map. The values in the normal map should be normalized from -1 .. 1 to 0 .. 1 (most exporters like crazyBump, shaderMap already do that). Again, a sample normal texture:
+### Normal  Texture
+Your normal texture should be 8bit RGB, and store values from 0 to 1. **It is important** that you don't use the normal texture to modify the intensity of the bump mapping, but instead the bump-map-strength parameter (see below), and store the full intensity in the normal map. The values in the normal map should be normalized from -1 .. 1 to 0 .. 1 **in Tangent Space** (most exporters like crazyBump, shaderMap already do that). Again, a sample normal texture:
 
 ![Sample normal texture](http://s14.directupload.net/images/140717/omdepiec.png)
 
+### Specular Texture
 The specular texture should be 8bit RGB, although only the R channel is used. When packing the pipeline (todo: link to manual page), it will be merged with the other textures. The values should range from 0 .. 1, again, don't use this texture to adjust the specular intensity! Modify the specular-factor instead (see below). Sample specular texture:
 
 ![Sample specular texture](http://s7.directupload.net/images/140717/xymlucim.png)
