@@ -16,7 +16,9 @@ settings for the pipeline, and is explained here: [Configuring the Pipeline](Con
 
 The Pipeline uses Physically Based Shading (todo: Add link to wiki page). Your shaders have to output 4 constraints: metallic, roughness, specular, baseColor. You can find a very well explanation of them at the documentation of the UnrealEngine 4 [here](https://docs.unrealengine.com/latest/INT/Engine/Rendering/Materials/PhysicallyBased/index.html).
 
-The pipeline already provides a bunch of functions which simplify the material handling. You can have a look at the default shader [here](https://github.com/tobspr/RenderPipeline/blob/master/Shader/DefaultObjectShader.fragment), which should be pretty self explanatory Your shader also has to set the position and normal in **world** space, you can find an example vertex shader [here](https://github.com/tobspr/RenderPipeline/blob/master/Shader/DefaultObjectShader.vertex).
+When you don't need any special features, you can just use the Default Shader, which you can get with `renderPipeline.getDefaultObjectShader(tesselation=False)`. Your object should have the textures and materials applied like in [Exporting from Blender](Exporting-from-Blender).
+ 
+Otherwise the pipeline already provides a bunch of functions which simplify the material handling. You can have a look at the default fragment shader [DefaultShader.fragment](https://github.com/tobspr/RenderPipeline/blob/master/Shader/DefaultObjectShader.fragment), which should be pretty self explanatory. Your shader also has to set the position and normal in **world** space, also velocity, you can find a basic vertex shader [here](https://github.com/tobspr/RenderPipeline/blob/master/Shader/DefaultObjectShader.vertex).
 
 ### Adding Lights
 
