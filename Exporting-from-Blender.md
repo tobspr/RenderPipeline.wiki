@@ -36,7 +36,10 @@ The specular texture should be 8bit RGB, although only the R channel is used. Wh
 
 ![Sample specular texture](http://s7.directupload.net/images/140717/xymlucim.png)
 
+### Roughness Texture
 The roughness texture will be empty the most time, but you can use it to add scratches or rust to the surface. The same rules as for the specular texture apply.
+
+## Material Scalars
 
 Now, that you have setup the textures, you want to adjust the material scalars. There are multiple of them, each should be tweaked carefully:
 
