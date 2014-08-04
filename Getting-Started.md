@@ -8,7 +8,7 @@ Using the Render Pipeline only requires a few steps to setup:
     self.renderPipeline.loadSettings("pipeline.ini")
     self.renderPipeline.create()
 
-You can find a sample pipeline.ini in the repository, right [here](https://github.com/tobspr/RenderPipeline/blob/master/pipeline.ini). This file contains all relevant
+You can find a sample pipeline.ini in the repository, right [here](https://github.com/tobspr/RenderPipeline/blob/master/Config/pipeline.ini). This file contains all relevant
 settings for the pipeline, and is explained here: [Configuring the Pipeline](Configuring-the-Pipeline)
 
 The pipeline needs a temporary directory for writing the shader cache. The default write directory is "temp/". However, if the application does not have write access to that directory, you should pass a writeable directory path with:
