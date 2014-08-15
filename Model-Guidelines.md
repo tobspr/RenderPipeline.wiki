@@ -10,6 +10,6 @@ For an optimal performance, your models should have arround 5,000 - 50,000 verti
 
 ![Backface Culling enabled](http://s14.directupload.net/images/140717/xzph56x6.png)
 
-Also, **do not** Ignore normals and use setTwoSided in the app. That is another waste of performance. Instead, manually correct the model, or even better, create it correct from the beginning.
+Also, **do not** Ignore normals and use `setTwoSided` in the app. That is another waste of performance. Instead, manually correct the model, or even better, create it correct from the beginning.
 
 
