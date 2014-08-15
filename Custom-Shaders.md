@@ -17,7 +17,9 @@ For loading a compute shader:
 shader = BetterShader.loadCompute("Path/To/Compute/Shader")
 ```
 
-For loading a regular shader, the order is: Vertex, Fragment, Geometry, Tesselation Control, Tesselation Evaluation. You don't have to provide all shaders, so you can pass only a vertex and fragment shader for example:
+For loading a regular shader, the order is: 
+`Vertex, Fragment, Geometry, Tesselation Control, Tesselation Evaluation`.
+ You don't have to provide all shaders, so you can pass only a vertex and fragment shader for example:
 ```python
 shader = BetterShader.loadCompute("vertex.glsl", "fragment.glsl")
 ```
