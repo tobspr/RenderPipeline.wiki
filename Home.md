@@ -1,6 +1,8 @@
 This pipeline provides full deferred rendering for Panda3D. For a list of Features, see the Readme.md.
 The pipeline is a work in progress. Feel free to join the development!
 
+**Notice:** This wiki is far from beeing complete. If you have further questions, you can always contact me at #panda3d on freenode IRC.
+
 ### Forum-Thread with screenshots
 [Panda3D Forums](http://www.panda3d.org/forums/viewtopic.php?f=6&t=17050)
 
