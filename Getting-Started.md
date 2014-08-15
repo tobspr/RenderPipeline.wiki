@@ -11,17 +11,10 @@ If you did not install the pipeline in your application directory, or don't have
 
 ### Adding Lights
 
-In order to make your objects visible, you have to add some lights. You can find a list of supported lights here: [Lights](Lights). For the beginning, a simple PointLight will do it:
+In order to make your objects visible, you have to add some lights. You can find a list of supported lights at the [Lights](Lights) page, also more detailed information how to create a light. For now, a simple PointLight will do it:
 
     sampleLight = PointLight() 
     sampleLight.setRadius(400.0)
     sampleLight.setColor(Vec3(1))
     sampleLight.setPos(Vec3(10,10,10))
     self.renderPipeline.addLight(sampleLight)
-
-
-You can find more information about lights and enabling shadows [here](Lights).
-
-
-
-
