@@ -1,4 +1,5 @@
-This pipeline provides full deferred rendering for Panda3D. 
+This pipeline provides full deferred rendering for Panda3D. For a list of Features, see the Readme.md.
+The pipeline is a work in progress. Feel free to join the development!
 
 ### Forum-Thread with screenshots
 [Panda3D Forums](http://www.panda3d.org/forums/viewtopic.php?f=6&t=17050)
