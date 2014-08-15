@@ -6,7 +6,7 @@ You can set a base path, in case the pipeline was not installed in your root dir
 
     self.renderPipeline.getMountManager().setBasePath("root_directory/")
 
-You can pass a relative or an absolute path.
+You can pass a relative or an absolute path. `root_directory` should point to the directory where `Shader` and  `Data` are contained.
 
 ### Setting the temporary path
 
