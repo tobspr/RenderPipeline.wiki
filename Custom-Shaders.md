@@ -13,20 +13,16 @@ There is a material-editor planned to simplify the creation of new materials.
 You can use the builtin `Shader.load` to load your custom shaders. However, you cannot use includes then. For that purpose, there exists a `BetterShader` class, which has almost the same interface as `Shader`, but handles includes and also caches Shaders.
 
 For loading a compute shader:
-
 ```python
 shader = BetterShader.loadCompute("Path/To/Compute/Shader")
 ```
 
-For loading a regular shader:
-
+For loading a regular shader, the order is: Vertex, Fragment, Geometry, Tesselation Control, Tesselation Evaluation. You don't have to provide all shaders, so you can pass only a vertex and fragment shader for example:
 ```python
 shader = BetterShader.loadCompute("vertex.glsl", "fragment.glsl")
 ```
 
-
-
-
-
-
-
+You can also skip parameters, e.g. if you want to have a vertex, fragment and tesselation shader, but no geometry shader:
+```python
+shader = BetterShader.loadCompute("vertex.glsl", "fragment.glsl", "", "tesscontrol.glsl", "tesseval.glsl")
+```
