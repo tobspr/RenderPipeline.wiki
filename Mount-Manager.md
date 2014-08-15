@@ -10,7 +10,7 @@ You can pass a relative or an absolute path.
 
 ### Setting the temporary path
 
-By default, the temporary directory is `<basePath>/temp/`. In that directory the shader cache and other temporary pipeline files will be stored. However, if your application does not have write permission to that dierctory, the pipeline will fail to load. You can set the write directory with
+By default, the temporary directory is `<basePath>/temp/`. In that directory the shader cache and other temporary pipeline files will be stored. However, if your application does not have write permission to that directory, the pipeline will fail to load. You can set the write directory with
 
     self.renderPipeline.getMountManager().setWritePath("write_directory/")
 
