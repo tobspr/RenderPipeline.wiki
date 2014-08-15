@@ -4,7 +4,7 @@ The mount manager manages the pipeline filesystem, and takes care of locating th
 
 You can set a base path, in case the pipeline was not installed in your root directory. You can do this with
 
-    self.renderPipeline.getMountManager().setBasePath("path/to/the/root/directory")
+    self.renderPipeline.getMountManager().setBasePath("root_directory/")
 
 You can pass a relative or an absolute path.
 
@@ -12,7 +12,7 @@ You can pass a relative or an absolute path.
 
 By default, the temporary directory is `<basePath>/temp/`. In that directory the shader cache and other temporary pipeline files will be stored. However, if your application does not have write permission to that dierctory, the pipeline will fail to load. You can set the write directory with
 
-    self.renderPipeline.getMountManager().setWritePath("path/to/a/writeable/directory")
+    self.renderPipeline.getMountManager().setWritePath("write_directory/")
 
 **Important:** The pipeline will *not* delete the write path! Your application has to take care of cleaning it after closing, e.g:
 
