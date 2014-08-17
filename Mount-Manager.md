@@ -22,7 +22,7 @@ self.renderPipeline.getMountManager().setWritePath("write_directory/")
 import atexit
 import tempfile
 import shutil
-
+# ...
 writeDirectory = tempfile.mkdtemp(prefix='Pipeline-tmp')
 self.renderPipeline.getMountManager().setWritePath(writeDirectory)
 atexit.register(shutil.rmtree, writeDirectory)
