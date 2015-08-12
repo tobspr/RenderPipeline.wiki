@@ -16,15 +16,3 @@ By default, the temporary directory is `<basePath>/temp/`. In that directory the
 self.renderPipeline.getMountManager().setWritePath("write_directory/")
 ```
 
-**Important:** The pipeline will *not* delete the write path! Your application has to take care of cleaning it after closing, e.g:
-
-```python
-import atexit
-import tempfile
-import shutil
-...
-writeDirectory = tempfile.mkdtemp(prefix='Pipeline-tmp')
-self.renderPipeline.getMountManager().setWritePath(writeDirectory)
-atexit.register(shutil.rmtree, writeDirectory)
-```
-
