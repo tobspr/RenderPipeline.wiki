@@ -4,7 +4,7 @@ This article is divided into two sections. The first section covers how to creat
 
 This pipeline uses Physically Based Shading. In order to create your materials properly in Blender, there are a few important things:
 
-First, **every** material has 4 or 5 textures, in the following order (explanation below, keep reading!):
+First, every material has up to 5 textures, in the following order (explanation below, keep reading!):
 
 0. Diffuse
 1. Normal
@@ -12,12 +12,14 @@ First, **every** material has 4 or 5 textures, in the following order (explanati
 3. Roughness
 4. Displace (Optional)
 
-It is important that you don't skip any of the slots, as the indices change then! If you have a material which does not require a normal texture for example, setup an empty texture for it. There are empty textures included in the pipeline at Data/Textures/EmptyXXXTexture.png. It could look like this then:
+It is important that you don't skip any of the slots, as the indices change then! If you have a material which does not require a normal texture for example, setup an empty texture for it. There are empty textures included in the pipeline at Data/Textures/Empty<???>Texture.png. It could look like this then:
 
 ![Material with no real assigned textures](http://s7.directupload.net/images/140717/t8rtu3nv.png)
 
-You should use the empty textures provided by the pipeline, as they contain some fixed (necessary) values. Remember to use UV-Mapped coordinates for **all** textures, otherwise yabee can not export them properly.
+You should use the empty textures provided by the pipeline, as they contain some fixed (necessary) values. 
+However, you don't have to assign empty textures if no real texture comes in a lower slot - the pipeline will assign the empty textures automatically if you call `self.renderPipeline.fillTextureStages(render)`. So if you just have a Diffuse and Normal texture, you don't have to assign those empty textures, but if you want a Diffuse, Normal and Displacement texture, you will have to include those empty textures inbetween.
 
+**Remember to use UV-Mapped coordinates for all textures, otherwise yabee can not export them properly.**
 
 All textures sizes should be a power-of two. I recommend a size of 1024x1024 or less, but for highly detailed materials you can use higher resolutions. Notice that not all textures have to have the same size. You can for example use a 512x512 for the diffuse, but a 2048x2048 texture for the specular to increase detail.
 
@@ -27,17 +29,17 @@ Your diffuse texture should be 8bit sRGBA (notice the sRGB color space! otherwis
 ![Sample diffuse texture](http://s14.directupload.net/images/140717/9ywhkjnj.png)
 
 ### Normal  Texture
-Your normal texture should be 8bit RGB, and store values from 0 to 1. **It is important** that you don't use the normal texture to modify the intensity of the bump mapping, but instead the bump-map-strength parameter (see below), and store the full intensity in the normal map. The values in the normal map should be normalized from -1 .. 1 to 0 .. 1 **in Tangent Space** (most exporters like crazyBump, shaderMap already do that). Again, a sample normal texture:
+Your normal texture should be 8bit RGB, and store values from 0 to 1. **It is important** that you don't use the normal texture to modify the intensity of the bump mapping, but instead the bump-map-strength parameter (see below), and store the full intensity in the normal map. The values in the normal map should be range from 0 .. 1 **in Tangent Space** (most exporters like crazyBump, shaderMap, bitmap2material already do that). Again, a sample normal texture:
 
 ![Sample normal texture](http://s14.directupload.net/images/140717/omdepiec.png)
 
 ### Specular Texture
-The specular texture should be 8bit RGB, although only the R channel is used. When packing the pipeline (todo: link to manual page), it will be merged with the other textures. The values should range from 0 .. 1, again, don't use this texture to adjust the specular intensity! Modify the specular-factor instead (see below). Sample specular texture:
+The specular texture should be 8bit RGB, although only the R channel is used. The values should range from 0 .. 1, again, don't use this texture to adjust the specular intensity! Modify the specular-factor instead (see below). Sample specular texture:
 
 ![Sample specular texture](http://s7.directupload.net/images/140717/xymlucim.png)
 
 ### Roughness Texture
-The roughness texture will be empty the most time, but you can use it to add scratches or rust to the surface. The same rules as for the specular texture apply.
+The roughness texture will be plain white the most time, but you can use it to add scratches or rust to the surface. The same rules as for the specular texture apply.
 
 ## Material Scalars
 
@@ -70,7 +72,7 @@ mostly will be something inbetween, like 0.2. It is stored in the B component of
 
 **Bump-Map Strength**
 
-This scalar gets multiplied with your normal map. It controls the intensity of the normal map, and should be stored in the alpha component. To make the alpha component available, first enable transparency:
+This scalar gets multiplied with your normal map. It controls the intensity of the normal map and thus bumpmapping, and should be stored in the alpha component. To make the alpha component available, first enable transparency:
 
 ![enabling transparency](http://s1.directupload.net/images/140717/qime66yx.png)
 
@@ -102,11 +104,7 @@ Now, as you have your .egg file, I highly recommend converting it to a .bam file
 
 Whereas `myModel.egg` is the path to your model, and `myModel.bam` is the path where the converted file will be saved.
 
-When it finished converting, you can simply load the model in the pipeline with `loader.loadModel("PathToMyModel")`. I recommend calling `flattenLight()` on the model then, as that gives a small performance improvement. Finally, you have to apply the material shader to your object:
+When it finished converting, you can simply load the model in the pipeline with `loader.loadModel("PathToMyModel")`. I recommend calling `flattenLight()` on the model then, as that gives a small performance improvement. 
 
-    model.setShader(renderPipeline.getDefaultObjectShader(useTesselation))
-
-The method `getDefaultObjectShader` returns the default shader for all normal scene objects. If you want to have your object tesselated (then you need a displacement map), set `useTesselation` to `True`. (**Notice:** Highly Experimental! Might be broken at some times!). Otherwise set it to `False`.
-
-Now, if you did everything correct, you should see your model in the pipeline. If your model looks strange, or you think a map might be missing, head over to [Debugging](Debugging)
+If you did everything correct, you now should see your model in the pipeline. If your model looks strange, or you think a map might be missing, head over to [Debugging](Debugging)
 
