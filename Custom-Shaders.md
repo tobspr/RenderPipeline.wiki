@@ -2,7 +2,7 @@
 The Pipeline uses **Physically Based Shading**. Your shaders have to output 4 constraints: metallic, roughness, specular, baseColor. You can find a very well explanation of them at the documentation of the UnrealEngine 4 [here](https://docs.unrealengine.com/latest/INT/Engine/Rendering/Materials/PhysicallyBased/index.html). In case you want to write your own effects or even shaders, continue to read!
 
 ### Default Shaders
-In case you do not need any special features, you can just use the Default Shader, which is applied to render by default. Your object should have the textures and materials applied like in [Exporting from Blender](Exporting-from-Blender). The default shader will extract those values and output them.
+In case you do not need any special features, you can just use the Default Shader, which is applied to render by default. Your object should have the textures and materials applied as described in [Exporting from Blender](Exporting-from-Blender). The default shader will extract those values and output them.
 
 ### Custom Shaders
 Most desired effects can be implemented using the [Effects](Effect System), you should use it whenever possible. The effect system has the advantage that your effects do not get outdated with newer pipeline versions.
