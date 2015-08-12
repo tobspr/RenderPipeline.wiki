@@ -1,4 +1,4 @@
-Using the Render Pipeline only requires a few steps to setup. 
+Using the Render Pipeline only requires a few steps to setup:
 
 ### Initializing the Pipeline
 
