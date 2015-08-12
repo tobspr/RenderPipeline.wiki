@@ -3,7 +3,7 @@ The pipeline is a work in progress. Feel free to join the development!
 
 **Notice:** This wiki is far from beeing complete. If you have further questions, or want to contribute, you can always find me at **#panda3d** on freenode IRC.
 
-### Forum-Thread with screenshots
+### Forum-Thread and Screenshots
 [Panda3D Forums](http://www.panda3d.org/forums/viewtopic.php?f=6&t=17050)
 
 ### Getting Started
