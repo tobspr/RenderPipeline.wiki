@@ -12,7 +12,7 @@ First, every material has up to 5 textures, in the following order (explanation 
 3. Roughness
 4. Displace (Optional)
 
-It is important that you don't skip any of the slots, as the indices change then! If you have a material which does not require a normal texture for example, setup an empty texture for it. There are empty textures included in the pipeline at Data/Textures/Empty<???>Texture.png. It could look like this then:
+It is important that you don't skip any of the slots, as the indices change then! If you have a material which does not require a normal texture for example, setup an empty texture for it. There are empty textures included in the pipeline at `Data/Textures/Empty<XXX>Texture.png`. It could look like this then:
 
 ![Material with no real assigned textures](http://s7.directupload.net/images/140717/t8rtu3nv.png)
 
