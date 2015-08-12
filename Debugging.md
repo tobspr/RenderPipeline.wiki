@@ -7,3 +7,10 @@ You can also set `displayDebugStats=True`, this will show some stats at the top-
 
 ### Debugging Performance with Pstats
 To debug the performance of your application, first make sure you have `pstats-gpu-timing #t` enabled in your configuration.prc. You can then connect as usual to pstats, select your gpu at the topbar and check what takes the most time.
+
+
+### Bug Reports
+The pipeline comes with a bug reporter tool, you can press `F7` to fill out a bug report. The pipeline will then collect all neccessary data and create a ZIP-Archive which you can send me. The archive will be stored at `BugReports/<report-id>`.
+
+
+
