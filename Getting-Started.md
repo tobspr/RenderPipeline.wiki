@@ -11,7 +11,7 @@ You should download the latest version from github. Either clone the repositorit
 
 ### 3. Installing the Pipeline
 
-Place the pipeline in a subfolder of your project, e.g. RenderPipeline/. That was it! You can now load the pipeline in your program, see below.
+Place the pipeline in a subfolder of your project, e.g. `RenderPipeline/`. That was it! You can now load the pipeline in your program, see below.
 
 ### 4. Initializing the Pipeline
 
