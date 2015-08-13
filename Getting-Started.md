@@ -3,7 +3,7 @@ Using the Render Pipeline only requires a few steps to setup:
 ### 1. Getting an up-to-date Panda3D build
 
 For the pipeline you need a recent Panda3D build, go and grab it [here](https://github.com/panda3d/panda3d). When
-you successfully compiled it, head over to the next step. In case you have trouble compiling it, you can always askf or help on the forums or the panda3d irc!
+you successfully compiled it, head over to the next step. In case you have trouble compiling it, you can always ask or help on the forums or the panda3d irc!
 
 ### 2. Getting the Pipeline
 
