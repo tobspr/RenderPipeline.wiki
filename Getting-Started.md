@@ -8,7 +8,7 @@ You should download the latest version from github. Either clone the repositorit
 
 Place the pipeline in a subfolder of your project, e.g. RenderPipeline/. That was it! You can now load the pipeline in your program, see below.
 
-### Initializing the Pipeline
+### 3. Initializing the Pipeline
 
 You can find a code-snippet showing how to initialize the pipeline here: [Sample-01](https://github.com/tobspr/RenderPipeline/blob/master/Samples/01-Simple/main.py)
 
