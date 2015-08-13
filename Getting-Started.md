@@ -1,5 +1,13 @@
 Using the Render Pipeline only requires a few steps to setup:
 
+### 1. Getting the Pipeline
+
+You should download the latest version from github. Either clone the repositority or use the "Download ZIP" button. Notice that sometimes I might commit unstable features (I try not to), so in case it is not working it might be worth trying an older commit.
+
+### 2. Installing the Pipeline
+
+Place the pipeline in a subfolder of your project, e.g. RenderPipeline/. That was it! You can now load the pipeline in your program, see below.
+
 ### Initializing the Pipeline
 
 You can find a code-snippet showing how to initialize the pipeline here: [Sample-01](https://github.com/tobspr/RenderPipeline/blob/master/Samples/01-Simple/main.py)
