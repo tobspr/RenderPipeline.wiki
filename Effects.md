@@ -61,7 +61,7 @@ The code specified at that section gets inserted into the template, to build the
 
 ### Debugging the created shaders
 
-If you get a shader error for example, or want to see how your effects gets translated into a shader, you can have a look at the temporary generated files. First, you have to make sure that you set a physical write path (see [MountManager](MountManager)). Then, while the pipeline is running, head over to that temporary path. You will see a lot of generated shader files, including the shader file generated for your effect. If you look at that file, you will see a lot of comments, telling the line numbers, and wheter the line was generated from the template or the effect file. For example, the effect from the previous section got translated to:
+If you get a shader error for example, or want to see how your effects gets translated into a shader, you can have a look at the temporary generated files. First, you have to make sure that you set a physical write path (see [Mount Manager](Mount-Manager)). Then, while the pipeline is running, head over to that temporary path. You will see a lot of generated shader files, including the shader file generated for your effect. If you look at that file, you will see a lot of comments, telling the line numbers, and wheter the line was generated from the template or the effect file. For example, the effect from the previous section got translated to:
 
 ```glsl
                  ...
@@ -72,7 +72,7 @@ If you get a shader error for example, or want to see how your effects gets tran
 
 /* Hook material */
 /* E 0000 */     m.roughness = 0.123;
-/* E 0001 */     m.roughness = 0.456;
+/* E 0001 */     m.specular = 0.456;
 
 /* T 0036 */     render_material(m);
 /* T 0037 */ }
