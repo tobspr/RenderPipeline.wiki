@@ -1,4 +1,4 @@
-The effects system was introduced to make creating custom shaders easier. An effect file uses builtin  emplates and injects shader code at predefined "hooks". That way the effects are compatible with different pipeline versions, even if the template code changes.
+The effects system was introduced to make creating custom shaders easier. An effect file uses builtin  templates and injects shader code at predefined "hooks". That way the effects are compatible with different pipeline versions, even if the template code changes.
 
 Each effect is a yaml file, containing information which shader templates to use and shader code to be injected into the hooks. The default effect file looks like this:
 
