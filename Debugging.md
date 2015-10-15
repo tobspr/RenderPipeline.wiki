@@ -1,7 +1,10 @@
 ### The pipeline debugger
+
+**Note**: This page is outdated. It has to get updated first.
+
 The pipeline has a builtin debugger. You can enable it by setting `displayOnscreenDebugger=True` in the pipeline.ini.
 
-You can then press `G` to show the debugger, and `V` to show the buffer viewer.
+You can then press `G` to show the debugger, `V` to show the buffer viewer and `C` to show the pipe inspector.
 
 You can also set `displayDebugStats=True`, this will show some stats at the top-right of your screen, including estimated VRAM, number of rendered lights and some additional information.
 
