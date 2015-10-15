@@ -11,7 +11,7 @@ You should download the latest version from github. Either clone the repositorit
 
 ### 3. Installing the Pipeline
 
-Place the pipeline in a subfolder of your project, e.g. `RenderPipeline/`. That was it! You can now load the pipeline in your program, see below.
+Place the pipeline in a subfolder of your project, e.g. `RenderPipeline/`, then run the `setup.py`. You can now load the pipeline in your program, see below.
 
 ### 4. Initializing the Pipeline
 
@@ -24,9 +24,9 @@ The sample shows the basic code required to run the pipeline. In the most cases,
 In order to make your objects visible, you have to add some lights. You can find a list of supported lights at the [Lights](Lights) page, also more detailed information how to create a light. For now, a simple PointLight will do it:
 
     sampleLight = PointLight() 
-    sampleLight.setRadius(400.0)
-    sampleLight.setColor(1, 1, 1))
-    sampleLight.setPos(10,10,10))
-    self.renderPipeline.addLight(sampleLight)
+    sampleLight.set_radius(400.0)
+    sampleLight.set_color(1, 1, 1))
+    sampleLight.set_pos(10,10,10))
+    self.renderPipeline.add_light(sampleLight)
 
 Thats it! Make sure you don't do `from panda3d.core import *` since panda also has a class called PointLight!
