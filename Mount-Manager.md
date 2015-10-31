@@ -15,7 +15,10 @@ By default, the temporary directory is a virtual directory which does not exist 
 ```python
 self.render_pipeline.get_mount_manager().set_write_path("write_directory/")
 ```
-Notice that the mount manager will try to cleanup the folder after the pipeline was closed, so the tempfiles only exist while the pipeline is running
+Notice that the mount manager will try to cleanup the folder after the pipeline was closed, so the tempfiles only exist while the pipeline is running. If you want to prevent this, use:
+```python
+self.render_pipeline.get_mount_manager().disable_cleanup()
+```
 
 ### Initializing the mount manager
 
