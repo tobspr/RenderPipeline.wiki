@@ -11,7 +11,7 @@ You should download the latest version from github. Either clone the repositorit
 
 ### 3. Installing the Pipeline
 
-** This applies to the refactoring_beta branch only! If you are using the master branch, skip this **
+**This applies to the refactoring_beta branch only! If you are using the master branch, skip this**
 Place the pipeline in a subfolder of your project, e.g. `RenderPipeline/`, then run the `setup.py`. You can now load the pipeline in your program, see below.
 
 ### 4. Initializing the Pipeline
