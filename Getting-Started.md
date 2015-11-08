@@ -11,7 +11,9 @@ You should download the latest version from github. Either clone the repositorit
 
 ### 3. Installing the Pipeline
 
-**This applies to the refactoring_beta branch only! If you are using the master branch, skip this**
+**This applies to the refactoring_beta branch only! If you are using the master branch, skip this**.
+
+
 Place the pipeline in a subfolder of your project, e.g. `RenderPipeline/`, then run the `setup.py`. You can now load the pipeline in your program, see below.
 
 ### 4. Initializing the Pipeline
@@ -22,7 +24,8 @@ The sample shows the basic code required to run the pipeline. In the most cases,
 
 ### 5. Adding Lights
 
-** Notice: If you are using the master branch instead of the refactoring branch, you have to use `camelCase` instead of `under_score`, e.g. `setRadius` instead of `set_radius` **
+**Notice: If you are using the master branch instead of the refactoring branch, you have to use `camelCase` instead of `under_score`, e.g. `setRadius` instead of `set_radius`.**
+
 In order to make your objects visible, you have to add some lights. You can find a list of supported lights at the [Lights](Lights) page, also more detailed information how to create a light. For now, a simple PointLight will do it:
 
     sampleLight = PointLight() 
