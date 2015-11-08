@@ -31,7 +31,7 @@ In order to make your objects visible, you have to add some lights. You can find
     sampleLight = PointLight() 
     sampleLight.set_radius(400.0)
     sampleLight.set_color(1, 1, 1))
-    sampleLight.set_pos(10,10,10))
+    sampleLight.set_pos(10,10,10)
     self.renderPipeline.add_light(sampleLight)
 
 Thats it! Make sure you don't do `from panda3d.core import *` since panda also has a class called PointLight!
