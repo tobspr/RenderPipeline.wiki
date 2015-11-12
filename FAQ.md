@@ -1,7 +1,7 @@
 **My textures look grayish, like they would have a limited color space.** 
 
 Be sure to create your textures in the sRGB color space. Otherwise they will be displayed not correctly.
-Also, don't forget to call `tex.setFormat(Texture.FSrgb)` or `tex.setFormat(Texture.FSrgbAlpha)` after loading the textures.
+Also, don't forget to call `tex.set_format(Texture.F_srgb)` or `tex.set_format(Texture.F_srgb_alpha)` after loading the textures.
 
 ---
 
