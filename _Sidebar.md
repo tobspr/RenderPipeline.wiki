@@ -1,3 +1,5 @@
+## Pipeline Usage
+
 ## Pipeline Internals
 
 * [Pipeline Structure](Pipeline Structure)
