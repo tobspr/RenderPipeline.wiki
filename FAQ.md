@@ -1,6 +1,6 @@
-**My textures look grayish, like they would have a limited color space. What could cause this?**
+**My textures look grayish, like they would have a limited color space. What could cause 
 
-Answer: Be sure to create your textures in the sRGB color space. Otherwise they will be displayed not correctly.
+Be sure to create your textures in the sRGB color space. Otherwise they will be displayed not correctly.
 Also, don't forget to call `tex.setFormat(Texture.FSrgb)` or `tex.setFormat(Texture.FSrgbAlpha)` after loading the textures.
 
 ---
