@@ -7,6 +7,7 @@
 
 ## Advanced Usage
 
+* [Custom Shaders](Custom Shaders)
 * [Effects](Effects)
 
 ## Pipeline Internals
