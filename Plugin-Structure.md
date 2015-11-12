@@ -20,4 +20,17 @@ The `Plugin.py` should contain your plugin base class, see [Plugin API](Plugin A
 
 ## Directory Structure
 
+Additionally to the required files, there exists a proposed directory structure, where the pipeline expects your plugin files (you can also find this structure in the PluginPrefab):
+
+Plugins/<PluginName>/
+        + Resources
+            + some_resource.png
+        + Shader
+            + some_shader_include.inc.glsl
+            + Stages
+                + Stage1.frag.glsl
+                + Stage2.frag.glsl
+
+
+
 
