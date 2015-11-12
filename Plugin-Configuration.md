@@ -34,6 +34,8 @@ To query settings, see the [Plugin API](Plugin API).
 Each setting consists of atleast a `type`, `default`, `label` and `description`.
 There are 4 different setting types: `int`, `float`, `enum` and `bool` where you can choose from. Each settings type adds a few additional options which can be specified. Below you can find a list of examples for those types:
 
+<details>
+    <summary><h3>Setting-Types</h3></summary>
 #### Int-Settings
 
 ```yaml
@@ -76,7 +78,7 @@ some_enum:
     label: Some enum setting
     description: Description of the setting.
 ```
-
+</details>
 
 
 
