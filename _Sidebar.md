@@ -1,4 +1,4 @@
-## Pipeline
+## Pipeline Internals
 
 * [Pipeline Structure](Pipeline Structure)
 
