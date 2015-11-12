@@ -1,3 +1,4 @@
-Plugins
+## Plugin-Interface
 
-test
+[Plugin Configuration](Plugin Configuration)
+[Plugin API](Plugin API)
