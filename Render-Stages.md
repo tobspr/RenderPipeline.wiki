@@ -66,7 +66,7 @@ Right now, you have to edit `Code/StageManager.py` and insert your pipe name at 
 
 Writing shaders for your stages is pretty straightforward. Assuming you created a RenderStage like the example above, which takes SomePipe1 and SomePipe2 to produce SomePipe3 (e.g. by adding both), then your shader could look like this:
 
-"""glsl
+```glsl
 #version 400
 
 // Input from the vertex shader, range 0 .. 1
@@ -84,8 +84,5 @@ void main() {
     vec4 pipe2_value = textureLod(SomePipe2, texcoord, 0);
     output = pipe1_value + pipe2_value;
 }
-
-"""
-
-
+```
 
