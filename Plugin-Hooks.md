@@ -6,6 +6,8 @@ Available hooks are:
 
 This hook gets called when the pipeline starts to setup the render stages. You should create your stages in this hook.
 
+---
+
 ##### `on_pipeline_created`
 
 This hook gets called when the pipeline finished the intialization and is about to render the first frame.
