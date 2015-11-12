@@ -6,4 +6,4 @@ The basic pipeline config is located at `Config/pipeline.yaml`. It controls basi
 
 ### The plugin config
 
-The plugin config is located at `Config/plugins.yaml`. For further information, see [Plugin Configuration](Plugin Configuration)
+The plugin config is located at `Config/plugins.yaml`. For further information, see [Using Plugins](Using Plugins)
