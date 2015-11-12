@@ -1,5 +1,8 @@
 ## Pipeline Usage
 
+* [Home](Home)
+* [Getting Started](Getting Started)
+
 ## Pipeline Internals
 
 * [Pipeline Structure](Pipeline Structure)
