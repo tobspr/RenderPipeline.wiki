@@ -3,6 +3,7 @@
 * [Home](Home)
 * [Getting Started](Getting Started)
 * [Exporting from Blender](Exporting from Blender)
+* [FAQ](FAQ)
 
 ## Advanced Usage
 
