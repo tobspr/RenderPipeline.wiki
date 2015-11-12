@@ -57,7 +57,7 @@ def my_method(self):
 
 The base plugin class provides some methods, here is a list of them:
 
-
+---
 
 ##### get_setting(setting_name)
 This returns the value of the setting named by "setting_name". Throws an exception if the setting does not exist.
