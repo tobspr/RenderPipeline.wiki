@@ -9,6 +9,7 @@
 
 * [Custom Shaders](Custom Shaders)
 * [Effects](Effects)
+* [Mount Manager](Mount Manager)
 
 ## Pipeline Internals
 
