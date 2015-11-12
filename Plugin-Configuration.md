@@ -85,7 +85,7 @@ If you specify a setting as `runtime`, it denotes that the setting can be change
 changes. (E.g. a setting which just changes a shader input should be noted as `runtime`). 
 You should add a hook for when the setting got changed (see [Plugin API](Plugin API)), and do the required work to update the setting when the hook get called.
 
-If you specify a setting as `shader_runtime`, it denotes that the setting can be changed at runtime, but the plugin shaders haved to get recompiled when changing the setting. This is typical for settings like sample count, 
+If you specify a setting as `shader_runtime`, it denotes that the setting can be changed at runtime, but the plugin shaders have to get recompiled when changing the setting. This is typical for settings like sample count, 
 boolean flags which enable / disable features and so on. 
 If a setting noted as `shader_runtime` gets changed, the pipeline will call the hook bound to that setting (if it exists), and reload all plugin shaders *after that*. 
 Most of the time you don't need to write your custom hooks for shader runtime settings.
