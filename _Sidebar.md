@@ -3,6 +3,7 @@
 * [Home](Home)
 * [Getting Started](Getting Started)
 * [Lights](Lights)
+* [Model Guidelines)(Model Guidelines)
 * [Exporting from Blender](Exporting from Blender)
 * [FAQ](FAQ)
 
