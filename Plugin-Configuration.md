@@ -1,4 +1,4 @@
-## Writing plugin configurations
+# Writing plugin configurations
 
 Each plugin has to have its own configuration file, named `config.yaml`. In that configuration file, information about the plugin and settings are contained.
 
@@ -15,7 +15,7 @@ settings:
 
 The above fields should be self-explanatory. The settings field has to be always present, even if the plugin has no settings.
 
-### Settings
+## Settings
 
 `settings` should be a yaml-dictionary where the key denotes the identifier of the setting, and the contents
 specify the contents of the setting. For example:
@@ -77,7 +77,7 @@ some_enum:
     description: Description of the setting.
 ```
 
-### Runtime Settings
+## Runtime Settings
 
 Each setting can be specified as dynamic by adding either `runtime: true` or `shader_runtime: true`.
 
