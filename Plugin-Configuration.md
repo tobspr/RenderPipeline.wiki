@@ -34,8 +34,6 @@ To query settings, see the [Plugin API](Plugin API).
 Each setting consists of atleast a `type`, `default`, `label` and `description`.
 There are 4 different setting types: `int`, `float`, `enum` and `bool` where you can choose from. Each settings type adds a few additional options which can be specified. Below you can find a list of examples for those types:
 
-<details>
-    <summary><h3>Setting-Types</h3></summary>
 #### Int-Settings
 
 ```yaml
@@ -78,7 +76,21 @@ some_enum:
     label: Some enum setting
     description: Description of the setting.
 ```
-</details>
+
+### Runtime Settings
+
+Each setting can be specified as dynamic by adding either `runtime: true` or `shader_runtime: true`.
+
+If you specify a setting as `runtime`, it denotes that the setting can be changed at runtime, without major
+changes. (E.g. a setting which just changes a shader input should be noted as `runtime`). 
+You should add a hook for when the setting got changed (see [Plugin API](Plugin API)), and do the required work to update the setting when the hook get caled.
+
+If you specify a setting as `shader_runtime`, it denotes that the setting can be changed at runtime, but the plugin shaders haved to get recompiled when changing the setting. This is typical for settings like sample count, 
+boolean flags which enable / disable features and so on. 
+If a setting noted as `shader_runtime` gets changed, the pipeline will call the hook bound to that setting (if it exists), and reload all plugin shaders *after that*. 
+Most of the time you don't need to write your custom hooks for shader runtime settings.
+
+
 
 
 
