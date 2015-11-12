@@ -8,12 +8,16 @@ There are certain files which are required for every plugin:
 
 ```
 Plugins/<PluginName>/
-    |-  __init__.py
-    |-  Plugin.py
-    |-  config.yaml
+        +  __init__.py
+        +  Plugin.py
+        +  config.yaml
 ```
 
+The `__init__.py` file should just be empty. It serves for the only reason to be able to import the plugin.
+The `config.yaml` file should contain your [Plugin Configuration](Plugin Configuration).
+The `Plugin.py` should contain your plugin base class, see [Plugin API](Plugin API).
 
 
 ## Directory Structure
+
 
