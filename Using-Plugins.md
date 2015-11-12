@@ -6,4 +6,4 @@ pipeline from loading that plugin. To enable it again, just remove the `#`.
 
 ## Configuring Plugins
 
-Right now there is no way to configure plugins. A plugin configurator GUI is planned tho.
+To configure the plugins, just run the Plugin Configurator which can be found in `Toolkit/PluginConfigurator/`.
