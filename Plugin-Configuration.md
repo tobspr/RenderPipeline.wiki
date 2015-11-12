@@ -83,7 +83,7 @@ Each setting can be specified as dynamic by adding either `runtime: true` or `sh
 
 If you specify a setting as `runtime`, it denotes that the setting can be changed at runtime, without major
 changes. (E.g. a setting which just changes a shader input should be noted as `runtime`). 
-You should add a hook for when the setting got changed (see [Plugin API](Plugin API)), and do the required work to update the setting when the hook get caled.
+You should add a hook for when the setting got changed (see [Plugin API](Plugin API)), and do the required work to update the setting when the hook get called.
 
 If you specify a setting as `shader_runtime`, it denotes that the setting can be changed at runtime, but the plugin shaders haved to get recompiled when changing the setting. This is typical for settings like sample count, 
 boolean flags which enable / disable features and so on. 
