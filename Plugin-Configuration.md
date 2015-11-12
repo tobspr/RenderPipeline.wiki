@@ -17,6 +17,20 @@ The above fields should be self-explanatory. The settings field has to be always
 
 ### Settings
 
+`settings` should be a yaml-dictionary where the key denotes the identifier of the setting, and the contents
+specify the contents of the setting. For example:
+```yaml
+settings:
+    my_setting:
+        -- setting options, see below
+    other_setting:
+        -- setting options, see below
+```
+
+To query settings, see the [Plugin API](Plugin API).
+
+---
+
 Each setting consists of atleast a `type`, `default`, `label` and `description`.
 There are 4 different setting types: `int`, `float`, `enum` and `bool` where you can choose from. Each settings type adds a few additional options which can be specified. Below you can find a list of examples for those types:
 
