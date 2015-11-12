@@ -1,7 +1,11 @@
-## Pipeline Usage
+## Basics
 
 * [Home](Home)
 * [Getting Started](Getting Started)
+
+## Advanced Usage
+
+* [Effects](Effects)
 
 ## Pipeline Internals
 
