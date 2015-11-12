@@ -3,7 +3,7 @@
 ## Pipeline Internals
 
 * [Pipeline Structure](Pipeline Structure)
-* [Render Targets](Render Targets)
+* [Render Stages](Render Stages)
 
 
 ## Plugins
