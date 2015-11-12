@@ -37,44 +37,44 @@ There are 4 different setting types: `int`, `float`, `enum` and `bool` where you
 #### Int-Settings
 
 ```yaml
-    some_int_setting:
-        type: int
-        range: [0, 10]
-        default: 5
-        label: Some integer setting
-        description: Description of the setting.
+some_int_setting:
+    type: int
+    range: [0, 10]
+    default: 5
+    label: Some integer setting
+    description: Description of the setting.
 ```
 
 #### Float-Settings
 
 ```yaml
-    some_float_setting:
-        type: float
-        range: [-5.3, 2.9]
-        default: 2.5
-        label: Some float setting
-        description: Description of the setting.
+some_float_setting:
+    type: float
+    range: [-5.3, 2.9]
+    default: 2.5
+    label: Some float setting
+    description: Description of the setting.
 ```
 
 #### Boolean-Settings
 
 ```yaml
-    some_bool:
-        type: bool
-        default: false
-        label: Some boolean setting
-        description: Description of the setting.
+some_bool:
+    type: bool
+    default: false
+    label: Some boolean setting
+    description: Description of the setting.
 ```
 
 #### Enum-Settings
 
 ```yaml
-    some_enum:
-        type: enum
-        values: [value1, value2, value3]
-        default: value2
-        label: Some enum setting
-        description: Description of the setting.
+some_enum:
+    type: enum
+    values: [value1, value2, value3]
+    default: value2
+    label: Some enum setting
+    description: Description of the setting.
 ```
 
 
