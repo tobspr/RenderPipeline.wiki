@@ -2,6 +2,7 @@
 
 * [Home](Home)
 * [Getting Started](Getting Started)
+* [Lights](Lights)
 * [Exporting from Blender](Exporting from Blender)
 * [FAQ](FAQ)
 
