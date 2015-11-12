@@ -53,6 +53,56 @@ def my_method(self):
     pass
 ```
 
+## Available Plugin methods
+
+The base plugin class provides some methods, here is a list of them:
+
+
+### get_setting(setting_name)
+
+This returns the value of the setting named by "setting_name". Throws an exception if the setting does not exist.
+
+
+### get_resource(resource_path)
+
+Returns the absolute path to a resource, e.g. if you have a file named `tex.png` in your `Resource/` folder,
+you should call `self.get_resource("tex.png")` to get the path to it.
+
+### get_shader_resource(shader_path)
+
+Returns the absolute path to a shader, e.g. if you have a shader named `my_shader.inc.glsl` stored in `Shader/`, you should call `self.get_shader_resource("my_shader.inc.glsl")` to get the path to it.
+
+### create_stage(stage_type)
+
+This method expects the classname of a stage (which derives from RenderStage). *It should only be called in the `on_stage_setup` hook!* It creates an instance of that stage, registers it, and returns the handle to that stage. 
+
+Example usage (assuming you have a class MyStage which derives from RenderStage):
+
+```python
+@PluginHook("on_stage_setup")
+def stage_setup(self):
+    self._stage = self.create_stage(MyStage)
+```
+
+### add_define(name, value)
+
+Adds a define which can be used in all shaders, this should *only be called in the `on_stage_setup` hook!*.
+
+### exec_compute_shader(shader_obj, shader_inputs, exec_size, workgroup_size)
+
+This is a handy function to execute a compute shader instantly. `shader_obj` should be a handle to a Panda3D Shader object. `shader_inputs` should be a dictionary of all shader inputs available to that compute shader.
+`workgroup_size` should be the layout size of the compute shader (those specified as `layout(local_size_x=xxx, ...)` in the shader). `exec_size` should be the size of the compute shader. 
+
+
+
+
+
+
+
+
+
+
+
 
 
 
