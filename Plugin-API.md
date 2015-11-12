@@ -38,6 +38,7 @@ Binding to a hook looks like this:
 ```python
 @PluginHook("hook_name")
 def my_method(self):
+    # Do something
     pass
 ```
 
@@ -48,6 +49,7 @@ When a setting gets changed, which is marked as `runtime` or `shader_runtime` (s
 ```python
 @SettingChanged("my_setting")
 def my_method(self):
+    # Do some work here, e.g. update shader inputs and so on
     pass
 ```
 
