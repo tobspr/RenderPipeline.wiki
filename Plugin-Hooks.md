@@ -26,6 +26,6 @@ This hook gets called before each frame is rendered. You should do your update l
 ---
 ##### `post_render_update`
 
-This hook gets calleed after each frame is rendered. You should not do any update logic here, since it will only be visible in the next frame, but instead do any cleanups if required.
+This hook gets called after each frame is rendered. You should not do any update logic here, since it will only be visible in the next frame, but instead do any cleanups if required.
 
 ---
