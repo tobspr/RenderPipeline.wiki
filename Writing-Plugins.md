@@ -9,4 +9,4 @@ The identifier should be short, and represent the feature the plugin provides, e
 
 After you have done that, you should insert your plugin identifier to `Config/plugins.yaml` to make sure the pipeline loads your plugin.
 
-Now that your plugin gets loaded, you should add functionality to it. 
+Now that your plugin gets loaded, you should add functionality to it, have a look at the [Plugin Structure](Plugin Structure) and [Plugin API](Plugin API).
