@@ -8,8 +8,7 @@ Each configuration file needs to contain at least these fields:
 name: PluginName
 author: your_name <your_name@example.com>
 version: 1.0
-description: >
-    This plugin adds support for some Feature.
+description: This plugin adds support for some Feature.
 settings:
     -- see below
 ```
