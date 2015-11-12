@@ -27,11 +27,13 @@ Plugins/<PluginName>/
         + Resources
             + some_resource.png
         + Shader
-            + some_shader_include.inc.glsl
+            + some_include_file.inc.glsl
             + Stages
                 + Stage1.frag.glsl
                 + Stage2.frag.glsl
-
 ```
+
+You should place required textures (and models) in `Resources`. Your shader include files should be stored in
+`Shader/`, and your stage shaders should be stored in `Shader/Stages/`.
 
 
