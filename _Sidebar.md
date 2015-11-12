@@ -2,6 +2,7 @@
 
 * [Home](Home)
 * [Getting Started](Getting Started)
+* [Exporting from Blender](Exporting from Blender)
 
 ## Advanced Usage
 
