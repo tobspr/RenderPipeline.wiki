@@ -51,6 +51,7 @@ class MyStage(RenderStage):
 
 The pipeline somehow has to know at which point of the rendering process your stage belongs to.
 **Notice: This is subject to change**
+
 Right now, you have to edit `Code/StageManager.py` and insert your pipe name at the `_STAGE_ORDER` definition.
 
 
