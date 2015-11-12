@@ -1,3 +1,5 @@
+### Main-Class
+
 Each plugin should consist of a `Plugin` base class which derives from `BasePlugin`. This is the default `Plugin.py` from the Plugin Prefab:
 
 ```python
@@ -27,3 +29,28 @@ class Plugin(BasePlugin):
         of your plugin gets called. You should do all work to update required
         inputs etc. yourself. """
 ```
+
+### Hooks
+
+Each plugin can specify hooks it would like to bind to. When a hook gets triggered, your function bound to that hook will get called. You can find a list of hooks here: [Plugin Hooks](Plugin Hooks). 
+Binding to a hook looks like this:
+
+```python
+@PluginHook("hook_name")
+def my_method(self):
+    pass
+```
+
+### Setting changes
+
+When a setting gets changed, which is marked as `runtime` or `shader_runtime` (see [Plugin Configuration](Plugin Configuration)), you can specify a custom handler which gets called then. For example, to bind to the setting "my_setting", you would use:
+
+```python
+@SettingChanged("my_setting")
+def my_method(self):
+    pass
+```
+
+
+
+
