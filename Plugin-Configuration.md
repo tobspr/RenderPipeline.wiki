@@ -96,7 +96,7 @@ Most of the time you don't need to write your custom hooks for shader runtime se
 
 There are various additional parameters you can add to your configuration variables:
 
-```
+```yaml
 my_setting:
     -- Only displays the setting in the plugin configurator if my_other_setting is true and
     -- another_setting has the value "someval". Notice you can only reference boolean and
