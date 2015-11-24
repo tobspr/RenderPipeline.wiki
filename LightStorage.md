@@ -4,15 +4,15 @@ Each Light is stored in the LightBuffer with 4 vec4's = **16 floats**
 
 The data layout is:
 
-    +0: Light Type
-    +1: IES Profile Index (or -1 for no profile)
-    +2: Position.x
-    +3: Position.y
-    +4: Position.z
-    +5: Color.r
-    +6: Color.g
-    +7: Color.b
-    [Any additional properties depending on the light type]
+    [V0.x] +0: Light Type
+    [V0.y] +1: IES Profile Index (or -1 for no profile)
+    [V0.z] +2: Position.x
+    [V0.w] +3: Position.y
+    [V1.x] +4: Position.z
+    [V1.y] +5: Color.r
+    [V1.z] +6: Color.g
+    [V1.w] +7: Color.b
+           +8-15: [Any additional properties depending on the light type]
 
 ### NullLights
 
@@ -20,19 +20,20 @@ Null lights have a light type of 0, to indicate there is no light at that positi
 
 #### PointLights
  
-    +0-7: [see above]
-    +8: Radius
-    +9: Inner Radius (For area PointLights)
-    +10-15: [unused]
+    [V2.x] +0-7: [see above]
+    [V2.y] +8: Radius
+    [V2.z] +9: Inner Radius (For area PointLights)
+           +10-15: [unused]
 
 #### SpotLights
 
-    +0-7: [see above]
-    +8:   Radius
-    +9:   Angle
-    +10:  Direction.x
-    +11:  Direction.y
-    +12:  Direction.z
+    [V2.x] +0-7: [see above]
+    [V2.y] +8:   Radius
+    [V2.z] +9:   Angle
+    [V2.w] +10:  Direction.x
+    [V3.x] +11:  Direction.y
+    [V3.y] +12:  Direction.z
+           +13-15: [unused]
 
 
 ## GPU Commands:
