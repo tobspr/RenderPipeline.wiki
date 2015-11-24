@@ -22,7 +22,7 @@ self.render_pipeline.get_mount_manager().disable_cleanup()
 
 ### Initializing the mount manager
 
-After setting the base and eventuall the temporary path, you have to call:
+After eventually setting the base- and the temporary path, you have to call:
 ```python
 self.render_pipeline.get_mount_manager().mount()
 ```
