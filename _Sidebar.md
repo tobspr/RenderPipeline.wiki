@@ -17,7 +17,7 @@
 
 * [Pipeline Structure](Pipeline Structure)
 * [Render Stages](Render Stages)
-* [LightStorage](Light Storage)
+* [Light Storage](LightStorage)
 
 
 ## Plugins
