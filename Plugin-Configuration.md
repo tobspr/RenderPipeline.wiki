@@ -11,6 +11,8 @@ version: 1.0
 description: This plugin adds support for some Feature.
 settings:
     -- see below
+daytime_settings:
+    -- see below
 ```
 
 The above fields should be self-explanatory. The settings field has to be always present, even if the plugin has no settings.
@@ -91,6 +93,9 @@ If a setting noted as `shader_runtime` gets changed, the pipeline will call the 
 Most of the time you don't need to write your custom hooks for shader runtime settings.
 
 
+## Daytime Settings
+
+TODO: Has to get written
 
 
 
