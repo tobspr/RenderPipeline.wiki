@@ -1,6 +1,6 @@
 ## LightStorage
 
-Each Light is stored in the LightBuffer with 4 vec4's = 16 floats
+Each Light is stored in the LightBuffer with 4 vec4's = **16 floats**
 
 The data layout is:
 
