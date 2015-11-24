@@ -33,22 +33,21 @@ For SpotLights, the data layout is:
 
 
 ## GPU Commands:
+Commands have the layout: 
 
-    Commands have the layout: 
+    +0: [Command ID]
+    +1-31: [Command Data]
 
-        +0: [Command ID]
-        +1-31: [Command Data]
-    
-    There are several command types:
+There are several command types:
 
-        CMD_INVALID
+    CMD_INVALID
 
-            Does nothing, gets just skipped
-
-
-        CMD_STORE_LIGHT
-
-            Stores a new light into the light data, command layout:
+        Does nothing, gets just skipped
 
 
-            
+    CMD_STORE_LIGHT
+
+        Stores a new light into the light data, command layout:
+
+
+        
