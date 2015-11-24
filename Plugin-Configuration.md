@@ -89,7 +89,7 @@ You should add a hook for when the setting got changed (see [Plugin API](Plugin 
 
 If you specify a setting as `shader_runtime`, it denotes that the setting can be changed at runtime, but the plugin shaders have to get recompiled when changing the setting. This is typical for settings like sample count, 
 boolean flags which enable / disable features and so on. 
-If a setting noted as `shader_runtime` gets changed, the pipeline will call the hook bound to that setting (if it exists), and reload all plugin shaders *after that*. 
+If a setting noted as `shader_runtime` gets changed, the pipeline will call the hook bound to that setting (if it exists), and reload all shaders of the plugin *after that*. 
 Most of the time you don't need to write your custom hooks for shader runtime settings.
 
 ### Additional Setting Parameters
