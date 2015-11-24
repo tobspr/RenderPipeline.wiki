@@ -65,7 +65,9 @@ This returns the value of the setting named by "setting_name". Throws an excepti
 ---
 
 ##### get_daytime_setting(setting_name, plugin_id = None)
+
 This returns the value of the daytime setting named by "setting_name". Throws an exception if the setting does not exist.  The `plugin_id` can be used to access the daytime settings of other plugins.
+
 ---
 
 ##### is_plugin_loaded(plugin_id)
