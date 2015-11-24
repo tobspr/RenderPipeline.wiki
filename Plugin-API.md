@@ -64,6 +64,17 @@ This returns the value of the setting named by "setting_name". Throws an excepti
 
 ---
 
+##### get_daytime_setting(setting_name, plugin_id=None)
+This returns the value of the daytime setting named by "setting_name". Throws an exception if the setting does not exist.
+`plugin_id` can be used to access the daytime settings of other plugins.
+---
+
+##### is_plugin_loaded(plugin_id)
+Returns whether a plugin with the given id is currently enabled and loaded.
+
+---
+
+
 ##### get_resource(resource_path)
 Returns the absolute path to a resource, e.g. if you have a file named `tex.png` in your `Resource/` folder,
 you should call `self.get_resource("tex.png")` to get the path to it.
