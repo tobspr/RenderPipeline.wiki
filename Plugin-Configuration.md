@@ -36,7 +36,7 @@ To query settings, see the [Plugin API](Plugin API).
 Each setting consists of atleast a `type`, `default`, `label` and `description`.
 There are 4 different setting types: `int`, `float`, `enum` and `bool` where you can choose from. Each settings type adds a few additional options which can be specified. Below you can find a list of examples for those types:
 
-#### Int-Settings
+##### Int-Settings
 
 ```yaml
 some_int_setting:
@@ -47,7 +47,7 @@ some_int_setting:
     description: Description of the setting.
 ```
 
-#### Float-Settings
+##### Float-Settings
 
 ```yaml
 some_float_setting:
@@ -58,7 +58,7 @@ some_float_setting:
     description: Description of the setting.
 ```
 
-#### Boolean-Settings
+##### Boolean-Settings
 
 ```yaml
 some_bool:
@@ -68,7 +68,7 @@ some_bool:
     description: Description of the setting.
 ```
 
-#### Enum-Settings
+##### Enum-Settings
 
 ```yaml
 some_enum:
@@ -79,7 +79,7 @@ some_enum:
     description: Description of the setting.
 ```
 
-## Runtime Settings
+### Runtime Settings
 
 Each setting can be specified as dynamic by adding either `runtime: true` or `shader_runtime: true`.
 
@@ -92,8 +92,21 @@ boolean flags which enable / disable features and so on.
 If a setting noted as `shader_runtime` gets changed, the pipeline will call the hook bound to that setting (if it exists), and reload all plugin shaders *after that*. 
 Most of the time you don't need to write your custom hooks for shader runtime settings.
 
+### Additional Setting Parameters
 
-## Daytime Settings
+There are various additional parameters you can add to your configuration variables:
+
+```
+my_setting:
+    -- Only displays the setting in the plugin configurator if my_other_setting is true and
+    -- another_setting has the value "someval". Notice you can only reference boolean and
+    -- enum properties.
+    display_if: {my_other_setting: true, another_setting: "someval"}
+```
+
+
+
+# Daytime Settings
 
 TODO: Has to get written
 
