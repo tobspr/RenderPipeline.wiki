@@ -1,5 +1,4 @@
-
-LightStorage:
+## LightStorage
 
 Each Light is stored in the LightBuffer with 4 vec4's = 16 floats
 
@@ -33,8 +32,7 @@ For SpotLights, the data layout is:
     +12: Direction.z
 
 
-
-GPU Commands:
+## GPU Commands:
 
     Commands have the layout: 
 
