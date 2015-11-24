@@ -21,11 +21,10 @@ Place the pipeline in a subfolder of your project, e.g. `RenderPipeline/`, then 
 
 ### 4. Initializing the Pipeline
 
-You can find a code-snippet showing how to initialize the pipeline here: [Sample-01](https://github.com/tobspr/RenderPipeline/blob/master/Samples/01-Simple/main.py)
+You can find a code-snippet showing how to initialize the pipeline here: [Sample-01](https://github.com/tobspr/RenderPipeline-Samples/blob/master/02-Roaming-Ralph/main.py)
 
 The sample shows the basic code required to run the pipeline. In the most cases, you want to store the pipeline in a subfolder, check out [Mount Manager](Mount-Manager) to find out how to adjust the paths.
 
 ### 5. Adding Lights & Models
 
 In order to make your objects visible, you have to add some lights. You can find a list of supported lights at the [Lights](Lights) page, also more detailed information how to create a light. 
-
