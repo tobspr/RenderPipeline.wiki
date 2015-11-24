@@ -12,7 +12,7 @@ The data layout is:
     +5: Color.r
     +6: Color.g
     +7: Color.b
-    _[Any additional properties depending on the light type]_
+    [Any additional properties depending on the light type]
 
 
 For PointLights, the data layout is:
