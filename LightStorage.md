@@ -21,18 +21,18 @@ Null lights have a light type of 0, to indicate there is no light at that slot. 
 #### PointLights
  
            +0-7: [see above]
-    [V2.y] +8: Radius
-    [V2.z] +9: Inner Radius (For area PointLights)
+    [V2.x] +8: Radius
+    [V2.y] +9: Inner Radius (For area PointLights)
            +10-15: [unused]
 
 #### SpotLights
 
            +0-7: [see above]
-    [V2.y] +8:   Radius
-    [V2.z] +9:   Angle
-    [V2.w] +10:  Direction.x
-    [V3.x] +11:  Direction.y
-    [V3.y] +12:  Direction.z
+    [V2.x] +8:   Radius
+    [V2.y] +9:   Angle
+    [V2.z] +10:  Direction.x
+    [V2.w] +11:  Direction.y
+    [V3.x] +12:  Direction.z
            +13-15: [unused]
 
 
