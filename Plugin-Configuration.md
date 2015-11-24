@@ -108,7 +108,7 @@ my_setting:
 
 # Daytime Settings
 
-TODO: Has to get written
+TODO: Write me
 
 
 
