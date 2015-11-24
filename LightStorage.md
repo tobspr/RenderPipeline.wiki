@@ -14,16 +14,15 @@ The data layout is:
     +7: Color.b
     [Any additional properties depending on the light type]
 
-### PointLights
-For PointLights, the data layout is:
-    
+#### PointLights
+ 
     +0-7: [see above]
     +8: Radius
     +9: Inner Radius (For area PointLights)
     +10-15: [unused]
 
-### SpotLights
-For SpotLights, the data layout is:
+#### SpotLights
+
     +0-7: [see above]
     +8: Radius
     +9: Angle
