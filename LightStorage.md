@@ -16,7 +16,7 @@ The data layout is:
 
 ### NullLights
 
-Null lights have a light type of 0, to indicate there is no light at that position. They don't have any additional properties, too.
+Null lights have a light type of 0, to indicate there is no light at that slot. They don't have any additional properties, too.
 
 #### PointLights
  
