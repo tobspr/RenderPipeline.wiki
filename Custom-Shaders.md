@@ -8,6 +8,4 @@ The Pipeline uses **Physically Based Shading**. Each shader has to output 4 cons
 #### Using the Effect System
 Most desired effects can be implemented using the [Effect System](Effects), you should use it whenever possible. The effect system has the advantage that your effects do not get outdated with newer pipeline versions.
 
-#### Creating your own Shaders
-In some rare cases you might want to have your own shader, in that case you will have to copy the functionality from the default shader templates (Found at Shaders/Templates/). This is quite a bunch of work, and should only be done if its **really** required! Feel free to contact me if you need any help with this.
 
