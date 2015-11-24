@@ -2,7 +2,7 @@ The mount manager manages the pipeline filesystem, and takes care of locating th
 
 ### Setting the base path
 
-With the newest version of the pipeline, the mount manager automatically detects the base path. However, in some rare cases, you want to set a different base path. In this case, you can do this with:
+**With the newest version of the pipeline, the mount manager automatically detects the base path.** However, in some rare cases, you want to set a different base path. In this case, you can do this with:
 ```python
 self.render_pipeline.get_mount_manager().set_base_path("root_directory/")
 ```
