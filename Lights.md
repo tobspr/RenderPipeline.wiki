@@ -1,5 +1,3 @@
-#Lights
-
 There are several light types in the Pipeline:
 
 ## PointLight
