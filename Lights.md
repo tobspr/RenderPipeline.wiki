@@ -1,9 +1,9 @@
 There are several light types in the Pipeline. All lights share some properties:
 
 ```python
-light.set_position(Vec3 position)  /or/
+light.set_position(Vec3 position)
 light.set_position(float x, float y, float z)
-light.set_color(Vec3 color)  /or/
+light.set_color(Vec3 color)
 light.set_color(float r, float g, float b)
 light.set_ies_profile(int ies_profile)
 ```
