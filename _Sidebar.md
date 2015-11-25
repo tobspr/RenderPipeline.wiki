@@ -9,6 +9,7 @@
 
 ## Advanced Usage
 
+* [IES Profiles](IES Profiles)
 * [Custom Shaders](Custom Shaders)
 * [Effects](Effects)
 * [Mount Manager](Mount Manager)
