@@ -28,15 +28,27 @@ See [IES Profiles](IES Profiles).
 
 This is a radial light positioned at a point. Point Lights have an additional radius and inner radius property, which can be set with:
 ```python
-light.set_radius(float radius)
-light.set_inner_radius(float inner_radius)
+point_light.set_radius(float radius)
+point_light.set_inner_radius(float inner_radius)
 ```
 
 The radius controls the maximum distance in world space, which the light affects. The inner radius controls the size of the light, for point lights this is 0.0, but if you want to have area spherical lights, set this to a value greater than zero.
 
 ## SpotLight
 
+This is a light with a direction and angle, behaving like a camera, or a flashlight. The radius controls the maximum distance after which the influence of the light gets zero. The direction is the forward vector of the light. The FoV just behaves like the FoV on a camera. You can set the properties with:
+
+```python
+spot_light.set_radius(float radius)
+spot_light.set_fov(40)
+spot_light.set_direction(float dx, float dy, float dz)
+spot_light.set_direction(Vec3 direction)
+
+# Helper functions for setting the direction:
+spot_light.look_at(Vec3 position)
+spot_light.look_at(float x, float y, float z)
+```
 
 --- 
 
-More will follow 
+More light types will follow 
