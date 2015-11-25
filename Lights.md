@@ -10,7 +10,7 @@ light.set_ies_profile(int ies_profile)
 
 ### Light position
 
-The light position specified the lights position in world space. (TODO: Add support for lights attached to node paths).
+The light position specifies the lights position in world space. (TODO: Add support for lights attached to node paths).
 
 ### Light color
 
