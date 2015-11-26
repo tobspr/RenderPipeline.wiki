@@ -21,6 +21,20 @@ The light color controls the appearance of the light. A value of `(1.0, 1.0, 1.0
 See [IES Profiles](IES Profiles).
 
 
+# Creating and adding Lights
+
+To create a light, you have to import the light classes. You can do this by doing `from RenderPipeline import SpotLight` or if you are in the same directory: `from __init__ import SpotLight`.
+
+After doing that, you should create an instance of your light and set the desired properties (see below):
+
+```python
+from RenderPipeline import PointLight
+my_light = PointLight()
+# set desired properties, see below
+self.render_pipeline.add_light(my_light)
+```
+
+
 # Light Types
 
 
