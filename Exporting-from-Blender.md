@@ -6,27 +6,29 @@ This pipeline uses Physically Based Shading. In order to create your materials p
 
 First, every material has up to 5 textures, in the following order (explanation below, keep reading!):
 
-0. Diffuse
+0. BaseColor
 1. Normal
 2. Specular
 3. Roughness
 4. Displace (Optional)
 
-It is important that you don't skip any of the slots, as the indices change then! If you have a material which does not require a normal texture for example, setup an empty texture for it. There are empty textures included in the pipeline at `Data/Textures/Empty<XXX>Texture.png`. It could look like this then:
+It is important that you don't skip any of the slots, as the indices change then. If you have a material which does not require a normal texture for example, setup an empty texture for it. There are empty textures included in the pipeline at `Data/Textures/Empty<XXX>Texture.png`. It could look like this then:
 
 ![Material with no real assigned textures](http://s7.directupload.net/images/140717/t8rtu3nv.png)
 
 You should use the empty textures provided by the pipeline, as they contain some fixed (necessary) values. 
-However, you don't have to assign empty textures if no real texture comes in a lower slot - the pipeline will assign the empty textures automatically if you call `self.renderPipeline.fillTextureStages(render)`. So if you just have a Diffuse and Normal texture, you don't have to assign those empty textures, but if you want a Diffuse, Normal and Displacement texture, you will have to include those empty textures inbetween.
+However, you don't have to assign empty textures if no real texture comes in a lower slot - the pipeline will assign the empty textures automatically if you call `self.renderPipeline.fill_texture_stages(render)`. So if you just have a BaseColor and Normal texture, you don't have to assign those empty textures, but if you want a Diffuse, Normal and Displacement texture, you will have to include those empty textures inbetween.
 
 **Remember to use UV-Mapped coordinates for all textures, otherwise yabee can not export them properly.**
 
-All textures sizes should be a power-of two. I recommend a size of 1024x1024 or less, but for highly detailed materials you can use higher resolutions. Notice that not all textures have to have the same size. You can for example use a 512x512 for the diffuse, but a 2048x2048 texture for the specular to increase detail.
+All textures sizes should be a power-of two. I recommend a size of 1024x1024 or less, but for highly detailed materials you can use higher resolutions. Notice that not all textures have to have the same size. You can for example use a 512x512 for the base-color, but a 2048x2048 texture for the specular to increase detail.
 
-### Diffuse Texture
-Your diffuse texture should be 8bit sRGBA (notice the sRGB color space! otherwise it will look greyish), storing the alpha mask in the alpha channel. If your texture is RGB only, no alpha mask will be used. A sample diffuse texture could look like this:
+### Basecolor Texture
+Your basecolor texture should be 8bit sRGBA (notice the sRGB color space! otherwise it will look greyish), storing the alpha mask in the alpha channel. If your texture is RGB only, no alpha mask will be used. A sample basecolor texture could look like this:
 
 ![Sample diffuse texture](http://s14.directupload.net/images/140717/9ywhkjnj.png)
+
+If your material is nonmetallic, the basecolor texture will be used as the diffuse texture. Otherwise it will be used as the specular texture.
 
 ### Normal  Texture
 Your normal texture should be 8bit RGB, and store values from 0 to 1. **It is important** that you don't use the normal texture to modify the intensity of the bump mapping, but instead the bump-map-strength parameter (see below), and store the full intensity in the normal map. The values in the normal map should be range from 0 .. 1 **in Tangent Space** (most exporters like crazyBump, shaderMap, bitmap2material already do that). Again, a sample normal texture:
@@ -47,7 +49,7 @@ Now, that you have setup the textures, you want to adjust the material scalars. 
 
 **Base Color**
 
-The base color is also known as diffuse or albedo. When the material is not metallic, this is the diffuse color. When the material is metallic, this represents the specular color. Your diffuse texture will get multiplied with that. The diffuse texture is stored in the Diffuse section of the material properties:
+The base color is also known as diffuse or albedo. When the material is not metallic, this is the diffuse color. When the material is metallic, this represents the specular color. Your basecolor texture will get multiplied with that. The basecolor texture is stored in the Basecolor section of the material properties:
 
 ![Diffuse modifier](http://s7.directupload.net/images/140717/6zpcimuy.png)
 
