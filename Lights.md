@@ -1,3 +1,20 @@
+
+## Creating and adding Lights
+
+To create a light, you have to import the light classes. You can do this by doing `from RenderPipeline import SpotLight` or if you are in the same directory: `from __init__ import SpotLight`.
+
+After doing that, you should create an instance of your light and set the desired properties (see below):
+
+```python
+from RenderPipeline import PointLight
+my_light = PointLight()
+# set desired properties, see below
+self.render_pipeline.add_light(my_light)
+```
+
+
+## Light types
+
 There are several light types in the Pipeline. All lights share some properties:
 
 ```python
@@ -20,25 +37,10 @@ The light color controls the appearance of the light. A value of `(1.0, 1.0, 1.0
 
 See [IES Profiles](IES Profiles).
 
-
-# Creating and adding Lights
-
-To create a light, you have to import the light classes. You can do this by doing `from RenderPipeline import SpotLight` or if you are in the same directory: `from __init__ import SpotLight`.
-
-After doing that, you should create an instance of your light and set the desired properties (see below):
-
-```python
-from RenderPipeline import PointLight
-my_light = PointLight()
-# set desired properties, see below
-self.render_pipeline.add_light(my_light)
-```
+## Light Types
 
 
-# Light Types
-
-
-## PointLight
+### PointLight
 
 This is a radial light positioned at a point. Point Lights have an additional radius and inner radius property, which can be set with:
 ```python
@@ -48,7 +50,7 @@ point_light.set_inner_radius(float inner_radius)
 
 The radius controls the maximum distance in world space, which the light affects. The inner radius controls the size of the light, for point lights this is 0.0, but if you want to have area spherical lights, set this to a value greater than zero.
 
-## SpotLight
+### SpotLight
 
 This is a light with a direction and angle, behaving like a camera, or a flashlight. The radius controls the maximum distance after which the influence of the light gets zero. The direction is the forward vector of the light. The FoV just behaves like the FoV on a camera. You can set the properties with:
 
