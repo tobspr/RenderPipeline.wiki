@@ -2,6 +2,14 @@ IES Profiles are a way to store the brightness of a light over several angles. T
 
 [IES Light Profiles](http://www.cgarena.com/freestuff/tutorials/max/ieslights/)
 
+
+Example IES Profile (Can be found in `Data/IESProfiles/AreaLight.ies`):
+
+![IES Profile Preview](http://fs5.directupload.net/images/151127/qq4od822.png)
+
+
+
+
 ## Using IES Profiles
 
 Using IES Profiles is straightforward. First you have to decide which IES Profile you want to use. You can then load it with:
