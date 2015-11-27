@@ -29,7 +29,7 @@ Null lights have a light type of 0, to indicate there is no light at that slot. 
 
            +0-7: [see above]
     [V2.x] +8:   Radius
-    [V2.y] +9:   Angle
+    [V2.y] +9:   FOV
     [V2.z] +10:  Direction.x
     [V2.w] +11:  Direction.y
     [V3.x] +12:  Direction.z
