@@ -23,7 +23,7 @@ Place the pipeline in a subfolder of your project, e.g. `RenderPipeline/`, then 
 
 You can find a code-snippet showing how to initialize the pipeline here: [Roaming-Ralph Sample](https://github.com/tobspr/RenderPipeline-Samples/blob/master/02-Roaming-Ralph/main.py#L46)
 
-The sample shows the basic code required to run the pipeline. In the most cases, you want to store the pipeline in a subfolder, check out [Mount Manager](Mount-Manager) to find out how to adjust the paths.
+The sample shows the basic code required to run the pipeline. In the most cases, you want to store the pipeline in a subfolder.
 
 ### 5. Adding Lights & Models
 
