@@ -7,8 +7,9 @@ you successfully compiled it, head over to the next step. In case you have troub
 
 ### 2. Getting the Pipeline
 
-You should download the latest version from github, by cloning the repositority. After cloning it, run:
+You should download the latest version from github, by cloning the repositority, for example with:
 ```
+git clone https://github.com/tobspr/RenderPipeline --depth=1 --branch refactoring_beta --single-branch RenderPipeline
 git submodule init
 git submodule update
 ```
