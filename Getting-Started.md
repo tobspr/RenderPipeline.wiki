@@ -13,8 +13,7 @@ git clone https://github.com/tobspr/RenderPipeline --depth=1 --branch refactorin
 git submodule init
 git submodule update
 ```
-**IMPORTANT:** "Download zip" does not work, since it does not include submodules.
-
+Alternatively you can use the `Download ZIP` button.
 
 ### 3. Installing the Pipeline
 
