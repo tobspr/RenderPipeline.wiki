@@ -17,7 +17,7 @@ Alternatively you can use the `Download ZIP` button.
 
 ### 3. Installing the Pipeline
 
-Place the pipeline in a subfolder of your project, e.g. `RenderPipeline/`, then run the `setup.py`. You can now load the pipeline in your program, see below.
+Place the pipeline in a subfolder of your project, e.g. `RenderPipeline/`, then run the `setup.py`. After successfully running the setup script, you can load the pipeline in your program, see below.
 
 ### 4. Initializing the Pipeline
 
