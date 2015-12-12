@@ -22,12 +22,12 @@ Before use, you must run `setup.py`. This will configure various stuff including
 the pipeline assets.
 
 You will also be asked if you want to use the C++ modules. If you want to use the C++ modules,
-see the instruction on how to compile them <a href="https://github.com/tobspr/RenderPipeline/wiki/Cxx-Modules">here</a>
- 
+see the instruction on how to compile them <a href="https://github.com/tobspr/RenderPipeline/wiki/Cxx-Modules">here</a>. 
+
 ### 4. Initializing the Pipeline
  
 You can find a code-snippet showing how to initialize the pipeline here: [Roaming-Ralph Sample](https://github.com/tobspr/RenderPipeline-Samples/blob/master/02-Roaming-Ralph/main.py#L40).
- 
+
 The sample shows the basic code required to run the pipeline.
  
 The `setup.py` script also offers to install this sample.
@@ -42,13 +42,14 @@ If your example fails to run with:
 ImportError: cannot import name RenderPipeline
 ```
 
-then check the initialization of the `pipeline_path` variable in `main.py`.
+then make sure the RenderPipeline main folder is on your system path. You can configure this in python with `sys.path.insert(0, "path/to/render/pipeline/)`.
 
- 
 ### 5. Accessing the Pipeline Tools
  
 To configure the various plugins that control the pipeline, see the <a href="https://github.com/tobspr/RenderPipeline/wiki/Using%20Plugins">Plugin Configurator</a>.  (Note, you need the Python Qt4 libraries.)
  
+There is also a DayTime editor, see <a href="https://github.com/tobspr/RenderPipeline/wiki/Time-Of-Day">Time of Day</a>.
+
 In a running program, you can use these hotkeys to inspect the pipeline:
  
    * `g`:  toggle Render Mode selection
