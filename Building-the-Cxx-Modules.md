@@ -7,7 +7,8 @@ The pipeline provides several C++ modules. There is a python implementation of t
    * **(Windows only)** Panda3D thirdparty packages, for example from <a target="_blank" href="http://www.panda3d.org/download.php?platform=windows&version=1.9.1&sdk">here</a>
 
 You need these even if you have a precompiled Panda3D release.
-After successfully running the setup script, you can load the pipeline in your program, see below.
+
+After you installed all prerequisites, you can simply run the `setup.py`. It should take care of compiling all modules.
  
 #### Troubleshooting
  
