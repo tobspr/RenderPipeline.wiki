@@ -22,8 +22,7 @@ Before use, you must run `setup.py`. This will configure various stuff including
 the pipeline assets.
 
 You will also be asked if you want to use the C++ modules. If you want to use the C++ modules,
-see the instruction on how to compile them <a href="https://github.com/tobspr/RenderPipeline/wiki/C---Modules">here</a>
-
+see the instruction on how to compile them <a href="https://github.com/tobspr/RenderPipeline/wiki/Cxx-Modules">here</a>
  
 ### 4. Initializing the Pipeline
  
@@ -31,7 +30,7 @@ You can find a code-snippet showing how to initialize the pipeline here: [Roamin
  
 The sample shows the basic code required to run the pipeline.
  
-The `setup.py` script offers to install this sample.
+The `setup.py` script also offers to install this sample.
  
 #### Troubleshooting
  
@@ -42,18 +41,9 @@ If your example fails to run with:
 ```
 ImportError: cannot import name RenderPipeline
 ```
- 
+
 then check the initialization of the `pipeline_path` variable in `main.py`.
- 
-If the example then fails with:
- 
-```
-[!!!] CORE                    You didn't setup the pipeline yet! Please run setup.py.
-```
- 
-and you have already done this, be aware that the pipeline tries to find `pipeline_path` + `Data/install.flag`.  
- 
-For the automatically-installed sample with `pipeline_path` configured as above, for instance, chdir inside `Samples/02-Roaming-Ralph` to make this work.
+
  
 ### 5. Accessing the Pipeline Tools
  
