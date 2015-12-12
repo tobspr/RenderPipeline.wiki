@@ -22,7 +22,7 @@ Before use, you must run `setup.py`. This will configure various stuff including
 the pipeline assets.
 
 You will also be asked if you want to use the C++ modules. If you want to use the C++ modules,
-see the instruction on how to compile them <a href="https://github.com/tobspr/RenderPipeline/wiki/Cxx-Modules">here</a>. 
+see the instruction on how to compile them <a href="https://github.com/tobspr/RenderPipeline/wiki/Building-the-CPP-Modules">here</a>. 
 
 ### 4. Initializing the Pipeline
  
