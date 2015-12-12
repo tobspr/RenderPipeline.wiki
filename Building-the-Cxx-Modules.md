@@ -1,5 +1,4 @@
-
-Choose the C++ build option if at all possible.
+The pipeline provides several C++ modules. There is a python implementation of them, too, but it is slower, and not all features are implemented. You should choose the C++ build option if possible.
 
 **Required for building the C++ modules**:
  
