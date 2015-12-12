@@ -13,7 +13,7 @@
 * [Custom Shaders](Custom Shaders)
 * [Effects](Effects)
 * [Mount Manager](Mount Manager)
-* [Cxx Modules](C++ Modules)
+* [C++ Modules](Cxx Modules)
 
 ## Pipeline Internals
 
