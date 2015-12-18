@@ -1,5 +1,7 @@
 The effects system was introduced to make creating custom shaders easier. An effect file uses builtin  templates and injects shader code at predefined "hooks". That way the effects are compatible with different pipeline versions, even if the template code changes.
 
+## Writing Effects
+
 Each effect is a yaml file, containing information which shader templates to use and shader code to be injected into the hooks. The default effect file looks like this:
 
 ```yaml
@@ -81,5 +83,27 @@ If you get a shader error for example, or want to see how your effects gets tran
 As you can see, `T` specifies a line from the template, and `E` specifies a line inserted from the effect.
 
 
+## Using Effects
+
+To apply an effect to a NodePath, use:
+
+```python
+render_pipeline.set_effect(my_node_path, "Effects/MyEffect.yaml", {
+        "render_gbuffer": True,
+        "render_shadows": True,
+        "alpha_testing": False,
+        "normal_mapping": True
+})
+```
+
+There are several effect options:
+
+`render_gbuffer`: This controls whether the object will be rendered in the main rendering pass
+
+`render_shadows`: This controls whether the object casts shadows.
+
+`alpha_testing`: If enabled, the alpha channel of the diffuse texture will be used for binary alpha testing.
+
+`normal_mapping`: If enabled, normal mapping will be enabled. Your objects should have a normal map applied, and also a bump factor greater than 0. See [Exporting from Blender](Exporting from Blender) on how to use a normal map.
 
 
