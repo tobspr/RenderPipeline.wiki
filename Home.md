@@ -1,7 +1,7 @@
-This pipeline provides full deferred rendering for Panda3D. For a list of Features, see the Readme.md.
+The Render Pipeline provides deferred rendering and physically based shading for [Panda3D](https://www.github.com/panda3d/panda3d/). For a list of features, see the `README.md`.
 The pipeline is a work in progress. Feel free to join the development!
 
-**Notice:** This wiki is far from being complete. If you have further questions, or want to contribute, you can always find me at **#panda3d** on freenode IRC.
+If you have further questions, or want to contribute, you can find me at `#panda3d` on the freenode IRC.
 
 **Notice:** Most of the wiki content applies to REV.2 (the refactoring_beta branch), and not to the master branch!
 
@@ -11,7 +11,3 @@ The pipeline is a work in progress. Feel free to join the development!
 ### Getting Started
 You might want to start at [Getting Started](Getting-Started).
 
-### Advanced
-- [Model Guidelines](Model Guidelines).
-- [Exporting from Blender](Exporting-from-Blender).
-- [Custom Shaders](Custom-Shaders).
