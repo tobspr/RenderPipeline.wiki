@@ -75,11 +75,10 @@ This command basically just takes the Light Data, and writes it to the specified
 ### CMD_REMOVE_LIGHT
 
 This command just sets all of the light data to zeroes, so that the light gets a NullLight, and ignored.
+
     +0     [Command ID]
     +1:    [Light ID]
     +2-31: [unused]
-
-
 
 ### CMD_STORE_SOURCE
 
@@ -96,3 +95,4 @@ This command sets all of the source data to zeroes, to indicate its not further 
     +0:    [Command ID]
     +1:    [Source ID]
     +2-31: [unused]
+
