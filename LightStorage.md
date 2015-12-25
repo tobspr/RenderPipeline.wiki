@@ -1,4 +1,4 @@
-## LightStorage
+## Light Storage
 
 Each Light is stored in the LightBuffer with 4 vec4's = **16 floats**
 
@@ -36,6 +36,17 @@ Null lights have a light type of 0, to indicate there is no light at that slot. 
     [V3.y] +13:  Direction.z
            +14-15: [unused]
 
+## Shadow Source Storage
+
+Each Shadow source is stored in the SourceBuffer with 5 vec4's = **20 floats**
+
+The data layout is:
+
+    [V0.x - V3.w] +0-16: View-Projection Matrix
+    [V4.x] +17: uv-coordinate x
+    [V4.y] +18: uv-coordinate y
+    [V4.z] +19: uv-coordinate width
+    [V4.w] +20: uv-coordinate height
 
 ## GPU Commands:
 Commands have the layout: 
@@ -85,5 +96,3 @@ This command sets all of the source data to zeroes, to indicate its not further 
     +0:    [Command ID]
     +1:    [Source ID]
     +2-31: [unused]
-
-    
