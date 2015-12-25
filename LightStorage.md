@@ -1,3 +1,5 @@
+The render pipeline stores all lights and shadow sources into buffers on the GPU. This page describes the data layout used for storing the data into those buffers. 
+
 ## Light Storage
 
 Each Light is stored in the LightBuffer with 4 vec4's = **16 floats**
