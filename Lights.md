@@ -23,6 +23,9 @@ light.set_pos(float x, float y, float z)
 light.set_color(Vec3 color)
 light.set_color(float r, float g, float b)
 light.set_ies_profile(int ies_profile)
+light.set_casts_shadows(bool casts_shadows)
+light.set_shadow_map_resolution(int resolution)
+light.set_near_plane(float near_plane)
 ```
 
 ### Light position
@@ -36,6 +39,11 @@ The light color controls the appearance of the light. A value of `(1.0, 1.0, 1.0
 ### IES Profile
 
 See [IES Profiles](IES Profiles).
+
+### Shadows
+
+To enable shadows on the light, use `set_casts_shadows(True)`. You can control the resolution of the shadow map with `set_shadow_map_resolution(int resolution)`.
+To avoid artifacts from objects which are very close to the light, you can set the near plane with `set_near_plane(float near_plane)`. This behaves like on a regular camera lens. 
 
 ## Light Types
 
