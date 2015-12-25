@@ -1,5 +1,11 @@
 The render pipeline stores all lights and shadow sources into buffers on the GPU. This page describes the data layout used for storing the data into those buffers. 
 
+This data is stored in a texture buffer, one for the lights and one for the shadow source. The format of those buffers is 
+RGBA32F, so the data is grouped in block of 4 floating point components (Thats what .x, .y, .z and .w refer to).
+
+The data offset (written as +N, e.g. +5), determines the offset of the given value. An offset of +3 means that the data is stored as the fourth float after the base offset (equal to V0.w).
+
+
 ## Light Storage
 
 Each Light is stored in the LightBuffer with 4 vec4's = **16 floats**
