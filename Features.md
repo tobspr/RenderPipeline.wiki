@@ -48,3 +48,4 @@ This is my personal todo-list on stuff I want to get done:
 - SpotLight shadow map filtering
 - Support for lights attached to node paths
 - Improve SSLR (Maybe not required with VCT)
+- Interleaved sampling for AO
