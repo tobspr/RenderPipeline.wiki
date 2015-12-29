@@ -5,6 +5,7 @@
 * [Lights](Lights)
 * [Model Guidelines](Model Guidelines)
 * [Exporting from Blender](Exporting from Blender)
+* [Features](Features)
 * [FAQ](FAQ)
 
 ## Advanced Usage
