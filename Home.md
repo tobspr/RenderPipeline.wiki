@@ -1,6 +1,6 @@
 ![Render Pipeline](http://fs5.directupload.net/images/151218/4c6xflje.png)
 
-The Render Pipeline provides deferred rendering and physically based shading for [Panda3D](https://www.github.com/panda3d/panda3d/). For a list of features, see the `README.md`.
+The Render Pipeline provides deferred rendering and physically based shading for [Panda3D](https://www.github.com/panda3d/panda3d/). For a list of features, see the [List of Features](Features).
 The pipeline is a work in progress. Feel free to join the development!
 
 If you have further questions, or want to contribute, you can find me at `#panda3d` on the freenode IRC.
