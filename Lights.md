@@ -15,17 +15,26 @@ self.render_pipeline.add_light(my_light)
 
 ## Light types
 
-There are several light types in the Pipeline. All lights share some properties, which you can modify with the property interface:
+There are several light types in the Pipeline. All lights share some properties:
 
 ```python
-Shared Light Properties:
------
+
 light.position
 light.color
 light.ies_profile
 light.casts_shadows
 light.shadow_map_resolution
 light.near_plane
+```
+
+To get or set properties, just modify them like you would do with a regular python object, for example:
+
+```
+light.near_plane = 2.0
+light.color = (0.2, 0.6, 1.0)
+light.casts_shadows = True
+light.position += Vec3(0, 0, 1)
+...
 ```
 
 ### Light position
@@ -42,8 +51,8 @@ See [IES Profiles](IES Profiles).
 
 ### Shadows
 
-To enable shadows on the light, use `set_casts_shadows(True)`. You can control the resolution of the shadow map with `set_shadow_map_resolution(int resolution)`.
-To avoid artifacts from objects which are very close to the light, you can set the near plane with `set_near_plane(float near_plane)`. This behaves like on a regular camera lens. 
+To enable shadows on the light, use `light.casts_shadows = True`. You can control the resolution of the shadow map with `light.shadow_map_resolution = resolution`.
+To avoid artifacts from objects which are very close to the light, you can set the near plane with `light.near_plane =  near_plane)`. This behaves like on a regular camera lens. 
 
 ## Light Types
 
@@ -52,8 +61,8 @@ To avoid artifacts from objects which are very close to the light, you can set t
 
 This is a radial light positioned at a point. Point Lights have an additional radius and inner radius property, which can be set with:
 ```python
-point_light.set_radius(float radius)
-point_light.set_inner_radius(float inner_radius)
+point_light.radius
+point_light.inner_radius
 ```
 
 The radius controls the maximum distance in world space, which the light affects. The inner radius controls the size of the light, for point lights this is 0.0, but if you want to have area spherical lights, set this to a value greater than zero.
@@ -63,10 +72,9 @@ The radius controls the maximum distance in world space, which the light affects
 This is a light with a direction and angle, behaving like a camera, or a flashlight. The radius controls the maximum distance after which the influence of the light gets zero. The direction is the forward vector of the light. The FoV just behaves like the FoV on a camera. You can set the properties with:
 
 ```python
-spot_light.set_radius(float radius)
-spot_light.set_fov(40)
-spot_light.set_direction(float dx, float dy, float dz)
-spot_light.set_direction(Vec3 direction)
+spot_light.radius
+spot_light.fov
+spot_light.direction
 
 # Helper functions for setting the direction:
 spot_light.look_at(Vec3 position)
