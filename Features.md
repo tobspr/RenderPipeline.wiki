@@ -28,6 +28,8 @@ This page lists the already implemented Features, the features to be implemented
    - Chromatic Aberration
    - Color LUT
 - **SMAA**
+- **Subsurface shading**
+  - Backface translucency
 - **SSLR**
   - Screen space local reflections (bit buggy right now)
 
