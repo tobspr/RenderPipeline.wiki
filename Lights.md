@@ -52,7 +52,7 @@ See [IES Profiles](IES Profiles).
 ### Shadows
 
 To enable shadows on the light, use `light.casts_shadows = True`. You can control the resolution of the shadow map with `light.shadow_map_resolution = resolution`.
-To avoid artifacts from objects which are very close to the light, you can set the near plane with `light.near_plane =  near_plane)`. This behaves like on a regular camera lens. 
+To avoid artifacts from objects which are very close to the light, you can set the near plane with `light.near_plane =  near_plane`. This behaves like on a regular camera lens. 
 
 ## Light Types
 
