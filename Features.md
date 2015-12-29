@@ -2,8 +2,11 @@ This page lists the already implemented Features, the features to be implemented
 
 ## Features
 - **Full deferred rendering**
+  - Clustered deferred lighting
 - **Physically based shading**
 - **Directional shadows with PSSM**
+  - PCF filtering
+  - PCSS shadow filtering
 - **Atmospheric scattering supporting different scattering models**
    - Eric Bruneton
    - Hosek & Wilkie
@@ -24,10 +27,17 @@ This page lists the already implemented Features, the features to be implemented
    - Vignetting
    - Chromatic Aberration
    - Color LUT
+- **SMAA**
+- **SSLR**
+  - Screen space local reflections (bit buggy right now)
+
 
 
 ## To be implemented
 - Voxel Cone Tracing (for GI + specular reflections)
+- Forward shaded objects
+- Particles
+- Transparent objects
 
 ## TODO
 
@@ -35,3 +45,4 @@ This is my personal todo-list on stuff I want to get done:
 - PointLight shadows
 - SpotLight shadow map filtering
 - Support for lights attached to node paths
+- Improve SSLR (Maybe not required with VCT)
