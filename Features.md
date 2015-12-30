@@ -44,8 +44,7 @@ This page lists the already implemented Features, the features to be implemented
 ## TODO
 
 This is my personal todo-list on stuff I want to get done:
-- PointLight shadows
-- SpotLight shadow map filtering
+- SpotLight & PointLight shadow map filtering
 - Support for lights attached to node paths
 - Improve SSLR (Maybe not required with VCT)
 - Interleaved sampling for AO
