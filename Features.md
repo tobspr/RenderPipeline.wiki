@@ -49,3 +49,4 @@ This is my personal todo-list on stuff I want to get done:
 - Improve SSLR (Maybe not required with VCT)
 - Interleaved sampling for AO
 - Only update shadow sources in frustum
+- Reduce bloom at screen corners
