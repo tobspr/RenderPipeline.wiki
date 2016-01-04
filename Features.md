@@ -52,3 +52,7 @@ This is my personal todo-list on stuff I want to get done:
 - Reduce bloom at screen corners
 - Improve clouds
   - Examine better rendering technology than voxels
+- VSM for terrain shadows
+
+
+
