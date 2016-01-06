@@ -67,6 +67,4 @@ Then, you need to correct this.  Edit the `PYTHON_INCLUDE_DIR` and/or `PYTHON_LI
  
    * Eigen libraries
  
-Be sure to enable `USE_EIGEN` if it is unchecked.  This is required at the current time.
- 
 *After all such corrections, re-run `setup.py` again to finish the setup.*
