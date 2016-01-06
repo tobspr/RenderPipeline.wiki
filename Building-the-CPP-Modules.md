@@ -4,7 +4,6 @@ The pipeline provides several C++ modules. There is a python implementation of t
  
    * cmake 2.6 or newer
    * Panda3D build prerequisites, described in the <a target="_blank" href="https://github.com/panda3d/panda3d">Panda3D README</a>
-   * **(Windows only)** Panda3D thirdparty packages, for example from <a target="_blank" href="http://www.panda3d.org/download.php?platform=windows&version=1.9.1&sdk">here</a>
 
 You need these even if you have a precompiled Panda3D release.
 
