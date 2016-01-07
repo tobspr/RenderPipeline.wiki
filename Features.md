@@ -1,6 +1,8 @@
 This page lists the already implemented Features, the features to be implemented, and the TODO list:
 
 ## Features
+This is the stuff the pipeline already supports:
+
 - **Full deferred rendering**
   - Clustered deferred lighting
 - **Physically based shading**
@@ -37,6 +39,7 @@ This page lists the already implemented Features, the features to be implemented
 
 ## To be implemented
 This are the features I really want to get into the Pipeline at some point, ordered by their importance:
+
 - Voxel Cone Tracing (for GI + specular reflections)
 - Forward shaded objects
   - Particles
@@ -45,8 +48,8 @@ This are the features I really want to get into the Pipeline at some point, orde
 - Eventually DoF (I do not like this effect, so its on the end of my todo list, but I will implement it for completeness)
 
 ## TODO
+This is my personal todo-list off stuff that I want to get done:
 
-This is my personal todo-list on stuff I want to get done:
 - Support for lights attached to node paths
 - Improve SSLR (Maybe not required with VCT)
 - <strike>Interleaved sampling for AO</strike> (Partially working, not fully tested)
