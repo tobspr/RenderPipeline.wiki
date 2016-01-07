@@ -52,7 +52,7 @@ This is my personal todo-list on stuff I want to get done:
 - Improve clouds
   - Examine better rendering technology than voxels
 - VSM for terrain shadows
-
+- Examine if SMAA really needs 16 bit textures
 
 
 
