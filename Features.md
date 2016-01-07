@@ -46,7 +46,7 @@ This page lists the already implemented Features, the features to be implemented
 This is my personal todo-list on stuff I want to get done:
 - Support for lights attached to node paths
 - Improve SSLR (Maybe not required with VCT)
-- Interleaved sampling for AO
+- <strike>Interleaved sampling for AO</strike> (Partially working, not fully tested)
 - Only update shadow sources in frustum
 - Reduce bloom at screen corners
 - Improve clouds
