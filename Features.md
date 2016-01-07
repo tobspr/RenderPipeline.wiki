@@ -40,6 +40,8 @@ This page lists the already implemented Features, the features to be implemented
 - Forward shaded objects
 - Particles
 - Transparent objects
+- Motion Blur
+- Eventually DoF (I do not like this effect, so its on the end of my todo list, but I will implement it for completeness)
 
 ## TODO
 
