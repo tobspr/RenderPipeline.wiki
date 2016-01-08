@@ -54,7 +54,7 @@ You can see there is a hook defined (named "material", hooks are always converte
 Fragment.GBuffer:
     template: default
     inject:
-        material:
+        material: |       # <-- The '|' is required for multiline strings
             m.roughness = 0.123;
             m.specular = 0.456;
 ```
