@@ -106,4 +106,5 @@ There are several effect options:
 
 `normal_mapping`: If enabled, normal mapping will be enabled. Your objects should have a normal map applied, and also a bump factor greater than 0. See [Exporting from Blender](Exporting from Blender) on how to use a normal map.
 
+`parallax_mapping`: Enables parallax mapping, your models should have a displacement texture assigned for that
 
