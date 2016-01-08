@@ -8,6 +8,7 @@ However, the steps below are only required when using YABEE.
 
 ---
 
+## Exporting from Blender
 
 This article is divided into two sections. The first section covers how to create your materials properly for the pipeline. The second section describes how to export them to Panda3D. 
 
