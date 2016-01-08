@@ -1,5 +1,6 @@
 
-**NOTICE:** It is recommended you use the [BAM Exporter](https://github.com/tobspr/Panda3D-Bam-Exporter) to export your models. The BAM Exporter offers a seperate interface for PBR, so all the steps below are not required.
+## Important Notice
+It is recommended you use the [BAM Exporter](https://github.com/tobspr/Panda3D-Bam-Exporter) to export your models. The BAM Exporter offers a seperate interface for PBR, so all the steps below are not required.
 It might be helpful to read through the texture setup, even when not using YABEE.
 
 However, the steps below are only required when using YABEE.
