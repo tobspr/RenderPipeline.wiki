@@ -21,6 +21,7 @@ There are several light types in the Pipeline. All lights share some properties:
 
 light.position
 light.color
+light.lumens
 light.ies_profile
 light.casts_shadows
 light.shadow_map_resolution
@@ -46,7 +47,15 @@ The light position specifies the lights position in world space. (TODO: Add supp
 
 ### Light color
 
-The light color controls the appearance of the light. A value of `(1.0, 1.0, 1.0)` means plain white. Notice you can use colors way over 1.0, for example `(7.0,6.0,6.5)`.
+The light color controls the appearance of the light. A value of `(1.0, 1.0, 1.0)` means plain white. The color will be normalized. In order to controll the brightness of your lights, see lumens.
+
+You can also set a color from a given color temperature in Kelvin. You should see the 04-Lights sample for detailed information. Kelvin usually ranges from 2,000 to 20,000, whereas lower values produce more reddish colors: 
+
+<img src="https://www.instyleled.co.uk/wp-content/uploads/2013/03/led-tape-temperature-chart.png" float="right">
+
+### Lumens
+
+The lumens of the light control its brightness. It is typically in the range 0.5 - 2000.0, and heavily depends on the environment. 
 
 ### IES Profile
 
