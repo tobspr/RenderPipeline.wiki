@@ -1,7 +1,7 @@
 
 ## Creating and adding Lights
 
-To create a light, you have to import the light classes. You can do this by doing `from RenderPipeline import SpotLight` or if you are in the same directory: `from __init__ import SpotLight`.
+To create a light, you have to import the light classes. You can do this by doing `from RenderPipeline import SpotLight` or if you are in the same directory: `from render_pipeline_importer import SpotLight`.
 
 After doing that, you should create an instance of your light and set the desired properties (see below):
 
