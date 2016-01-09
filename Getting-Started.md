@@ -41,7 +41,7 @@ If your example fails to run with:
 ImportError: cannot import name RenderPipeline
 ```
 
-then make sure the RenderPipeline main folder is on your system path. You can configure this in python with `sys.path.insert(0, "path/to/render/pipeline/)`.
+then make sure the RenderPipeline main folder is on your system path. You can configure this in python with `sys.path.insert(0, "path/to/render/pipeline/)`. As a convenience function, you can also do `from render_pipeline_importer import RenderPipeline` to import the render pipeline, assuming the pipeline is on your path.
 
 ### 5. Accessing the Pipeline Tools
  
