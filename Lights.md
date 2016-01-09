@@ -49,7 +49,7 @@ The light position specifies the lights position in world space. (TODO: Add supp
 
 The light color controls the appearance of the light. A value of `(1.0, 1.0, 1.0)` means plain white. The color will be normalized. In order to controll the brightness of your lights, see lumens.
 
-You can also set a color from a given color temperature in Kelvin. You should see the 04-Lights sample for detailed information. Kelvin usually ranges from 2,000 to 20,000, whereas lower values produce more reddish colors: 
+You can also set a color from a given color temperature in Kelvin, which is more physically correct. You should see the 04-Lights sample for detailed information. Kelvin usually ranges from 2,000 to 20,000, whereas lower values produce more reddish colors: 
 
 <img src="https://www.instyleled.co.uk/wp-content/uploads/2013/03/led-tape-temperature-chart.png" float="right">
 
