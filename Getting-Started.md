@@ -59,4 +59,4 @@ In a running program, you can use these hotkeys to inspect the pipeline:
  
 ### 6. Adding Lights & Models
  
-When you start adding the render pipeline to your own program, then in order to make your objects visible, you have to add some lights. You can find a list of supported lights at the [Lights](Lights) page, also more detailed information how to create a light.
+When you start adding the render pipeline to your own program, then in order to make your objects shaded, you have to add some lights. You can find a list of supported lights at the [Lights](Lights) page, also more detailed information how to create a light.
