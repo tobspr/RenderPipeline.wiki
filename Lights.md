@@ -25,6 +25,9 @@ light.ies_profile
 light.casts_shadows
 light.shadow_map_resolution
 light.near_plane
+
+# Convenience functions:
+light.set_color_from_temperature(temperature_in_kelvin)
 ```
 
 To get or set properties, just modify them like you would do with a regular python object, for example:
