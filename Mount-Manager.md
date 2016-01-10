@@ -4,7 +4,7 @@ The mount manager manages the pipeline filesystem, and takes care of locating th
 
 **With the newest version of the pipeline, the mount manager automatically detects the base path.** However, in some rare cases, you want to set a different base path. In this case, you can do this with:
 ```python
-self.render_pipeline.mount_mgr.set_base_path("root_directory/")
+self.render_pipeline.mount_mgr.base_path = "root_directory/"
 ```
 
 You can pass a relative or an absolute path. `root_directory` should point to the directory where `Shader` and  `Data` are contained.
@@ -13,11 +13,11 @@ You can pass a relative or an absolute path. `root_directory` should point to th
 
 By default, the temporary directory is a virtual directory which does not exist on your disk, being mounted by the VirtualFileSystem. In that directory the shader cache and other temporary pipeline files will be stored. However, if you want to inspect the auto-generated files, you can set the write directory with
 ```python
-self.render_pipeline.mount_mgr.set_write_path("write_directory/")
+self.render_pipeline.mount_mgr.write_path = "write_directory/"
 ```
 Notice that the mount manager will try to cleanup the folder after the pipeline was closed, so the tempfiles only exist while the pipeline is running. If you want to prevent this, use:
 ```python
-self.render_pipeline.mount_mgr.disable_cleanup()
+self.render_pipeline.mount_mgr.do_cleanup = False
 ```
 
 
