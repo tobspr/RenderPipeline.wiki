@@ -50,12 +50,10 @@ To configure the various plugins that control the pipeline, see the <a href="htt
 There is also a DayTime editor, see <a href="https://github.com/tobspr/RenderPipeline/wiki/Time-Of-Day">Time of Day</a>.
 
 In a running program, you can use these hotkeys to inspect the pipeline:
- 
-   * `g`:  toggle Render Mode selection
-   * `c`:  toggle Pipeline Visualizer
-   * `v`:  toggle Buffer and Image Browser
-   * `r`:  reload shaders
-   * `u`:  toggle updating PSSM lighting model
+
+![](https://github.com/tobspr/RenderPipeline/blob/refactoring_beta/Data/GUI/OnscreenDebugger/KeyBindings.png) 
+
+
  
 ### 6. Adding Lights & Models
  
