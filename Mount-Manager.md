@@ -20,6 +20,17 @@ Notice that the mount manager will try to cleanup the folder after the pipeline 
 self.render_pipeline.mount_mgr.do_cleanup = False
 ```
 
+### Setting the configuration path
+
+By default, the pipeline expects its files to be in the `Config/` directory. This is also where the PluginConfigurator and TimeOfDay editor expect them. However, sometimes you want to have a different configuration directory:
+
+```python
+self.render_pipeline.mount_mgr.config_dir = "MyConfig/"
+```
+
+In the config directory, all necessary configuration files should be contained, namely: `pipeline.yaml plugins.yaml configuration.prc daytime.yaml`.
+
+**Warning**: If you use custom configuration files, the Plugin Configurator and Time Of Day editor will not work! They expect the configuration files to be located at `Config/`. This might be improved at some time.
 
 ### Initializing the mount manager
 
