@@ -59,6 +59,6 @@ This is my personal todo-list off stuff that I want to get done:
   - Examine better rendering technology than voxels
 - VSM for terrain shadows
 - Examine if SMAA really needs 16 bit textures
-
+- Improve PCSS (make it more smooth)
 
 
