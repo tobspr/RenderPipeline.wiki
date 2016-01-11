@@ -54,7 +54,7 @@ This is my personal todo-list off stuff that I want to get done:
 - Improve SSLR (Maybe not required with VCT)
 - <strike>Interleaved sampling for AO</strike> (Partially working, not fully tested)
 - Only update shadow sources in frustum
-- Reduce bloom at screen corners
+- <strike>Reduce bloom at screen corners</strike> (Looks worse than if not)
 - Improve clouds
   - Examine better rendering technology than voxels
 - VSM for terrain shadows
