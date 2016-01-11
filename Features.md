@@ -48,7 +48,7 @@ This are the features I really want to get into the Pipeline at some point, orde
 - Eventually DoF (I do not like this effect, so its on the end of my todo list, but I will implement it for completeness)
 
 ## TODO
-This is my personal todo-list off stuff that I want to get done:
+This is my personal todo-list off stuff that I want to get done (not ordered):
 
 - Support for lights attached to node paths
 - Improve SSLR (Maybe not required with VCT)
@@ -60,5 +60,6 @@ This is my personal todo-list off stuff that I want to get done:
 - VSM for terrain shadows
 - Examine if SMAA really needs 16 bit textures
 - Improve PCSS (make it more smooth)
+- Support for old-style .egg files
 
 
