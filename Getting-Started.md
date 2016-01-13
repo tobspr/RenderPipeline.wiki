@@ -10,7 +10,7 @@ When you successfully installed/compiled it, head over to the next step. In case
  
 You should download the latest version from github, by cloning the repository, for example with:
 ```
-git clone https://github.com/tobspr/RenderPipeline --depth=1 --branch version_2_dev --single-branch RenderPipeline
+git clone https://github.com/tobspr/RenderPipeline --depth=1 --branch master --single-branch RenderPipeline
 git submodule init
 git submodule update
 ```
