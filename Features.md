@@ -47,7 +47,7 @@ This are the features I really want to get into the Pipeline at some point, orde
 - Motion Blur
 - Eventually DoF (I do not like this effect, so its on the end of my todo list, but I will implement it for completeness)
 
-## TODO
+## TODO List
 This is my personal todo-list off stuff that I want to get done (not ordered):
 
 - Support for lights attached to node paths
