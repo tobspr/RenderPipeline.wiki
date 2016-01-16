@@ -61,5 +61,5 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 - Examine if SMAA really needs 16 bit textures
 - Improve PCSS (make it more smooth)
 - Support for old-style .egg files
-
+- Only update scattering cubemap if the time of day changed
 
