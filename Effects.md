@@ -29,10 +29,10 @@ Vertex:
     template: default
     dependencies:
         - Includes/SomeRequirement.inc.glsl
-    inout:
-        - uniform vec3 myCustomInput;
-        - in vec4 p3d_Tangent;
-        - out vec3 myCustomPerVertexOutput;
+    inout: |
+        uniform vec3 myCustomInput;
+        in vec4 p3d_Tangent;
+        out vec3 myCustomPerVertexOutput;
 ```
 That way you can include other glsl files, and add in- and outputs.
 
