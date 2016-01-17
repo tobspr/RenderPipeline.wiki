@@ -15,7 +15,7 @@ self.render_pipeline.add_light(my_light)
 
 ## Light types
 
-There are several light types in the Pipeline. All lights share some properties:
+There are several light types in the Pipeline. All lights share some properties (explanation see below):
 
 ```python
 
