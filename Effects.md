@@ -41,14 +41,14 @@ Each template defines several hooks, where you can inject code. Lets have a look
 ```glsl
     Material m;
     // ...
-    m.specular = specular;
-    m.roughness = roughness;
+    m.metallic = mOutput.metallic;
+    m.roughness = mOutput.roughness * sampled_roughness;
     
     %MATERIAL%
 
     render_material(m);
 ```
-You can see there is a hook defined (named "material", hooks are always converted to lowercase), and that's where you can inject your custom code. If you, for example, would like to set the materials roughness and specular value to some fixed value, you could do:
+You can see there is a hook defined (named "material", hooks are always converted to lowercase), and that's where you can inject your custom code. If you, for example, would like to set the materials roughness and specular ior value to some fixed value, you could do:
 
 ```yaml
 Fragment.GBuffer:
@@ -56,7 +56,7 @@ Fragment.GBuffer:
     inject:
         material: |       # <-- The '|' is required for multiline strings
             m.roughness = 0.123;
-            m.specular = 0.456;
+            m.specular_ior = 1.456;
 ```
 
 The code specified at that section gets inserted into the template, to build the final shader.
@@ -101,6 +101,8 @@ There are several effect options:
 `render_gbuffer`: This controls whether the object will be rendered in the main rendering pass
 
 `render_shadows`: This controls whether the object casts shadows.
+
+`render_voxel`: This controlls whether the object will be rendered when voxlizing the scene. This has an effect when Global Illumination is enabled.
 
 `alpha_testing`: If enabled, the alpha channel of the diffuse texture will be used for binary alpha testing.
 
