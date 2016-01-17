@@ -40,7 +40,7 @@ This is the stuff the pipeline already supports:
 ## To be implemented
 This are the features I really want to get into the Pipeline at some point, ordered by their importance:
 
-- Voxel Cone Tracing (for GI + specular reflections)
+- Voxel Cone Tracing (for GI + specular reflections) *(in progress)*
 - Forward shaded objects
   - Particles
   - Transparent objects
