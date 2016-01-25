@@ -64,4 +64,5 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 - Only update scattering cubemap if the time of day changed
 - <strike>Make the image class behave like Texture</strike>
 - Remove prefix from RenderStage methods (like `_load_shader` -> `load_shader`)
+- Automatically prepend plugin name in front of all RenderStage targets
 
