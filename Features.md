@@ -52,7 +52,7 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 
 - Support for lights attached to node paths
 - Improve SSLR (Maybe not required with VCT)
-- <strike>Interleaved sampling for AO</strike> (Partially working, not fully tested)
+- <strike>Interleaved sampling for AO</strike>
 - Only update shadow sources in frustum
 - <strike>Reduce bloom at screen corners</strike> (Looks worse than if not)
 - Improve clouds
@@ -63,6 +63,6 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 - Support for old-style .egg files
 - Only update scattering cubemap if the time of day changed
 - <strike>Make the image class behave like Texture</strike>
-- Remove prefix from RenderStage methods (like `_load_shader` -> `load_shader`)
+- <strike>Remove prefix from RenderStage methods (like `_load_shader` -> `load_shader`)</strike>
 - Automatically prepend plugin name in front of all RenderStage targets
 
