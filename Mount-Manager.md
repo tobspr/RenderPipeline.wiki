@@ -7,7 +7,7 @@ The mount manager manages the pipeline filesystem, and takes care of locating th
 self.render_pipeline.mount_mgr.base_path = "root_directory/"
 ```
 
-You can pass a relative or an absolute path. `root_directory` should point to the directory where `Shader` and  `Data` are contained.
+You can pass a relative or an absolute path. `root_directory` should point to the directory where `shader` and  `data` are contained.
 
 ### Setting the temporary path
 
@@ -22,15 +22,15 @@ self.render_pipeline.mount_mgr.do_cleanup = False
 
 ### Setting the configuration path
 
-By default, the pipeline expects its files to be in the `Config/` directory. This is also where the PluginConfigurator and TimeOfDay editor expect them. However, sometimes you want to have a different configuration directory:
+By default, the pipeline expects its files to be in the `config/` directory. This is also where the PluginConfigurator and TimeOfDay editor expect them. However, sometimes you want to have a different configuration directory:
 
 ```python
-self.render_pipeline.mount_mgr.config_dir = "MyConfig/"
+self.render_pipeline.mount_mgr.config_dir = "my_config/"
 ```
 
-In the config directory, all necessary configuration files should be contained, namely: `pipeline.yaml plugins.yaml configuration.prc daytime.yaml`.
+In the config directory, all necessary configuration files should be contained, namely: `pipeline.yaml plugins.yaml configuration.prc daytime.yaml stages.yaml`.
 
-**Warning**: If you use custom configuration files, the Plugin Configurator and Time Of Day editor will not work! They expect the configuration files to be located at `Config/`. This might be improved at some time.
+**Warning**: If you use custom configuration files, the Plugin Configurator and Time Of Day editor will not work! They expect the configuration files to be located at `config/`. This might be improved at some time.
 
 ### Initializing the mount manager
 
