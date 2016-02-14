@@ -17,7 +17,7 @@ my_light.set_ies_profile(my_ies_profile)
 ```
 
 ## Finding new IES Profiles
-The pipeline comes with a set of pre-installed IES Profiles. You can find a list here: [Data/IESProfiles/](https://github.com/tobspr/RenderPipeline/tree/master/data/ies_profiles)
+The pipeline comes with a set of pre-installed IES Profiles. You can find a list here: [data/ies_profiles/](https://github.com/tobspr/RenderPipeline/tree/master/data/ies_profiles)
 
 If you want to find new IES Profiles, check out the links here:
 [IES Profiles Readme](https://github.com/tobspr/RenderPipeline/blob/master/data/ies_profiles/README.md)
