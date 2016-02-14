@@ -51,7 +51,7 @@ There is also a DayTime editor, see <a href="https://github.com/tobspr/RenderPip
 
 In a running program, you can use these hotkeys to inspect the pipeline:
 
-![](https://github.com/tobspr/RenderPipeline/blob/refactoring_beta/data/gui/keybindings.png) 
+![](https://github.com/tobspr/RenderPipeline/blob/master/data/gui/keybindings.png) 
 
 
  
