@@ -2,20 +2,20 @@
 
 ## Plugin files
 
-Every plugin should be located in `Plugins/<PluginName>/` whereas `<PluginName>` denotes the identifier of the plugin. The identifier may consist only out of lowercase and uppercase letters, and the numbers 0-9.
+Every plugin should be located in `plugins/<plugin_name>/` whereas `<plugin_name>` denotes the identifier of the plugin. The identifier may consist only out of lowercase letters, the numbers 0-9, and underscores.
 
 There are certain files which are required for every plugin:
 
 ```
-Plugins/<PluginName>/
+plugins/<plugin_name>/
         +  __init__.py
-        +  Plugin.py
+        +  plugin.py
         +  config.yaml
 ```
 
 The `__init__.py` file should just be empty. It serves for the only reason to be able to import the plugin.
 The `config.yaml` file should contain your [Plugin Configuration](Plugin Configuration).
-The `Plugin.py` should contain your plugin base class, see [Plugin API](Plugin API).
+The `plugin.py` should contain your plugin base class, see [Plugin API](Plugin API).
 
 
 ## Directory Structure
@@ -23,17 +23,16 @@ The `Plugin.py` should contain your plugin base class, see [Plugin API](Plugin A
 Additionally to the required files, there exists a proposed directory structure, where the pipeline expects your plugin files (you can also find this structure in the PluginPrefab):
 
 ```
-Plugins/<PluginName>/
-        + Resources
+plugins/<plugin_name>/
+        + resources
             + some_resource.png
-        + Shader
+        + shader
             + some_include_file.inc.glsl
-            + Stages
-                + Stage1.frag.glsl
-                + Stage2.frag.glsl
+            + stage1.frag.glsl
+            + stage2.frag.glsl
 ```
 
-You should place required textures (and models) in `Resources`. Your shader include files should be stored in
-`Shader/`, and your stage shaders should be stored in `Shader/Stages/`.
+You should place required textures (and models) in `resources`. Your shader include files and stage shaders should be stored in
+`shader/`.
 
 
