@@ -5,30 +5,30 @@ The effects system was introduced to make creating custom shaders easier. An eff
 Each effect is a yaml file, containing information which shader templates to use and shader code to be injected into the hooks. The default effect file looks like this:
 
 ```yaml
-Vertex:
+vertex:
     template: default
 
-Fragment.GBuffer:
+guffer:
     template: default
 
-Fragment.Shadows:
+shadows:
     template: default
 
-Fragment.Voxelize:
+voxelize:
     template: default
 ```
 
-This is the simples possible effect, and it does nothing more than including all the default templates. You can find the templates in `Shader/Templates/`. As you can see, there are 4 sections, containing the definition for the vertex shader, and 3 stages, namely the G-Buffer stage, the stage used for rendering shadows, and the stage used to voxelize the scene. The vertex shader is shared for all stages.
+This is the simples possible effect, and it does nothing more than including all the default templates. You can find the templates in `sshader/templates/`. As you can see, there are 4 sections, containing the definition for the vertex shader, and 3 stages, namely the G-Buffer stage, the stage used for rendering shadows, and the stage used to voxelize the scene. The vertex shader is shared for all stages.
 
 #### Specifying additional requirements
 
 For each stage, you can list additional requirements, like additional inputs or outputs, and includes.
 For example, you could modify the vertex stage to something like this:
 ```yaml
-Vertex:
+vertex:
     template: default
     dependencies:
-        - Includes/SomeRequirement.inc.glsl
+        - includes/some_requirement.inc.glsl
     inout: |
         uniform vec3 myCustomInput;
         in vec4 p3d_Tangent;
@@ -37,7 +37,7 @@ Vertex:
 That way you can include other glsl files, and add in- and outputs.
 
 #### Injecting custom code
-Each template defines several hooks, where you can inject code. Lets have a look at some part of the default fragment shader template (you can find it [here](https://github.com/tobspr/RenderPipeline/blob/refactoring_beta/Shader/Templates/Fragment.GBuffer.templ.glsl))
+Each template defines several hooks, where you can inject code. Lets have a look at some part of the default fragment shader template (you can find it [here](https://github.com/tobspr/RenderPipeline/blob/master/shader/templates/gbuffer.frag.glsl))
 ```glsl
     Material m;
     // ...
@@ -51,7 +51,7 @@ Each template defines several hooks, where you can inject code. Lets have a look
 You can see there is a hook defined (named "material", hooks are always converted to lowercase), and that's where you can inject your custom code. If you, for example, would like to set the materials roughness and specular ior value to some fixed value, you could do:
 
 ```yaml
-Fragment.GBuffer:
+gbuffer:
     template: default
     inject:
         material: |       # <-- The '|' is required for multiline strings
@@ -88,7 +88,7 @@ As you can see, `T` specifies a line from the template, and `E` specifies a line
 To apply an effect to a NodePath, use:
 
 ```python
-render_pipeline.set_effect(my_node_path, "Effects/MyEffect.yaml", {
+render_pipeline.set_effect(my_node_path, "effects/my_effect.yaml", {
         "render_gbuffer": True,
         "render_shadows": True,
         "alpha_testing": False,
