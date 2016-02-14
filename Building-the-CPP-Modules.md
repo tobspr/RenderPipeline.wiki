@@ -25,7 +25,7 @@ CMake Error at CMakeLists.txt:126 (message):
  
 If setup still fails with `Setup failed`, you will need to manually fix up the cmake configuration:
  
-   * chdir into `RenderPipe/Code/Native/<arch>` (where <arch> matches the OS and CPU of your system, e.g. `linux_amd64`)
+   * chdir into `<render_pipeline>/code/native/<arch>` (where <arch> matches the OS and CPU of your system, e.g. `linux_amd64`)
    * run `cmake-gui ..` (if you don't have it, install it)
  
 NOTE: run `setup.py` first, even if you will use `cmake-gui` from scratch, since it sets up some
@@ -43,7 +43,7 @@ constructs the `cmake` command line.
 >
 > If this succeeds (no red text), then click `Generate`.  When that succeeds, go back and run `setup.py` again to finish.
 >
-> Also, the entire `<arch>` directory under `Code/Native/` is auto-generated; if you get stuck somewhere, you can delete
+> Also, the entire `<arch>` directory under `code/native/` is auto-generated; if you get stuck somewhere, you can delete
 > it to start fresh.
  
    * Could not find Panda3D variables?
