@@ -1,6 +1,6 @@
 ### Main-Class
 
-Each plugin should consist of a `Plugin` base class which derives from `BasePlugin`. This is the default `Plugin.py` from the Plugin Prefab:
+Each plugin should consist of a `Plugin` base class which derives from `BasePlugin`. This is the default `plugin.py` from the Plugin Prefab:
 
 ```python
 # Load the plugin api
@@ -13,7 +13,7 @@ class Plugin(BasePlugin):
     def __init__(self, pipeline):
         BasePlugin.__init__(self, pipeline)
 
-    @PluginHook("on_stage_setup"):
+    @PluginHook("on_stage_setup")
     def setup_stages(self):
         """ This method gets called when the pipeline setups the render
         stages. You should create your custom stages here """
@@ -77,7 +77,7 @@ Returns whether a plugin with the given id is currently enabled and loaded.
 
 
 ##### get_resource(resource_path)
-Returns the absolute path to a resource, e.g. if you have a file named `tex.png` in your `Resource/` folder,
+Returns the absolute path to a resource, e.g. if you have a file named `tex.png` in your `resource/` folder,
 you should call `self.get_resource("tex.png")` to get the path to it.
 
 ---
