@@ -5,8 +5,6 @@ The pipeline is a work in progress. Feel free to join the development!
 
 If you have further questions, or want to contribute, you can find me at `#panda3d` on the freenode IRC.
 
-**Notice:** Most of the wiki content applies to REV.2 (the refactoring_beta branch), and not to the master branch!
-
 [Panda3D Forum Thread](http://www.panda3d.org/forums/viewtopic.php?f=6&t=17050)
 
 ### Getting Started
