@@ -38,10 +38,10 @@ In the most cases, you want to store the pipeline in a subfolder.
 If your example fails to run with:
  
 ```
-ImportError: cannot import name RenderPipeline
+ImportError: cannot import name rpcore
 ```
 
-then make sure the RenderPipeline main folder is on your system path. You can configure this in python with `sys.path.insert(0, "path/to/render/pipeline/)`. As a convenience function, you can also do `from render_pipeline_importer import RenderPipeline` to import the render pipeline, assuming the pipeline is on your path.
+or a similar issue, then make sure the RenderPipeline main folder is on your system path. You can configure this in python with `sys.path.insert(0, "path/to/render/pipeline/)`.
 
 ### 5. Accessing the Pipeline Tools
  
