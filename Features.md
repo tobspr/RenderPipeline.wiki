@@ -29,12 +29,15 @@ This is the stuff the pipeline already supports:
    - Vignetting
    - Chromatic Aberration
    - Color LUT
-- **SMAA**
+- **SMAA** / **FXAA**
 - **Subsurface shading**
   - Backface translucency
 - **SSLR**
   - Screen space local reflections (bit buggy right now)
-
+- **Environment Probes**
+  - Up to 341 per scene
+- **Volumetric Clouds**
+- (experimental) **Voxel cone tracing**
 
 
 ## To be implemented
@@ -52,17 +55,9 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 
 - Support for lights attached to node paths
 - Improve SSLR (Maybe not required with VCT)
-- <strike>Interleaved sampling for AO</strike>
 - Only update shadow sources in frustum
-- <strike>Reduce bloom at screen corners</strike> (Looks worse than if not)
 - Improve clouds
   - Examine better rendering technology than voxels
 - VSM for terrain shadows
-- <strike>Examine if SMAA really needs 16 bit textures</strike> (It doesn't)
-- Improve PCSS (make it more smooth)
-- Support for old-style .egg files
 - Only update scattering cubemap if the time of day changed
-- <strike>Make the image class behave like Texture</strike>
-- <strike>Remove prefix from RenderStage methods (like `_load_shader` -> `load_shader`)</strike>
-- Automatically prepend plugin name in front of all RenderStage targets
 
