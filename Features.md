@@ -63,6 +63,6 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 - Reimplement settings loader
 - De-flatten plugin configuration (i.e. use nested dictionaries)
 - Move plugins out of `rpcore` to `rpplugins/` (or similar name)
-
+- Move shader into `rpcore/`
 
 
