@@ -9,7 +9,7 @@ There are 5 sections, containing the definition for the vertex shader, including
 #### Specifying additional requirements
 
 For each stage, you can list additional requirements, like additional inputs or outputs, and includes.
-For example, you could modify the vertex stage to something like this:
+For example, you could modify the vertex stage of your effect to something like this:
 ```yaml
 vertex:
     template: default
