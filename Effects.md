@@ -2,23 +2,7 @@ The effects system was introduced to make creating custom shaders easier. An eff
 
 ## Writing Effects
 
-Each effect is a yaml file, containing information which shader templates to use and shader code to be injected into the hooks. The default effect file looks like this:
-
-```yaml
-vertex:
-    template: default
-
-guffer:
-    template: default
-
-shadows:
-    template: default
-
-voxelize:
-    template: default
-```
-
-This is the simples possible effect, and it does nothing more than including all the default templates. You can find the templates in `sshader/templates/`. As you can see, there are 4 sections, containing the definition for the vertex shader, and 3 stages, namely the G-Buffer stage, the stage used for rendering shadows, and the stage used to voxelize the scene. The vertex shader is shared for all stages.
+Each effect is a yaml file, containing information which shader templates to use and shader code to be injected into the hooks. There are 5 sections, containing the definition for the vertex shader, including 4 stages, namely the G-Buffer stage, the stage used for rendering shadows, the stage used to voxelize the scene and the stage used for environment maps. The vertex shader is shared for all stages.
 
 #### Specifying additional requirements
 
