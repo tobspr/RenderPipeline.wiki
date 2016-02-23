@@ -60,4 +60,9 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
   - Examine better rendering technology than voxels
 - VSM for terrain shadows
 - Only update scattering cubemap if the time of day changed
+- Reimplement settings loader
+- De-flatten plugin configuration (i.e. use nested dictionaries)
+- Move plugins out of `rpcore` to `rpplugins/` (or similar name)
+
+
 
