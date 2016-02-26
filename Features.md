@@ -66,4 +66,4 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 - Culling for Env Probes (Python - Against view frustum, GLSL - Against tile bounds)
 - Better workflow for exporting lights and environment-probes
 - Rename rp_object to rpobject
-
+- Support for sky occlusion to properly lit closed rooms (and SkyAO)
