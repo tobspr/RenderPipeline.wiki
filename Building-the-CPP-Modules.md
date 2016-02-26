@@ -69,7 +69,5 @@ In the configuration step, if you see:
  
 Then, you need to correct this.  Edit the `PYTHON_INCLUDE_DIR` and/or `PYTHON_LIBRARY` entries to match your system.
 (On Linux, for example, you can use `dpkg -L libpython2.7` to find out where the *.so lives.)
- 
-   * Eigen libraries
- 
+
 *After all such corrections, re-run `setup.py` again to finish the setup.*
