@@ -10,9 +10,14 @@ You need these even if you have a precompiled Panda3D release.
 After you installed all prerequisites, you can simply run the `setup.py`. It should take care of compiling all modules.
  
 #### Troubleshooting
- 
+
 The `setup.py` script attempts to build native code automatically for you, but may run into issues.
- 
+
+##### Windows-Specific
+
+If you are running into problems during compilation, you might have to run `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd /x64 /Release` to setup all environment variables.
+
+##### All Systems
 If you see:
  
 ```
