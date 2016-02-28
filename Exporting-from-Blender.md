@@ -18,7 +18,7 @@ Every material can have up to 5 textures, and must have at least 4, in the follo
 Your texture slot setup should look like this (note that it matters at which slot the textures are):
 ![Blender Texture Slots](http://fs5.directupload.net/images/160228/599y7974.png)
 
-You can use the "Fill default PBS textures" option to automatically fill in dummy textures. 
+You can use the "Fill default PBS textures" option to automatically fill in dummy textures (like in the image above, where empty_roughness was inserted to complete the material). 
 Notice that the blender modifiers are irrelevant for the pipeline, e.g. setting the influence to the normal, or alpha, will have absolutely no effect. Instead the order of the texture slot contains its functionality.
 
 All textures sizes should be a power-of two. It is recommended to choose a size of 1024x1024 or less, but for highly detailed materials you can use higher resolutions. Notice that not all textures have to have the same size. You can for example use a 512x512 texture for the basecolor, but a 2048x2048 texture for the normals to increase detail.
