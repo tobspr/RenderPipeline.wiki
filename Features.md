@@ -67,3 +67,4 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 - Better workflow for exporting lights and environment-probes
 - Rename rp_object to rpobject
 - Support for sky occlusion to properly lit closed rooms (and SkyAO)
+- Use low-precision depth (16bit) for everything
