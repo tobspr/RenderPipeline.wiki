@@ -15,6 +15,9 @@ Every material can have up to 5 textures, and must have at least 4, in the follo
 3. Roughness
 4. Displace (Optional)
 
+Your texture slot setup should look like this (note that it matters at which slot the textures are):
+![Blender Texture Slots](http://fs5.directupload.net/images/160228/599y7974.png)
+
 You can use the "Fill default PBS textures" option to automatically fill in dummy textures. 
 Notice that the blender modifiers are irrelevant for the pipeline, e.g. setting the influence to the normal, or alpha, will have absolutely no effect. Instead the order of the texture slot contains its functionality.
 
