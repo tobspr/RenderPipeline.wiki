@@ -41,7 +41,7 @@ If your example fails to run with:
 ImportError: cannot import name rpcore
 ```
 
-or a similar issue, then make sure the RenderPipeline main folder is on your system path. You can configure this in python with `sys.path.insert(0, "path/to/render/pipeline/)`.
+or a similar issue, then make sure the RenderPipeline main folder is on your system path. You can configure this in python by adding `sys.path.insert(0, "path/to/render/pipeline/)` before the import.
 
 ### 5. Accessing the Pipeline Tools
  
