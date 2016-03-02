@@ -26,7 +26,7 @@ see the instruction on how to compile them <a href="https://github.com/tobspr/Re
 
 ### 4. Initializing the Pipeline
  
-You can find a code-snippet showing how to initialize the pipeline here: [Roaming-Ralph Sample](https://github.com/tobspr/RenderPipeline-Samples/blob/master/02-Roaming-Ralph/main.py#L45).
+You can find a code-snippet showing how to initialize the pipeline here: [Sample: Loading the Pipeline](https://github.com/tobspr/RenderPipeline-Samples/blob/master/00-Loading%20the%20pipeline/main.py).
 
 The sample shows the basic code required to run the pipeline.
 The `setup.py` script also offers to install this sample amonst others.
