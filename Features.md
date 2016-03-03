@@ -68,6 +68,7 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 - Instead of using no ambient for envprobes, use sky occlusion to determine ambient
 - Improve and fix Voxel Cone Tracing
 - Seperate per-object and camera motion blur
+- Only use relevant lights for forward shading (Quadtree maybe?)
 
 
 
