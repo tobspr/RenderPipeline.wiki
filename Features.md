@@ -70,6 +70,6 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 - Seperate per-object and camera motion blur
 - Only use relevant lights for forward shading (Quadtree maybe?)
 - Support for envprobes with depthmap, to avoid bleeding
-
+- Smooth frame delta for motion blur so we have no spikes
 
 
