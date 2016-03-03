@@ -38,16 +38,15 @@ This is the stuff the pipeline already supports:
   - Up to 341 per scene
 - **Volumetric Clouds**
 - (experimental) **Voxel cone tracing**
+- and much more ...
 
 
 ## To be implemented
 This are the features I really want to get into the Pipeline at some point, ordered by their importance:
 
-- Voxel Cone Tracing (for GI + specular reflections) *(in progress)*
-- Forward shaded objects
+- Forward shaded objects *(in progress)*
   - Particles
   - Transparent objects
-- Motion Blur
 - Eventually DoF (I do not like this effect, so its on the end of my todo list, but I will implement it for completeness)
 
 ## TODO List
@@ -67,7 +66,8 @@ This is my personal todo-list off stuff that I want to get done (not ordered):
 - Support for sky occlusion to properly lit closed rooms (and SkyAO)
 - Use low-precision depth (16bit) for everything
 - Instead of using no ambient for envprobes, use sky occlusion to determine ambient
-
+- Improve and fix Voxel Cone Tracing
+- Seperate per-object and camera motion blur
 
 
 
