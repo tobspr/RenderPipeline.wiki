@@ -23,7 +23,7 @@ vertex:
 That way you can include other glsl files, and add in- and outputs.
 
 #### Injecting custom code
-Each template defines several hooks, where you can inject code. Lets have a look at some part of the default fragment shader template (you can find it [here](https://github.com/tobspr/RenderPipeline/blob/master/rpcore/shader/templates/gbuffer.frag.glsl#L114))
+Each template defines several hooks, where you can inject code. Lets have a look at some part of the default fragment shader template (you can find it [here](https://github.com/tobspr/RenderPipeline/blob/master/rpcore/shader/templates/gbuffer.frag.glsl#L154))
 ```glsl
     Material m;
     // ...
