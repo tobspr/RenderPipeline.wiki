@@ -25,11 +25,15 @@ That way you can include other glsl files, and add in- and outputs.
 #### Injecting custom code
 Each template defines several hooks, where you can inject code. Lets have a look at some part of the default fragment shader template (you can find it [here](https://github.com/tobspr/RenderPipeline/blob/master/rpcore/shader/templates/gbuffer.frag.glsl#L154))
 ```glsl
-    Material m;
+    MaterialShaderOutput m;
     // ...
-    m.metallic = mOutput.metallic;
-    m.roughness = mOutput.roughness * sampled_roughness;
-    
+        m.normal = material_nrm;
+        m.metallic = mInput.metallic;
+        m.specular_ior = blend_ior(mInput.specular_ior, sampled_ior);
+        m.roughness = mInput.roughness * sampled_roughness;
+        m.shading_model_param0 = mInput.arbitrary0;
+    #endif
+
     %MATERIAL%
 
     render_material(m);
