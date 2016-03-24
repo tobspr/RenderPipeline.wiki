@@ -1,1 +1,1 @@
-Rendering Pipeline by tobspr (c) 2014 - 2015
+Rendering Pipeline by tobspr (c) 2014 - 2016
