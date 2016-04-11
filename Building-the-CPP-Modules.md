@@ -30,7 +30,7 @@ CMake Error at CMakeLists.txt:126 (message):
  
 If setup still fails with `Setup failed`, you will need to manually fix up the cmake configuration:
  
-   * chdir into `<render_pipeline>/code/native/<arch>` (where <arch> matches the OS and CPU of your system, e.g. `linux_amd64`)
+   * chdir into `<render_pipeline>/rpcore/native/<arch>` (where <arch> matches the OS and CPU of your system, e.g. `linux_amd64`)
    * run `cmake-gui ..` (if you don't have it, install it)
  
 NOTE: run `setup.py` first, even if you will use `cmake-gui` from scratch, since it sets up some
