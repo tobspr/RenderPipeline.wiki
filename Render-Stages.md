@@ -55,6 +55,9 @@ Writing shaders for your stages is pretty straightforward. Assuming you created 
 ```glsl
 #version 400
 
+// Base render pipeline configuration
+#pragma include "render_pipeline_base.inc.glsl"
+
 // Input from the vertex shader, range 0 .. 1
 in vec4 texcoord;
 
