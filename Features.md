@@ -5,11 +5,14 @@ This page lists the already implemented Features. You can find the todo list <a 
 This is the stuff the pipeline already supports:
 
 - **Full deferred rendering**
-  - Clustered deferred lighting
+  - Clustered deferred rendering
+  - Support for up to 65.536 Lights and 16.384 shadow sources
 - **Physically based shading**
+  - Cook-Torrance microfacet BRDF
+  - Various options: GGX, Blinn-Phong, Beckman, Exponential, Gaussian, Trowbridge-Reitz
 - **Directional shadows with PSSM**
   - PCF filtering
-  - PCSS shadow filtering
+  - PCSS shadow penumbras
 - **Atmospheric scattering supporting different scattering models**
    - Eric Bruneton
    - Hosek & Wilkie
@@ -27,16 +30,23 @@ This is the stuff the pipeline already supports:
       - Exponential
    - Dynamic Exposure
    - Film grain
-   - Vignetting
+   - Physically correct vignetting
    - Chromatic Aberration
    - Color LUT
 - **SMAA** / **FXAA**
+   - Temporal Antialiasing (TAA)
 - **Subsurface shading**
   - Backface translucency
-- **SSLR**
-  - Screen space local reflections (bit buggy right now)
+  - Skin shading
+- **SSR** / **SSSR**
+  - Screen space stochastic reflections
 - **Environment Probes**
   - Up to 341 per scene
 - **Volumetric Clouds**
-- (experimental) **Voxel cone tracing**
+- **Voxel cone tracing**
+- **Motion Blur**
+   - Camera and per object based
+- **Depth of field** (experimental)
+- **Volumetric lighting**
+- **Voxel based clouds**
 - and much more ...
