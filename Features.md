@@ -53,3 +53,4 @@ This page lists the already implemented Features. You can find the todo list <a 
 - Extensible plugin system
 - Time of Day system
 - Many configuration options to target different hardware
+- Advanced Post-Processing Effects and Framework
