@@ -41,7 +41,7 @@ or a similar issue, then make sure the RenderPipeline main folder is on your sys
 
 ### 5. Accessing the Pipeline Tools
  
-To configure the various plugins that control the pipeline, see the <a href="https://github.com/tobspr/RenderPipeline/wiki/Using%20Plugins">Plugin Configurator</a>.  (Note, you need the PyQt4 libraries.)
+To configure the various plugins that control the pipeline, see the <a href="https://github.com/tobspr/RenderPipeline/wiki/Configuring%20Plugins">Plugin Configurator</a>.  (Note, you need the PyQt4 libraries.)
 
 There is also a Time of day editor, see <a href="https://github.com/tobspr/RenderPipeline/wiki/Time-Of-Day">Time of Day</a>.
 
