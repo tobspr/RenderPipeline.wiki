@@ -42,11 +42,10 @@ This is the stuff the pipeline already supports:
   - Screen space stochastic reflections
 - **Environment Probes**
   - Up to 341 per scene
-- **Volumetric Clouds**
 - **Voxel cone tracing**
 - **Motion Blur**
    - Camera and per object based
 - **Depth of field** (experimental)
 - **Volumetric lighting**
-- **Voxel based clouds**
+- **Volumetric voxel based clouds**
 - and much more ...
