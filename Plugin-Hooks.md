@@ -19,12 +19,12 @@ This hook gets called when the pipeline finished the intialization and is about 
 This hook gets called when a manual shader reload got triggered. Usualy you don't need to bind to this hook, all shaders of your RenderStages are reloaded automatically.
 
 ---
-##### `pre_render_update`
+##### `on_pre_render_update`
 
 This hook gets called before each frame is rendered. You should do your update logic here.
 
 ---
-##### `post_render_update`
+##### `on_post_render_update`
 
 This hook gets called after each frame is rendered. You should not do any update logic here, since it will only be visible in the next frame, but instead do any cleanups if required.
 
