@@ -37,3 +37,11 @@ This controls how smoothly the environment probe is blended with the environment
 
 <a href="http://i.imgur.com/GnEf4Ps.png" target="_blank">![Smoothness comparison](http://i.imgur.com/GnEf4Ps.png)</a>
 
+### Parallax Correction
+
+When parallax correction is enabled, cubemaps will be projected onto a geometry to provide more accurate reflections.
+Currently only projection onto the Oriented Bounding Box of the cubemap is supported. As you can see in the screenshots below, parallax correction achieves much more accurate reflections. Notice this only works well for planar reflections though, and you might want to disable it in some cases. Comparison:
+
+<a href="http://i.imgur.com/MbtgTdv.png" target="_blank">![Parallax comparison](http://i.imgur.com/MbtgTdv.png)</a>
+
+
