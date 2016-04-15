@@ -20,46 +20,32 @@ class MyStage(RenderStage):
     as a shader input aswell. """
     required_inputs = ["some_input", "another_input"]
 
-    def __init__(self, pipeline):
-        RenderStage.__init__(self, pipeline)
-
     def create(self):
         """ This method gets called when the stage actually gets created.
         You should setup all RenderTargets here. """
 
         # Construct a single Render Target, see the RenderTarget API
-        self._target = self._create_target("My Target")
-        self._target.add_color_texture(bits=16)
-        self._target.prepare_offscreen_buffer()
+        self.target = self.create_target("My Target")
+        self.target.add_color_texture(bits=16)
+        self.target.prepare_offscreen_buffer()
 
     def get_produced_pipes(self):
         """ This method tells the pipeline which pipes are produced / modified
         by this stage. The key is the name of the pipe, and the value should be
         a texture handle """
-        return {"SomePipe3": self._target["color"]}
+        return {"SomePipe3": self._target.color_tex}
 
     def set_shaders(self):
-        """ This method gets called after the create method, aswell as on
+        """ This method gets called after the create method, as well as on
         manual shader reload. It should set all required shaders on the 
         render targets """
-        # MyStage.frag.glsl should be located in the Plugin directory at
-        # Shader/Stages/MyStage.frag.glsl
-        self._target.set_shader(self.load_plugin_shader("MyStage.frag.glsl"))
-        
-    def resize(self):
-        """ This method gets called when the window got resized. """
-    
-    def cleanup(self):
-        """ This method gets called when the stage got removed, you should
-        remove all targets here """
-```
+        # my_stage.frag.glsl should be located in the plugin directory at
+        # shader/my_stage.frag.glsl
+        self.target.shader = self.load_plugin_shader("my_stage.frag.glsl")
 
 ### Specifying the Stage order
 
-The pipeline somehow has to know at which point of the rendering process your stage belongs to.
-**Notice: This is subject to change**
-
-Right now, you have to edit `Code/StageManager.py` and insert your pipe name at the `_STAGE_ORDER` definition.
+The pipeline somehow has to know at which point of the rendering process your stage belongs to. This is configured in the `config/stages.yaml`. You should insert the class name of your stage somewhere inbetween there (where it fits, and you want it to get executed).
 
 
 ### Writing stage shaders
