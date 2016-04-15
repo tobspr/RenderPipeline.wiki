@@ -2,7 +2,7 @@
 
 ## Plugin files
 
-Every plugin should be located in `plugins/<plugin_name>/` whereas `<plugin_name>` denotes the identifier of the plugin. The identifier may consist only out of lowercase letters, the numbers 0-9, and underscores.
+Every plugin should be located in `rpplugins/<plugin_name>/` whereas `<plugin_name>` denotes the identifier of the plugin. The identifier may consist only out of lowercase letters, the numbers 0-9, and underscores.
 
 There are certain files which are required for every plugin:
 
