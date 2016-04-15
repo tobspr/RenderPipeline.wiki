@@ -42,6 +42,7 @@ class MyStage(RenderStage):
         # my_stage.frag.glsl should be located in the plugin directory at
         # shader/my_stage.frag.glsl
         self.target.shader = self.load_plugin_shader("my_stage.frag.glsl")
+```
 
 
 ### Specifying the Stage order
