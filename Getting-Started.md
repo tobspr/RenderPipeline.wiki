@@ -10,7 +10,7 @@ When you successfully installed/compiled it, head over to the next step. In case
  
 You should download the latest version from github, by cloning the repository, for example with:
 ```
-git clone https://github.com/tobspr/RenderPipeline --depth=1 --branch master --single-branch RenderPipeline
+git clone https://github.com/tobspr/RenderPipeline --depth=1 --branch master --single-branch render_pipeline
 ```
 Alternatively you can use the `Download ZIP` button.  Place the pipeline in a subfolder of your project, e.g. `render_pipeline/`.
  
@@ -31,10 +31,8 @@ The `setup.py` script also offers to install this sample amonst others.
  
 #### Troubleshooting
  
-In the most cases, you want to store the pipeline in a subfolder.
- 
-If your example fails to run with:
- 
+In the most cases, you want to store the pipeline in a subfolder. If your example fails to run with:
+
 ```
 ImportError: cannot import name rpcore
 ```
@@ -43,15 +41,13 @@ or a similar issue, then make sure the RenderPipeline main folder is on your sys
 
 ### 5. Accessing the Pipeline Tools
  
-To configure the various plugins that control the pipeline, see the <a href="https://github.com/tobspr/RenderPipeline/wiki/Using%20Plugins">Plugin Configurator</a>.  (Note, you need the Python Qt4 libraries.)
- 
-There is also a DayTime editor, see <a href="https://github.com/tobspr/RenderPipeline/wiki/Time-Of-Day">Time of Day</a>.
+To configure the various plugins that control the pipeline, see the <a href="https://github.com/tobspr/RenderPipeline/wiki/Using%20Plugins">Plugin Configurator</a>.  (Note, you need the PyQt4 libraries.)
+
+There is also a Time of day editor, see <a href="https://github.com/tobspr/RenderPipeline/wiki/Time-Of-Day">Time of Day</a>.
 
 In a running program, you can use these hotkeys to inspect the pipeline:
 
 ![](https://github.com/tobspr/RenderPipeline/blob/master/data/gui/keybindings.png) 
-
-
  
 ### 6. Adding Lights & Models
  
