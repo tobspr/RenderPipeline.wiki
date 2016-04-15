@@ -1,9 +1,5 @@
 This page lists the already implemented Features. You can find the todo list <a href="https://trello.com/b/Li2JQi0q/render-pipeline" target="_blank">here</a>.
 
-
-## Features
-This is the stuff the pipeline already supports:
-
 - **Full deferred rendering**
   - Clustered deferred rendering
   - Support for up to 65.536 Lights and 16.384 shadow sources
