@@ -1,5 +1,7 @@
 This page lists the already implemented Features. You can find the todo list <a href="https://trello.com/b/Li2JQi0q/render-pipeline" target="_blank">here</a>.
 
+![Terrain rendering](http://i.imgur.com/WxAMDFk.png)
+
 ## Rendering Features
 
 - **Full deferred rendering**
