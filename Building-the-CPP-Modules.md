@@ -19,7 +19,7 @@ If you are running into problems during compilation, you might have to run `C:\P
 
 ##### All Systems
 If you see:
- 
+
 ```
 Could NOT find Panda (missing:  PANDA_LIBRARIES PANDA_INCLUDE_DIR)
 CMake Error at CMakeLists.txt:126 (message):
@@ -28,13 +28,13 @@ CMake Error at CMakeLists.txt:126 (message):
  
 ... then be sure the environment variables `PATH`, `PYTHONPATH`, and `LD_LIBRARY_PATH` (Linux) or `DYLD_LIBRARY_PATH` (Mac OS X) can find Panda3D libraries and binaries, and try `setup.py` again.
  
-If setup still fails with `Setup failed`, you will need to manually fix up the cmake configuration:
+If the setup still fails with `Setup failed`, you will need to manually fix up the cmake configuration:
  
    * chdir into `<render_pipeline>/rpcore/native/<arch>` (where <arch> matches the OS and CPU of your system, e.g. `linux_amd64`)
    * run `cmake-gui ..` (if you don't have it, install it)
  
 NOTE: run `setup.py` first, even if you will use `cmake-gui` from scratch, since it sets up some
-basic entries for you.  If you're clever enough, check `Code/Native/Scripts/setup.py` to see how it
+basic entries for you.  If you're clever enough, check `rpcore/native/scripts/setup.py` to see how it
 constructs the `cmake` command line.
  
 > *Super-quicky cmake-gui tutorial*
@@ -48,7 +48,7 @@ constructs the `cmake` command line.
 >
 > If this succeeds (no red text), then click `Generate`.  When that succeeds, go back and run `setup.py` again to finish.
 >
-> Also, the entire `<arch>` directory under `code/native/` is auto-generated; if you get stuck somewhere, you can delete
+> Also, the entire `<arch>` directory under `rpcore/native/` is auto-generated; if you get stuck somewhere, you can delete
 > it to start fresh.
  
    * Could not find Panda3D variables?
