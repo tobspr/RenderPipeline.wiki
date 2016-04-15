@@ -1,4 +1,4 @@
-![Render Pipeline](http://fs5.directupload.net/images/151218/4c6xflje.png)
+![Render Pipeline Documentation](http://i.imgur.com/kVvMx6G.png)
 
 The Render Pipeline provides deferred rendering and physically based shading for [Panda3D](https://www.github.com/panda3d/panda3d/). 
 
