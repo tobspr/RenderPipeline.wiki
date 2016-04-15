@@ -43,6 +43,7 @@ class MyStage(RenderStage):
         # shader/my_stage.frag.glsl
         self.target.shader = self.load_plugin_shader("my_stage.frag.glsl")
 
+
 ### Specifying the Stage order
 
 The pipeline somehow has to know at which point of the rendering process your stage belongs to. This is configured in the `config/stages.yaml`. You should insert the class name of your stage somewhere inbetween there (where it fits, and you want it to get executed).
