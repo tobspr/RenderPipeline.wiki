@@ -26,7 +26,7 @@
 
 ## Plugins
 
-* [Using Plugins](Using Plugins)
+* [Configuring Plugins](Configuring Plugins)
 
 For developers: 
 * [Writing Plugins](Writing Plugins)
