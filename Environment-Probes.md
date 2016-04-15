@@ -14,8 +14,18 @@ To create an environment probe in blender, press space and enter `Add Empty`. Se
 
 When you finally exported your model, and want to load it, be sure to call `render_pipeline.prepare_scene(my_model)` after loading your model. This will register your environment probe.
 
+### In Python
 
+If you want to create an environment probe manually, you can do so with the following code (For an explanation of the options, see below):
 
+```python
+probe = self.render_pipeline.add_environment_probe()
+probe.set_pos(Vec3(1, 2, 3))
+probe.set_scale(Vec3(10, 10, 5))
+probe.set_hpr(Vec3(0, 0, 90))
+probe.border_smoothness = 0.05
+probe.parallax_correction = True
+```
 
 
 
