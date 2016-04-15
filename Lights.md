@@ -56,9 +56,9 @@ You can also set a color from a given color temperature in Kelvin, which is more
 
 <img src="https://www.instyleled.co.uk/wp-content/uploads/2013/03/led-tape-temperature-chart.png" float="right">
 
-### Lumens
+### Energy
 
-The lumens of the light control its brightness. It is typically in the range 0.5 - 2000.0, and heavily depends on the environment. 
+The energy of the light control its brightness. It is typically in the range 0.5 - 2000.0, and heavily depends on the environment. 
 
 ### IES Profile
 
