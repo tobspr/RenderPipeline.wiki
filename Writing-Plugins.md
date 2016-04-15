@@ -1,5 +1,3 @@
-# Writing Plugins
-
 If you want to add functionality to the pipeline, you should create a Plugin for the pipeline.
 Most of the features of the pipeline are written in plugins, and the pipeline only provides the
 core functionality.
