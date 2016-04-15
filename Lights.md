@@ -1,9 +1,10 @@
+The render pipeline supports various types of lights.
 
-## Creating and adding Lights
+## Creating Lights
+### In Python
 
 To create a light, you have to import the light classes. You can do this by doing `from rpcore import SpotLight`
-
-After doing that, you should create an instance of your light and set the desired properties (see below):
+After doing that, you should create an instance of your light and set the light properties:
 
 ```python
 from rpcore import PointLight
@@ -11,17 +12,19 @@ my_light = PointLight()
 # set desired properties, see below
 self.render_pipeline.add_light(my_light)
 ```
+### In Blender
+To create lights in blender, just use blenders builtin lamps. E.g. hit space, then enter `Add lamp`, then select `Point` for example. You should see a Physically Based Shading Properties panel if you installed the BAM exporter.
 
+**Notice:** Make sure you call `render_pipeline.prepare_scene(my_model)` after loading your scene, so that the render pipeline is aware of your lights.
 
 ## Light types
 
 There are several light types in the Pipeline. All lights share some properties (explanation see below):
 
 ```python
-
 light.position
 light.color
-light.lumens
+light.energy
 light.ies_profile
 light.casts_shadows
 light.shadow_map_resolution
