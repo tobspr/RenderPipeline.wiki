@@ -1,5 +1,7 @@
 Environment probes capture the scene from a given point of view. They render their surroundings into a cubemap, which is then used in the main pass to provide more accurate reflections and also some sort of global illumination (although very approximate).
 
+![Environment Probe Comparison](http://i.imgur.com/Z1J808N.png)
+
 To be able to use environment probes, you have to enable the `envprobes` plugins, either via the [Plugin Configurator](Plugin Configurator) or in `config/plugins.yaml`.
 
 ## Creating Environment Probes
@@ -26,9 +28,3 @@ probe.set_hpr(Vec3(0, 0, 90))
 probe.border_smoothness = 0.05
 probe.parallax_correction = True
 ```
-
-
-
-
-
-
