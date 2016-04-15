@@ -1,4 +1,6 @@
-## Configuring
+The render pipeline supports an extensive Time of Day system. It controls settings like the sun position, fog amount and scale, camera parameters (ISO, aperture and shutter speed in case of manual camera parameters), and much more.
+
+## Configuring the Time of Day settings
 
 There is a daytime editor located in `toolkit/daytime_editor`. You can use this to configure the daytime dependent settings.
 This is a live preview, if any pipeline instance is running at the time, it will directly show the updated settings.
