@@ -3,27 +3,31 @@
 Each plugin should consist of a `Plugin` base class which derives from `BasePlugin`. This is the default `plugin.py` from the Plugin Prefab:
 
 ```python
-# Load the plugin api
-from .. import *
+# Load the base plugin class
+from rpcore.pluginbase.base_plugin import BasePlugin
 
 # Load your additional plugin classes here, if required
+from .demo_stage import DemoStage
 
 class Plugin(BasePlugin):
 
-    def __init__(self, pipeline):
-        BasePlugin.__init__(self, pipeline)
+    name = "Plugin Prefab"
+    author = "tobspr <tobias.springer1@gmail.com>"
+    description = ("This is the most basic structure of a plugin. You can copy "
+                   "it to produce your own plugins")
+    version = "1.0"
 
-    @PluginHook("on_stage_setup")
-    def setup_stages(self):
+    def on_stage_setup(self):
         """ This method gets called when the pipeline setups the render
         stages. You should create your custom stages here """
 
-    @PluginHook("on_pipeline_created")
-    def on_created(self):
+        # Setup a demo stage
+        self.stage = self.create_stage(DemoStage)
+
+    def on_pipeline_created(self):
         """ This method gets called after the pipeline finished the setup,
         and is about to start rendering """
 
-    @SettingChanged("some_setting")
     def update_some_setting(self):
         """ This method gets called when the setting "some_setting"
         of your plugin gets called. You should do all work to update required
@@ -36,8 +40,7 @@ Each plugin can specify hooks it would like to bind to. When a hook gets trigger
 Binding to a hook looks like this:
 
 ```python
-@PluginHook("hook_name")
-def my_method(self):
+def hook_name(self):
     # Do something
     pass
 ```
@@ -47,8 +50,7 @@ def my_method(self):
 When a setting gets changed, which is marked as `runtime` or `shader_runtime` (see [Plugin Configuration](Plugin Configuration)), you can specify a custom handler which gets called then. For example, to bind to the setting "my_setting", you would use:
 
 ```python
-@SettingChanged("my_setting")
-def my_method(self):
+def update_my_setting(self):
     # Do some work here, e.g. update shader inputs and so on
     pass
 ```
