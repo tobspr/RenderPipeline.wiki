@@ -1,4 +1,3 @@
-## Enabling/Disabling Plugins
 Using plugins in the pipeline is pretty straightforward,
 to configure the plugins, just run the Plugin Configurator which can be found in `toolkit/plugin_configurator/`:
 
@@ -7,3 +6,7 @@ to configure the plugins, just run the Plugin Configurator which can be found in
 <a href="http://i.imgur.com/0P4rw3Z.png" target="_blank">
 ![Plugin Configurator](http://i.imgur.com/0P4rw3Z.png)
 </a>
+
+### Enabling/Disabling plugins
+
+You can check/uncheck the checkboxes next to the plugin names to enable or disable them. Notice you have to restart the render pipeline after enabling or disabling a plugin.
