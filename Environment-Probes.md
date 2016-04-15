@@ -2,7 +2,7 @@ Environment probes capture the scene from a given point of view. They render the
 
 <a href="http://i.imgur.com/Z1J808N.png" target="_blank">![Environment Probe Comparison](http://i.imgur.com/Z1J808N.png)</a>
 
-To be able to use environment probes, you have to enable the `envprobes` plugins, either via the [Plugin Configurator](Plugin Configurator) or in `config/plugins.yaml`.
+To be able to use environment probes, you have to enable the `env_probes` plugins, either via the [Plugin Configurator](Plugin Configurator) or in `config/plugins.yaml`.
 
 ## Creating Environment Probes
 
@@ -36,5 +36,4 @@ probe.parallax_correction = True
 This controls how smoothly the environment probe is blended with the environment at the borders. A very small smoothness will cause a sharp, visible transition whereas a high smoothness will cause a smooth gradient.
 
 <a href="http://i.imgur.com/GnEf4Ps.png" target="_blank">![Smoothness comparison](http://i.imgur.com/GnEf4Ps.png)</a>
-
 
