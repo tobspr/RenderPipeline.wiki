@@ -6,7 +6,7 @@ To be able to use environment probes, you have to enable the `envprobes` plugins
 
 There are two possibilities for creating environment probes:
 
-#### In Blender
+### In Blender
 
 To create an environment probe in blender, press space and enter `Add Empty`. Select the `Add Empty` option, and then select `Cube`. You should now see a wireframe cube in your level. You can now scale, move and rotate it to fit your needs.
 
