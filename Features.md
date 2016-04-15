@@ -1,5 +1,7 @@
 This page lists the already implemented Features. You can find the todo list <a href="https://trello.com/b/Li2JQi0q/render-pipeline" target="_blank">here</a>.
 
+## Rendering Features
+
 - **Full deferred rendering**
   - Clustered deferred rendering
   - Support for up to 65.536 Lights and 16.384 shadow sources
@@ -45,3 +47,9 @@ This page lists the already implemented Features. You can find the todo list <a 
 - **Volumetric lighting**
 - **Volumetric voxel based clouds**
 - and much more ...
+
+## Other Features
+
+- Extensible plugin system
+- Time of Day system
+- Many configuration options to target different hardware
