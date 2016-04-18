@@ -22,7 +22,7 @@ To create lights in blender, just use blenders builtin lamps. E.g. hit space, th
 There are several light types in the Pipeline. All lights share some properties (explanation see below):
 
 ```python
-light.position
+light.pos
 light.color
 light.energy
 light.ies_profile
