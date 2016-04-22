@@ -4,7 +4,7 @@ Using the Render Pipeline only requires a few steps to setup:
  
 For the pipeline you need a recent Panda3D build. You can either use a precompiled build from here: [Panda3D Devel SDK Downloads](http://www.panda3d.org/download.php?sdk&version=devel) or compile it yourself, using the sources from the [Panda3D git repository](https://github.com/panda3d/panda3d) (instructions can be found <a href="https://github.com/panda3d/panda3d/blob/master/README.md" target="_blank">here</a>).
  
-When you successfully installed/compiled Panda3D, head over to the next step. In case you have trouble compiling it, you can always ask or help on the forums or the panda3d irc channel on freenode.
+When you successfully installed/compiled Panda3D, head over to the next step. In case you have trouble compiling it, you can always ask for help on the forums or the panda3d irc channel on freenode.
  
 ### 2. Getting the Pipeline
  
