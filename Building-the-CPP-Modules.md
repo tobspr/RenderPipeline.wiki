@@ -3,9 +3,13 @@ The pipeline provides several C++ modules. There is a python implementation of t
 **Required for building the C++ modules**:
  
    * cmake 2.6 or newer
+   * Panda3D 1.10 (recent version from [here](http://www.panda3d.org/download.php?sdk&version=devel) or self-built)
    * Panda3D build prerequisites, described in the <a target="_blank" href="https://github.com/panda3d/panda3d">Panda3D README</a>
+   * Visual Studio 2010 / 2015*
 
-You need these even if you have a precompiled Panda3D release.
+*) If you use Visual Studio 2015, you need a Panda3D build compiled with that version, too. Checkout [Building Panda3D with MSVC 2015 and Python 3.5](http://www.panda3d.org/forums/viewtopic.php?f=9&t=18775)
+
+If you use a precompiled Panda3D build on windows, **make sure you copied the thirdparty folder into it**.
 
 After you installed all prerequisites, you can simply run the `setup.py`. It should take care of compiling all modules.
  
