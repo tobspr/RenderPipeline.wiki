@@ -1,25 +1,38 @@
 The pipeline provides several C++ modules. There is a python implementation of them, too, but it is slower, and not all features are implemented. You should choose the C++ build option if possible.
 
-**Required for building the C++ modules**:
+## Required for building the C++ modules
  
    * cmake 2.6 or newer
-   * Panda3D 1.10 (recent version from [here](http://www.panda3d.org/download.php?sdk&version=devel) or self-built)
-   * Panda3D build prerequisites, described in the <a target="_blank" href="https://github.com/panda3d/panda3d">Panda3D README</a>
-   * Visual Studio 2010 / 2015*
+   * Panda3D 1.10 (recent version from [here](http://www.panda3d.org/download.php?sdk&version=devel) or self-built
 
-*) If you use Visual Studio 2015, you need a Panda3D build compiled with that version, too. Checkout [Building Panda3D with MSVC 2015 and Python 3.5](http://www.panda3d.org/forums/viewtopic.php?f=9&t=18775)
+Additionally on windows:
+ 
+  * Visual Studio 2010 / 2015 *
+  * Windows 7.1 SDK (Or for visual studio 2015: Windows 10 SDK)
+
+> *) If you use Visual Studio 2015, you need a Panda3D build compiled with that version, too. Checkout [Building Panda3D with MSVC 2015 and Python 3.5](http://www.panda3d.org/forums/viewtopic.php?f=9&t=18775)
 
 If you use a precompiled Panda3D build on windows, **make sure you copied the thirdparty folder into it**.
-
 After you installed all prerequisites, you can simply run the `setup.py`. It should take care of compiling all modules.
  
-#### Troubleshooting
+### Troubleshooting
 
 The `setup.py` script attempts to build native code automatically for you, but may run into issues.
 
-##### Windows-Specific
+#### Windows-Specific
 
-If you are running into problems during compilation, you might have to run `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd /x64 /Release` to setup all environment variables.
+##### `Error: Could not find cmake` 
+This one is obvious - you didn't install cmake. If you did install cmake, make sure you selected `Add CMake to the system path` during the setup. Ensure that cmake is installed properly by running `cmake --version` in a command shell.
+
+##### `No CMAKE_C_COMPILER could be found.` / `No CMAKE_CXX_COMPILER could be found.`
+Make sure you installed all prerequisites stated above - especially the required Visual Studio version and the Windows SDK.
+
+If you are still running into problems during compilation, you might have to run `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd /x64 /Release` to setup all environment variables.
+
+##### `Failed to include f2tbuild.h`
+Make sure you copied the thirdparty folder into your Panda3D installation. If you downloaded a buildbot build, just copy it into your built, if you compiled it yourself, you might have to copy it to two places: The source repository, and the `built`/`built_x64` folder.
+
+
 
 ##### All Systems
 If you see:
