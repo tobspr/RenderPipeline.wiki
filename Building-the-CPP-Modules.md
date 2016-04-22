@@ -14,7 +14,9 @@ Additionally on windows:
 
 If you use a precompiled Panda3D build on windows, **make sure you copied the thirdparty folder into it**.
 After you installed all prerequisites, you can simply run the `setup.py`. It should take care of compiling all modules.
- 
+
+**Another notice**: If you compile Panda3D yourself, and use a different optimize option than 3, you also have to change the optimize version in `rpcore/native/config.ini` to make sure everything is linked correctly.
+
 ## Troubleshooting
 
 The `setup.py` script attempts to build native code automatically for you, but may run into issues.
@@ -36,6 +38,11 @@ Make sure you copied the thirdparty folder into your Panda3D installation. If yo
 
 
 ### All Systems
+
+#### CMake Error: Does not match the generator used previously
+This means you ran the setup earlier with different options. Run `setup.py --clean` to resolve the issue.
+
+#### Could not find Panda3d headers
 If you see:
 
 ```
