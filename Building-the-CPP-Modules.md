@@ -10,7 +10,7 @@ Additionally on windows:
   * Visual Studio 2010 / 2015 *
   * Windows 7.1 SDK (Or for visual studio 2015: Windows 10 SDK)
 
-> *) If you use Visual Studio 2015, you need a Panda3D build compiled with that version, too. Checkout [Building Panda3D with MSVC 2015 and Python 3.5](http://www.panda3d.org/forums/viewtopic.php?f=9&t=18775)
+> *) If you use Visual Studio 2015, you need a Panda3D build compiled with that version, too. Checkout [Building Panda3D with MSVC 2015 and Python 3.5](http://www.panda3d.org/forums/viewtopic.php?f=9&t=18775). You also have to edit `rpcore/native/config.ini` and change `vc_version` to: `vc_version=Visual Studio 14 2015`
 
 If you use a precompiled Panda3D build on windows, **make sure you copied the thirdparty folder into it**.
 After you installed all prerequisites, you can simply run the `setup.py`. It should take care of compiling all modules.
@@ -21,15 +21,19 @@ The `setup.py` script attempts to build native code automatically for you, but m
 
 #### Windows-Specific
 
-##### `Error: Could not find cmake` 
+##### Error: Could not find cmake
 This one is obvious - you didn't install cmake. If you did install cmake, make sure you selected `Add CMake to the system path` during the setup. Ensure that cmake is installed properly by running `cmake --version` in a command shell.
 
-##### `No CMAKE_C_COMPILER could be found.` / `No CMAKE_CXX_COMPILER could be found.`
+---
+
+##### No CMAKE_C_COMPILER could be found. / No CMAKE_CXX_COMPILER could be found.
 Make sure you installed all prerequisites stated above - especially the required Visual Studio version and the Windows SDK.
 
 If you are still running into problems during compilation, you might have to run `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd /x64 /Release` to setup all environment variables.
 
-##### `Failed to include f2tbuild.h`
+---
+
+##### Failed to include ft2build.h
 Make sure you copied the thirdparty folder into your Panda3D installation. If you downloaded a buildbot build, just copy it into your built, if you compiled it yourself, you might have to copy it to two places: The source repository, and the `built`/`built_x64` folder.
 
 
