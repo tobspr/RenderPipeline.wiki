@@ -33,9 +33,11 @@ If you are still running into problems during compilation, you might have to run
 
 Also, make sure you changed the `config.ini` file as stated above, when compiling with visual studio 2015
 
-#### Failed to include ft2build.h
+#### Cannot open include file: 'ft2build.h'
 Make sure you copied the thirdparty folder into your Panda3D installation. If you downloaded a buildbot build, just copy it into your built, if you compiled it yourself, you might have to copy it to two places: The source repository, and the `built`/`built_x64` folder.
 
+#### Illegal option: -n
+This is caused by an outdated Panda3D build. Make sure you have a recent version, by either getting a precompiled development build, or compiling from source.
 
 ### All Systems
 
