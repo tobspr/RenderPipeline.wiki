@@ -24,13 +24,10 @@ the pipeline assets.
 You will also be asked if you want to use the C++ modules. If you want to use the C++ modules,
 see the instruction on how to compile them <a href="https://github.com/tobspr/RenderPipeline/wiki/Building-the-CPP-Modules">here</a>. 
 
----
-
 ## Running the Samples
 
 If you reached this point, the pipeline should now be setup, and you should be able to run all samples.
 Verify that the samples run correctly by comparing them to the included screenshots (The screenshots might be outdated sometimes, but I try my best to keep them up-to-date).
-
 
 ## Integrating the pipeline into your project
 
