@@ -14,7 +14,7 @@ You should download the latest version from github, by cloning the repository, f
 ```
 git clone https://github.com/tobspr/RenderPipeline --depth=1 --branch master --single-branch render_pipeline
 ```
-Alternatively you can use the `Download ZIP` button.  Place the pipeline in a subfolder of your project, e.g. `render_pipeline/`.
+Alternatively you can use the `Download ZIP` button.  Place the pipeline in a subfolder of your project, e.g. `render_pipeline/`. If you don't have a project yet, or just want to run the samples, it does not matter where you place the render pipeline.
  
 ### 3. Setting up the Pipeline
 
