@@ -23,20 +23,20 @@ The `setup.py` script attempts to build native code automatically for you, but m
 
 ### Windows-Specific
 
-#### Error: Could not find cmake
+#### "Error: Could not find cmake"
 This one is obvious - you didn't install cmake. If you did install cmake, make sure you selected `Add CMake to the system path` during the setup. Ensure that cmake is installed properly by running `cmake --version` in a command shell.
 
-#### No CMAKE_C_COMPILER could be found. / No CMAKE_CXX_COMPILER could be found.
+#### "No CMAKE_C_COMPILER could be found. / No CMAKE_CXX_COMPILER could be found."
 Make sure you installed all prerequisites stated above - especially the required Visual Studio version and the Windows SDK.
 
 If you are still running into problems during compilation, you might have to run `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd /x64 /Release` to setup all environment variables.
 
 Also, make sure you changed the `config.ini` file as stated above, when compiling with visual studio 2015
 
-#### Cannot open include file: 'ft2build.h'
+#### "Cannot open include file: 'ft2build.h'"
 Make sure you copied the thirdparty folder into your Panda3D installation. If you downloaded a buildbot build, just copy it into your built, if you compiled it yourself, you might have to copy it to two places: The source repository, and the `built`/`built_x64` folder.
 
-#### Illegal option: -n
+#### "Illegal option: -n"
 This is caused by an outdated Panda3D build. Make sure you have a recent version, by either getting a precompiled development build, or compiling from source.
 
 ### All Systems
