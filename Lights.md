@@ -3,8 +3,8 @@ The render pipeline supports various types of lights.
 ## Creating Lights
 ### In Python
 
-To create a light, you have to import the light classes. You can do this by doing `from rpcore import SpotLight`
-After doing that, you should create an instance of your light and set the light properties:
+To create a light, you have to import the light classes. You can do this by doing `from rpcore import SpotLight` for example.
+After doing that, you should create an instance of your light and set the light properties. Using a `PointLight` is as simple as:
 
 ```python
 from rpcore import PointLight
@@ -19,52 +19,42 @@ To create lights in blender, just use blenders builtin lamps. E.g. hit space, th
 
 ## Light types
 
-There are several light types in the Pipeline. All lights share some properties (explanation see below):
+There are several light types in the Pipeline. All lights share some properties (explanation see below). Here are some example properties set on a light:
 
 ```python
-light.pos
-light.color
-light.energy
-light.ies_profile
-light.casts_shadows
-light.shadow_map_resolution
-light.near_plane
+light.pos = (1, 2, 3)
+light.color = (0.2, 0.6, 1.0)
+light.energy = 1000.0
+light.ies_profile = self.render_pipeline.load_ies_profile("x_arrow.ies")
+light.casts_shadows = True
+light.shadow_map_resolution = 512
+light.near_plane = 0.2
 
 # Convenience functions:
 light.set_color_from_temperature(temperature_in_kelvin)
 ```
 
-To get or set properties, just modify them like you would do with a regular python object, for example:
+#### Light position
 
-```
-light.near_plane = 2.0
-light.color = (0.2, 0.6, 1.0)
-light.casts_shadows = True
-light.position += Vec3(0, 0, 1)
-...
-```
+The light position specifies the lights position in world space.
 
-### Light position
+#### Light color
 
-The light position specifies the lights position in world space. (TODO: Add support for lights attached to node paths).
-
-### Light color
-
-The light color controls the appearance of the light. A value of `(1.0, 1.0, 1.0)` means plain white. The color will be normalized. In order to controll the brightness of your lights, see lumens.
+The light color controls the appearance of the light. A value of `(1.0, 1.0, 1.0)` means plain white. The color will be normalized. In order to control the brightness of your lights, see the energy property.
 
 You can also set a color from a given color temperature in Kelvin, which is more physically correct. You should see the 04-Lights sample for detailed information. Kelvin usually ranges from 2,000 to 20,000, whereas lower values produce more reddish colors: 
 
 <img src="https://www.instyleled.co.uk/wp-content/uploads/2013/03/led-tape-temperature-chart.png" float="right">
 
-### Energy
+#### Energy
 
 The energy of the light control its brightness. It is typically in the range 0.5 - 2000.0, and heavily depends on the environment. 
 
-### IES Profile
+#### IES Profile
 
 See [IES Profiles](IES Profiles).
 
-### Shadows
+#### Shadows
 
 To enable shadows on the light, use `light.casts_shadows = True`. You can control the resolution of the shadow map with `light.shadow_map_resolution = resolution`.
 To avoid artifacts from objects which are very close to the light, you can set the near plane with `light.near_plane =  near_plane`. This behaves like on a regular camera lens. 
