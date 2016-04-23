@@ -14,10 +14,13 @@ If you want to customize the loading screen further, you will have to write your
 
 ```python
 class MyLoadingScreen(object):
+
     def __init__(self, pipeline):
         self.pipeline = pipeline
+
     def create(self):
         """ Create some fancy loading screen gui or so here """
+
     def remove(self):
         """" Remove the loading screen gui here, and cleanup everything """
 ```
