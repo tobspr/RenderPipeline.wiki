@@ -17,7 +17,9 @@ A stripped down distribution of the pipeline is only about 30 MB, in contrast to
 
 **Notice**: Do not use the distributed version for development. All development tools and features are removed from the distributed build. This is really just for distributing.
 
+### Adjusting the Panda3D configuration
 
+There is a section in `config/panda3d-config.prc` named `Production` under which you should comment all settings in, and comment out the settings in the `Development` section. This ensures you are getting the optimal settings for distribution.
 
 
 
