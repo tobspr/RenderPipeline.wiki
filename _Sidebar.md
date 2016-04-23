@@ -16,6 +16,8 @@
 * [Effects](Effects)
 * [Mount Manager](Mount Manager)
 * [C++ Modules](Building the CPP Modules)
+* [Customizing the Pipeline](Customizing-the-Pipeline)
+* [Deploying](Deploying)
 
 ## Pipeline Internals
 
