@@ -41,10 +41,10 @@ This is caused by an outdated Panda3D build. Make sure you have a recent version
 
 ### All Systems
 
-#### CMake Error: Does not match the generator used previously
+#### "CMake Error: Does not match the generator used previously"
 This means you ran the setup earlier with different options. Run `setup.py --clean` to resolve the issue.
 
-#### Could not find Panda3d headers
+#### "Could not find Panda3d headers"
 If you see:
 
 ```
