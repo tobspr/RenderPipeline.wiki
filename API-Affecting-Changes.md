@@ -2,7 +2,7 @@ This file includes all important changes which you have to consider when upgradi
 
 ## About to commit (25.04.2016)
 
-- The 'inout' section in effects has been moved below the 'inject' section. See the `material_blend4.yaml` effect for an example.
+- The `inout:` section in effects has been moved below the `inject:` section. See the `material_blend4.yaml` effect for an example.
 
 ## ac766d8 (22.04.2016)
 
