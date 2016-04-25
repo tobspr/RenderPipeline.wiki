@@ -3,6 +3,7 @@ This file includes all important changes which you have to consider when upgradi
 ## About to commit (25.04.2016)
 
 - The `inout:` section in effects has been moved below the `inject:` section. See the `material_blend4.yaml` effect for an example.
+- Effect hooks have been changed to lowercase to better match with effect declarations. This only is important if you defined your own effect templates, in which case you should also change the hooks to lowercase there.
 
 ## ac766d8 (22.04.2016)
 
