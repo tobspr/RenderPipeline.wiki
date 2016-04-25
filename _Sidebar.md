@@ -21,6 +21,7 @@
 
 ## Pipeline Internals
 
+* [API Affecting Changes](API-Affecting-Changes)
 * [Pipeline Structure](Pipeline Structure)
 * [Render Stages](Render Stages)
 * [Light Storage](LightStorage)
