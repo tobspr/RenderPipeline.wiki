@@ -4,6 +4,6 @@ This file includes all important changes which you have to consider when upgradi
 ## ac766d8 (22.04.2016)
 
 - `render_shadows` was renamed to `render_shadow` in the effect options
-- ´shadows:` was renamed to `shadow:` in effect files
+- `shadows:` was renamed to `shadow:` in effect files
 
 
