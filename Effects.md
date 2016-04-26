@@ -37,10 +37,10 @@ Each template defines several hooks, where you can inject code. Lets have a look
 
     render_material(m);
 ```
-You can see there is a hook defined (named "material", hooks are always converted to lowercase), and that's where you can inject your custom code. If you, for example, would like to set the materials roughness and specular ior value to some fixed value, you could do:
+You can see there is a hook defined named "material", and that's where you can inject your custom code for example. If you, for example, would like to set the materials roughness and specular ior value to some fixed value, you could do so using this effect:
 
 ```yaml
-gbuffer:
+fragment:
     material: |       # <-- The '|' is required since we use multiline strings
         m.roughness = 0.123;
         m.specular_ior = 1.456;
@@ -80,6 +80,7 @@ render_pipeline.set_effect(my_node_path, "effects/my_effect.yaml", {
         "render_shadow": True,
         "alpha_testing": False,
         "normal_mapping": True
+        # Further options ...
 })
 ```
 
