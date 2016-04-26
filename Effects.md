@@ -4,7 +4,7 @@ The effects system was introduced to make creating custom shaders easier. An eff
 
 Each effect is a yaml file, containing information which shader templates to use and shader code to be injected into the hooks.
 
-There are 5 sections, containing the definition for the vertex shader, including 4 stages, namely the G-Buffer stage, the stage used for rendering shadows, the stage used to voxelize the scene and the stage used for environment maps. The vertex shader is shared for all stages.
+There are 2 sections, containing the definition for the vertex and fragment shader. The vertex shader section is started with the `vertex:` keyword, and the fragment shader section starts with the `fragment:` keyword.
 
 #### Specifying additional requirements
 
@@ -12,7 +12,6 @@ For each stage, you can list additional requirements, like additional inputs or 
 For example, you could modify the vertex stage of your effect to something like this:
 ```yaml
 vertex:
-    template: default
     dependencies:
         - includes/some_requirement.inc.glsl
     inout: |
@@ -42,11 +41,9 @@ You can see there is a hook defined (named "material", hooks are always converte
 
 ```yaml
 gbuffer:
-    template: default
-    inject:
-        material: |       # <-- The '|' is required for multiline strings
-            m.roughness = 0.123;
-            m.specular_ior = 1.456;
+    material: |       # <-- The '|' is required since we use multiline strings
+        m.roughness = 0.123;
+        m.specular_ior = 1.456;
 ```
 
 The code specified at that section gets inserted into the template, to build the final shader.
@@ -80,7 +77,7 @@ To apply an effect to a NodePath, use:
 ```python
 render_pipeline.set_effect(my_node_path, "effects/my_effect.yaml", {
         "render_gbuffer": True,
-        "render_shadows": True,
+        "render_shadow": True,
         "alpha_testing": False,
         "normal_mapping": True
 })
@@ -90,9 +87,13 @@ There are several effect options:
 
 `render_gbuffer`: This controls whether the object will be rendered in the main rendering pass
 
-`render_shadows`: This controls whether the object casts shadows.
+`render_shadow`: This controls whether the object casts shadows.
 
-`render_voxel`: This controlls whether the object will be rendered when voxlizing the scene. This has an effect when Global Illumination is enabled.
+`render_voxel`: This controls whether the object will be rendered when voxelizing the scene. This has an effect when Global Illumination is enabled.
+
+`render_forward`: This controls whether the object should be rendered with the forward renderer. In case you activate this, you shold disable the `render_gbuffer` option.
+
+`render_envmap`: This controls whether the object will be rendered when capturing environment maps.
 
 `alpha_testing`: If enabled, the alpha channel of the diffuse texture will be used for binary alpha testing.
 
