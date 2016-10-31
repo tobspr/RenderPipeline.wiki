@@ -10,7 +10,7 @@ Additionally on windows:
   * Visual Studio 2010 / 2015 *
   * Windows 7.1 SDK (Or for visual studio 2015: Windows 10 SDK)
 
-> *) If you use Visual Studio 2015, you need a Panda3D build compiled with that version, too. Checkout [Building Panda3D with MSVC 2015 and Python 3.5](http://www.panda3d.org/forums/viewtopic.php?f=9&t=18775). You also have to edit `rpcore/native/config.ini` and change `vc_version=Visual Studio 10 2010` to `vc_version=Visual Studio 14 2015`
+> *) If you use Visual Studio 2015, you need a Panda3D build compiled with that version, too. Checkout [Building Panda3D with MSVC 2015 and Python 3.5](http://www.panda3d.org/forums/viewtopic.php?f=9&t=18775). You also have to edit `rpcore/native/config.ini` and change `vc_version=Visual Studio 10 2010` to `vc_version=Visual Studio 14 2015`. **Make sure you run `setup.py --clean` after changing the `config.ini` file!**
 
 If you use a precompiled Panda3D build on windows, **make sure you copied the thirdparty folder into it**.
 After you installed all prerequisites, you can simply run the `setup.py`. It should take care of compiling all modules.
