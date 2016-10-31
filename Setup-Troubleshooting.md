@@ -1,3 +1,10 @@
+**IMPORTANT**: In case an errors occurs during setup, which is not listed here, please [contact me](mailto:tobias.springer1@googlemail.com), with the following information:
+
+    - Panda3D Version (Self-Compiled, Buildbot, Official), inclusive the used python version
+    - OS (Windows / Linux)
+    - Your GPU model and driver version
+    - The whole console output!
+
 ## Requirements check
 
 If the step 'Checking requirements' fails, this might have the following reasons:
@@ -26,6 +33,17 @@ When building the native code fails, check out this page: [Building the C++ Modu
 When the step `Extracting txo files` fails, this might have the following reasons:
 
 - No write permissions to the render pipeline folder
+
+## Filtering default cubemap
+
+When the step `Filtering default cubemap` fails, this might have the following reasons:
+
+- You have a bad driver, try updating / using a different version
+- Your GPU is too slow, and thus needs more than 2 seconds to compute, this will cause windows to restart the driver.
+
+## Precomputing film grain
+
+See [Filtering default cubemap](#filtering-default-cubemap)
 
 
 
