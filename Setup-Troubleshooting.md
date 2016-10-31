@@ -17,5 +17,16 @@ If the step 'Downloading the module builder ...' fails, this might have the foll
 Try checking your internet connection and then rerun the setup.
 
 
+## Building the native code
+
+When building the native code fails, check out this page: [Building the C++ Modules](https://github.com/tobspr/RenderPipeline/wiki/Building%20the%20CPP%20Modules#requirements-for-building-the-c-modules)
+
+## Extracting txo files
+
+When the step `Extracting txo files` fails, this might have the following reasons:
+
+- No write permissions to the render pipeline folder
+
+
 
 
