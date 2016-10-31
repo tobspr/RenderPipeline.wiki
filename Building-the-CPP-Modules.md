@@ -30,7 +30,7 @@ This one is obvious - you didn't install cmake. If you did install cmake, make s
 #### "No CMAKE_C_COMPILER could be found. / No CMAKE_CXX_COMPILER could be found."
 Make sure you installed all prerequisites stated above - especially the required Visual Studio version and the Windows SDK. Also make sure you updated the `config.ini` as explained above.
 
-#### Does not match the generator used previously: Visual Studio 14 2015 Win64
+#### Does not match the generator used previously: Visual Studio 10 2010 Win64
 Run `setup.py --clean` to clean up previous build files, this occurs after changing `config.ini`
 
 If you are still running into problems during compilation, you might have to run `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd /x64 /Release` to setup all environment variables.
