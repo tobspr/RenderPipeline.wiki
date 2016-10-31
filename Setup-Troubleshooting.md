@@ -45,6 +45,14 @@ When the step `Filtering default cubemap` fails, this might have the following r
 
 See [Filtering default cubemap](#filtering-default-cubemap)
 
+## Running shader scripts
+
+See [Extracting TXO files](#extracting-txo-files)
+
+## Precomputing clouds
+
+See [Filtering default cubemap](#filtering-default-cubemap)
+
 
 
 
