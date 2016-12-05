@@ -28,11 +28,9 @@ The `setup.py` script attempts to build native code automatically for you, but m
 This one is obvious - you didn't install cmake. If you did install cmake, make sure you selected `Add CMake to the system path` during the setup. Ensure that cmake is installed properly by running `cmake --version` in a command shell.
 
 #### "No CMAKE_C_COMPILER could be found. / No CMAKE_CXX_COMPILER could be found."
-Make sure you installed all prerequisites stated above - especially the required Visual Studio version and the Windows SDK. Also make sure you updated the `config.ini` as explained above.
+Make sure you installed all prerequisites stated above - especially the required Visual Studio version and the Windows SDK.
 
 If you are still running into problems during compilation, you might have to run `C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd /x64 /Release` to setup all environment variables.
-
-Also, make sure you changed the `config.ini` file as stated above, when compiling with visual studio 2015
 
 #### Does not match the generator used previously: Visual Studio 10 2010 Win64
 Run `setup.py --clean` to clean up previous build files, this occurs after changing `config.ini`
