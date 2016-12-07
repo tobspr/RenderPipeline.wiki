@@ -46,6 +46,10 @@ This is caused by an outdated Panda3D build. Make sure you have a recent version
 #### "CMake Error: Does not match the generator used previously"
 This means you ran the setup earlier with different options. Run `setup.py --clean` to resolve the issue.
 
+#### "CMake Error: The current CMakeCache.txt directory is different"
+This means you moved the render pipeline folder, run `setup.py --clean` to resolve the issue.
+
+
 #### "Could not find Panda3d headers"
 If you see:
 
