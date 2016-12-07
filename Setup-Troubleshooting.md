@@ -40,6 +40,7 @@ When the step `Filtering default cubemap` fails, this might have the following r
 
 - You have a bad driver, try updating / using a different version
 - Your GPU is too slow, and thus needs more than 2 seconds to compute, this will cause windows to restart the driver.
+- No write permissions to the render pipeline folder
 
 ## Precomputing film grain
 
