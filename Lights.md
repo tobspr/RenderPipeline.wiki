@@ -89,3 +89,22 @@ spot_light.look_at(float x, float y, float z)
 --- 
 
 More light types will follow 
+
+
+## Dynamic objects and shadows
+
+By default, shadow maps will only get updated when the light is created or moved.
+However, if you have dynamic objects, the shadows will not get updated. To tell the render pipeline that
+a certain region changed, there are two methods:
+
+
+#### Invalidated regions
+
+You can call `self.render_pipeline.invalidate_region(<bounding volume>)` to tell the render pipeline that a given region
+changed. This will update all shadow sources in that region when called.
+
+#### Dynamic regions
+
+If you have a region which frequently changes, you can use `self.render_pipeline.add_dynamic_region(<bounding voulme>)`.
+This is equivalent to calling `invalidate_region` each frame.
+
