@@ -43,6 +43,19 @@ Null lights have a light type of 0, to indicate there is no light at that slot. 
     [V3.y] +13:  Direction.z
            +14-15: [unused]
 
+
+### Rectangle Lights
+
+           +0-8: [see above]
+    [V2.z] +10:  Up Vector.x
+    [V2.w] +11:  Up Vector.y
+    [V3.x] +12:  Up Vector.z
+    [V3.y] +13:  Right Vector.x
+    [V3.z] +14:  Right Vector.y
+    [V3.w] +15:  Right Vector.z
+
+
+
 ## Shadow Source Storage
 
 Each Shadow source is stored in the SourceBuffer with 5 vec4's = **20 floats**
@@ -102,15 +115,5 @@ This command sets all of the source data to zeroes, to indicate its not further 
     +0:    [Command ID]
     +1:    [Source ID]
     +2-31: [unused]
-
-
-## V2 (Draft)
-
-
-    RGBA32F:    [Position X]   [Position Y]  [Position Z]  [???]
-    RGBA16F:    [Cull Radius]  [R]           [G]           [B]
-    RGBA16F:    [???]          [???]         [???]         [???]
-    RGBA16UI:   [IES Profile]  [Shadow src]  [???]         [???]
-
 
 
