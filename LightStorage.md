@@ -28,13 +28,13 @@ The data layout is:
 
 Null lights have a light type of 0, to indicate there is no light at that slot. They don't have any additional properties, too.
 
-#### PointLights
- 
+### Sphere Lights
+
            +0-9: [see above]
-    [V2.z] +10: Sphere Size
+    [V2.z] +10: Sphere Radius
            +11-15: [unused]
 
-#### SpotLights
+### Spot Lights
 
            +0-8: [see above]
     [V2.z] +10:  Field of View
