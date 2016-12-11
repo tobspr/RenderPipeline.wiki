@@ -15,13 +15,14 @@ The data layout is:
     [V0.x] +0: Light Type
     [V0.y] +1: IES Profile Index (or -1 for no profile)
     [V0.z] +2: First Shadow Source index (or -1 for no shadows)
-    [V0.w] +3: Position.x
-    [V1.x] +4: Position.y
-    [V1.y] +5: Position.z
-    [V1.z] +6: Color.r
-    [V1.w] +7: Color.g
-    [V2.x] +8: Color.b
-           +9-15: [Any additional properties depending on the light type]
+    [V0.w] +3: Max culling radius    
+    [V1.x] +4: Position.x
+    [V1.y] +5: Position.y
+    [V1.z] +6: Position.z
+    [V1.w] +7: Color.r
+    [V2.x] +8: Color.g
+    [V2.y] +9: Color.b
+           +10-15: [Any additional properties depending on the light type]
 
 ### NullLights
 
@@ -29,16 +30,14 @@ Null lights have a light type of 0, to indicate there is no light at that slot. 
 
 #### PointLights
  
-           +0-8: [see above]
-    [V2.y] +9:  Radius
-    [V2.z] +10: Inner Radius (For area PointLights)
+           +0-9: [see above]
+    [V2.z] +10: Sphere Size
            +11-15: [unused]
 
 #### SpotLights
 
            +0-8: [see above]
-    [V2.y] +9:   Radius
-    [V2.z] +10:  FOV
+    [V2.z] +10:  Field of View
     [V2.w] +11:  Direction.x
     [V3.x] +12:  Direction.y
     [V3.y] +13:  Direction.z
