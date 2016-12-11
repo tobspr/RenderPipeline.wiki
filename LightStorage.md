@@ -103,3 +103,14 @@ This command sets all of the source data to zeroes, to indicate its not further 
     +1:    [Source ID]
     +2-31: [unused]
 
+
+## V2 (Draft)
+
+
+    RGBA32F:    [Position X]   [Position Y]  [Position Z]  [???]
+    RGBA16F:    [Cull Radius]  [R]           [G]           [B]
+    RGBA16F:    [???]          [???]         [???]         [???]
+    RGBA16UI:   [IES Profile]  [Shadow src]  [???]         [???]
+
+
+
