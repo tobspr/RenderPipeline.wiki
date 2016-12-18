@@ -55,6 +55,16 @@ Null lights have a light type of 0, to indicate there is no light at that slot. 
     [V3.w] +15:  Right Vector.z
 
 
+### Tube Lights
+
+           +0-8: [see above]
+    [V2.z] +10:  Tube radius
+    [V2.w] +11:  Tube length
+    [V3.x] +12:  Direction.x
+    [V3.y] +13:  Direction.y
+    [V3.z] +14:  Direction.z
+           +15: [unused]
+
 
 ## Shadow Source Storage
 
